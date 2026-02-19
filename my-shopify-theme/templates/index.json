@@ -1,0 +1,1619 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "slideshow_3PV3xy": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_p6rBPg": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Live_2.webp",
+            "image_mobile": "shopify://shop_images/Mobile_Live_3.webp",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_mKTLwf": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Live_v1.png",
+            "image_mobile": "shopify://shop_images/Mobile_Live_9c9618ad-6043-410a-b302-b0ee19017e5c.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_rJFjcR": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/indians_most_trusted_banner-01_3.jpg",
+            "image_mobile": "shopify://shop_images/indians_most_trusted_banner_2-02_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_czRhnj": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Award_Banner_for_the_Home_Pages.png",
+            "image_mobile": "shopify://shop_images/banner_AWARD-05_2_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_HVjgMa": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Revised_MACBOOK_BANNER-03_1.jpg",
+            "image_mobile": "shopify://shop_images/Revised_MACBOOK_BANNER-06_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_FNVnrA": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Macbook_Pro_2019_for_Desktop_4a51a372-05fc-4a3a-9dbd-0e4e06571133.svg",
+            "image_mobile": "shopify://shop_images/Macbook_Pro_2019_Pro_for_Mobile_374eee2d-b0ce-439c-9e30-98cd9287ba87.svg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_qPwCNC": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Live_trusted.png",
+            "image_mobile": "shopify://shop_images/mobile_Live_trusted.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_Gb4T6U": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/1_929fbbbc-d45e-4363-b0be-bcedd30a5f95.jpg",
+            "image_mobile": "shopify://shop_images/M-11.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "body",
+            "description": "",
+            "button_size": "small",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "medium",
+            "desktop_content_position": "d-center-left",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#ffffff",
+            "text_color": "#ffffff",
+            "description_color": "#ffffff",
+            "btn_bg_color": "#ffffff",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#0d77b6",
+            "btn_border_color": "#ffffff",
+            "btn_hover_color": "#0d77b6",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#0d77b6",
+            "m_subtext_color": "#ffffff",
+            "m_text_color": "#ffffff",
+            "m_description_color": "#ffffff",
+            "m_btn_bg_color": "#0d77b6",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#0d77b6"
+          }
+        },
+        "slide_MJDnCH": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/WhatsApp_Image_2024-09-11_at_6.14.16_PM.jpg",
+            "image_mobile": "shopify://shop_images/WhatsApp_Image_2024-09-11_at_6.07.48_PM_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "body",
+            "description": "",
+            "button_size": "small",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "medium",
+            "desktop_content_position": "d-center-left",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#ffffff",
+            "text_color": "#ffffff",
+            "description_color": "#ffffff",
+            "btn_bg_color": "#ffffff",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#0d77b6",
+            "btn_border_color": "#0d77b6",
+            "btn_hover_color": "#0d77b6",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#0d77b6",
+            "m_subtext_color": "#ffffff",
+            "m_text_color": "#ffffff",
+            "m_description_color": "#ffffff",
+            "m_btn_bg_color": "#0d77b6",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#0d77b6"
+          }
+        },
+        "slide_9Yp8nq": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/newjaisa_Jaishankar_banner_Recovered_-01_1_1.jpg",
+            "image_mobile": "shopify://shop_images/WhatsApp_Image_2024-09-11_at_6.31.32_PM.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_p6rBPg",
+        "slide_mKTLwf",
+        "slide_rJFjcR",
+        "slide_czRhnj",
+        "slide_HVjgMa",
+        "slide_FNVnrA",
+        "slide_qPwCNC",
+        "slide_Gb4T6U",
+        "slide_MJDnCH",
+        "slide_9Yp8nq"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": true,
+        "change_slides_speed": 9,
+        "slider_thumbnail": "dots",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "multi_column_FLjhEF": {
+      "type": "multi-column",
+      "blocks": {
+        "icon_with_text_zyXUCx": {
+          "type": "icon-with-text",
+          "settings": {
+            "icon_list": "smile",
+            "icon": "",
+            "image": "shopify://shop_images/happiness.png",
+            "image_size": "small",
+            "heading": "<strong>HAPPY CUSTOMERS</strong>",
+            "heading_size": "h6",
+            "seo_heading": "h6",
+            "description": "50000",
+            "column_border_color": "#d4d4d4",
+            "column_shadow": "#d4d4d4",
+            "column_background_color": "#ffffff",
+            "icon_background_color": "#d4d4d4",
+            "text_color": "#353332",
+            "custom_icon_color": "#000000"
+          }
+        },
+        "icon_with_text_cRNLFd": {
+          "type": "icon-with-text",
+          "settings": {
+            "icon_list": "shipping",
+            "icon": "",
+            "image": "shopify://shop_images/mailbox_1.png",
+            "image_size": "small",
+            "heading": "<strong>PINCODE DELIVERED</strong>",
+            "heading_size": "h6",
+            "seo_heading": "h6",
+            "description": "15000",
+            "column_border_color": "#d4d4d4",
+            "column_shadow": "#d4d4d4",
+            "column_background_color": "#ffffff",
+            "icon_background_color": "#d4d4d4",
+            "text_color": "#353332",
+            "custom_icon_color": "#000000"
+          }
+        },
+        "icon_with_text_wtxnAW": {
+          "type": "icon-with-text",
+          "settings": {
+            "icon_list": "shipping",
+            "icon": "",
+            "image": "shopify://shop_images/plant_1.png",
+            "image_size": "small",
+            "heading": "<strong>CO2 REDUCED</strong>",
+            "heading_size": "h6",
+            "seo_heading": "h6",
+            "description": "28452800",
+            "column_border_color": "#d4d4d4",
+            "column_shadow": "#d4d4d4",
+            "column_background_color": "#ffffff",
+            "icon_background_color": "#d4d4d4",
+            "text_color": "#353332",
+            "custom_icon_color": "#000000"
+          }
+        },
+        "icon_with_text_Wa7GCb": {
+          "type": "icon-with-text",
+          "settings": {
+            "icon_list": "shipping",
+            "icon": "",
+            "image": "shopify://shop_images/google_2.png",
+            "image_size": "small",
+            "heading": "<strong>GOOGLE RATING</strong>",
+            "heading_size": "h6",
+            "seo_heading": "h6",
+            "description": "4.6",
+            "column_border_color": "#d4d4d4",
+            "column_shadow": "#d4d4d4",
+            "column_background_color": "#ffffff",
+            "icon_background_color": "#d4d4d4",
+            "text_color": "#353332",
+            "custom_icon_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "icon_with_text_zyXUCx",
+        "icon_with_text_cRNLFd",
+        "icon_with_text_wtxnAW",
+        "icon_with_text_Wa7GCb"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "container_width": "global_setting",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h3",
+        "heading_alignment": "text-left",
+        "column_count": 4,
+        "column_count_mobile": "2",
+        "column_background": false,
+        "show_border": false,
+        "enable_card_shadow": false,
+        "divider": true,
+        "content_alignment": "text-left",
+        "icon_position": "left",
+        "icon_size": "medium",
+        "icon_background": false,
+        "icon_border": true,
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_J4eEJH": {
+      "type": "custom-liquid",
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"sale-strip\" onclick=\"window.location.href='https://newjaisa.com/pages/valentine-day-sale'\">\n  <!-- LEFT: COUNTDOWN + CODE -->\n  <div class=\"strip-left\">\n    <div class=\"strip-left-inner\">\n      <div class=\"strip-countdown-block\">\n        <p class=\"strip-small-label\">Offer ends in</p>\n\n        <!-- IMPORTANT: this wrapper + classes match the JS -->\n       <div class=\"strip-countdown countdown-timer-2\"\n     data-launch-date=\"2026-02-20T23:59:59\">\n  <div>\n    <span class=\"days\">00</span>\n    <small>Days</small>\n  </div>\n  <div>\n    <span class=\"hours\">00</span>\n    <small>Hrs</small>\n  </div>\n  <div>\n    <span class=\"minutes\">00</span>\n    <small>Mins</small>\n  </div>\n  <div>\n    <span class=\"seconds\">00</span>\n    <small>Secs</small>\n  </div>\n</div>\n\n        <!-- END COUNTDOWN -->\n      </div>\n\n      <div class=\"strip-code-block\">\n        <p class=\"strip-small-label\">Use code</p>\n        <div class=\"strip-code\">NJ-VAL26</div>\n        <p class=\"strip-note\">Apply at checkout to unlock savings</p>\n      </div>\n    </div>\n  </div>\n\n <div class=\"strip-right\">\n  <p class=\"strip-why\">Why This Valentine Deal is Special?</p>\n\n  <div class=\"strip-benefits\">\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">💸</span>\n      <div>\n        <p class=\"benefit-title\">Up to 70% Lower Prices</p>\n        <p class=\"benefit-sub\">Compared to new laptops & desktops</p>\n      </div>\n    </div>\n\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">🛡</span>\n      <div>\n        <p class=\"benefit-title\">Free 1+1 Year Warranty</p>\n        <p class=\"benefit-sub\">Extended protection for worry-free use</p>\n      </div>\n    </div>\n\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">🎁</span>\n      <div>\n       <p class=\"benefit-title\">Free OTT & Live TV</p>\n<p class=\"benefit-sub\">29+ OTT apps + 500+ Live TV Channels </p>\n      </div>\n    </div>\n  </div>\n</div>\n<div class=\"strip-tnc\">\n  <a href=\"https://newjaisa.com/pages/valentine-sale-policy\" >T&amp;C apply</a>\n</div>\n\n\n<style>\n\n  /* STRIP CONTAINER */\n  .sale-strip {\n    display: flex;\n    align-items: stretch;\n    width: 100%;\n    max-width: 1180px;\n    margin: 20px auto 4px;\n    background: #ffffff;\n    border-radius: 10px;\n    border: 1px solid #f7c8d0; \n    box-shadow: 0 4px 12px rgba(233,30,99,0.08);\n    overflow: hidden;\n    cursor: pointer;\n    box-sizing: border-box;\n  }\n\n  /* LEFT SIDE */\n  .strip-left {\n    flex: 0 0 40%;\n    border-right: 1px solid #f4d1d4;\n    background: linear-gradient(135deg, #fff0f5, #ffffff, #ffeef2);\n    border-right: 1px solid #ffd6e0;\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    padding: 14px 18px;\n  }\n\n  .strip-left-inner {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 18px;\n    width: 100%;\n  }\n\n  .strip-countdown-block,\n  .strip-code-block {\n    display: flex;\n    flex-direction: column;\n    gap: 6px;\n  }\n\n  .strip-small-label {\n    font-size: 12px;\n    letter-spacing: 0.04em;\n    text-transform: uppercase;\n    color: #b25b54;\n    margin: 0;\n  }\n\n  .strip-countdown {\n  display: flex;\n  gap: 10px;\n  font-size: 20px;\n  font-weight: 800;\n  color: #ffffff;\n}\n\n.strip-countdown div {\n  text-align: center;\n  min-width: 42px;\n  padding: 6px 4px;\n  border-radius: 6px;\n  background: linear-gradient(180deg, #E91E63, #C2185B);\n  box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15);\nanimation: pulse 1.8s infinite;\n}\n@keyframes pulse {\n  0%, 100% { transform: scale(1); }\n  50% { transform: scale(1.03); }\n}\n\n.strip-countdown span {\n  display: block;\n  line-height: 1;\n}\n\n.strip-countdown small {\n  display: block;\n  font-size: 10px;\n  color: #ffe6ec;\n  margin-top: 2px;\n  letter-spacing: 0.04em;\n}\n\n .strip-code {\n  font-size: 20px;\n  font-weight: 800;\n  color: #C2185B;\n  padding: 6px 14px;\n  border-radius: 999px;\n  background: linear-gradient(180deg, #ffffff, #e3f3ff);\n  border: 1px dashed #E91E63;\n  box-shadow: 0 2px 6px rgba(233,30,99,0.15);\n  letter-spacing: 0.06em;\n}\n\n  .strip-note {\n    font-size: 11px;\n    color: #666;\n    margin: 0;\n  }\n\n  /* RIGHT SIDE */\n  .strip-right {\n    flex: 1;\n    padding: 12px 22px;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n    background: linear-gradient(180deg, #ffffff, #fff5f8);\n  }\n\n  .strip-why {\n  margin: 0 0 6px;\n  font-size: 16px;\n  font-weight: 800;\n  color: #C2185B;\n  letter-spacing: 0.02em;\n  }\n\n  .strip-benefits {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n  }\n\n  .strip-benefit-item {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  min-width: 0;\n  padding: 6px 10px;\n  border-radius: 8px;\n   background: linear-gradient(180deg, #fff7fa, #ffffff);\n  }\n\n  .icon-circle {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    width: 34px;\n    height: 34px;\n    border-radius: 50%;\n    background: linear-gradient(180deg, #ffe6ef, #ffd6e5);\n    color: #E91E63;\n    font-size: 18px;\n  }\n\n  .benefit-title {\n    margin: 0;\n    font-size: 14px;\n    font-weight: 600;\n    color: #333;\n    white-space: nowrap;\n  }\n\n  .benefit-sub {\n    margin: 0;\n    font-size: 12px;\n    color: #777;\n    white-space: nowrap;\n  }\n\n  /* T&C LINK BELOW STRIP */\n  .strip-tnc {\n    max-width: 1180px;\n    margin: 0 auto 12px;\n    text-align: right;\n  }\n\n  .strip-tnc a {\n    font-size: 11px;\n    color: #0D77B6;\n    text-decoration: underline;\n    font-weight: 600;\n  }\n\n  .strip-tnc a:hover {\n    text-decoration: none;\n  }\n/* ===== DESKTOP FIXES ONLY ===== */\n@media (min-width: 769px) {\n\n  /* Slightly increase strip width */\n  .sale-strip {\n    max-width: 1240px; /* was 1180px */\n  }\n\n  /* Give right side more breathing space */\n  .strip-right {\n    padding: 16px 28px;\n  }\n\n  /* Improve spacing between benefit items */\n  .strip-benefits {\n    gap: 22px;\n  }\n\n  /* Allow text to wrap naturally on desktop */\n  .benefit-title,\n  .benefit-sub {\n    white-space: normal;\n    line-height: 1.25;\n  }\n\n  /* Reduce icon dominance slightly */\n  .icon-circle {\n   width: 34px;\n  height: 34px;\n  border-radius: 50%;\n  background: linear-gradient(180deg, #ffe6ef, #ffd6e5);\n  color: #E91E63;\n  font-size: 18px;\n  }\n.strip-tnc {\n    margin-top: 100px;\n    padding-right: 6px;\n    position: relative;\n    z-index: 2;\n  }\n\n  .strip-tnc a {\n    display: inline-block;\n  }\n}\n\n\n /* MOBILE */\n@media (max-width: 768px) {\n  .sale-strip {\n    flex-direction: column;\n    border-radius: 8px;\n    align-items: stretch;\n  }\n\n  .strip-left {\n    flex: 0 0 auto;\n    border-right: none;\n    border-bottom: 1px solid #f4d1d4;\n    padding: 16px 12px;\n    display: flex;\n    justify-content: center;\n  }\n\n  .strip-left-inner {\n    flex-direction: column;\n    align-items: center;        /* center horizontally */\n    text-align: center;         /* center text */\n    width: 100%;\n    gap: 10px;\n  }\n\n  .strip-countdown-block,\n  .strip-code-block {\n    align-items: center;\n  }\n\n  .strip-countdown {\n    font-size: 18px;\n    justify-content: center;    /* center countdown digits */\n  }\n\n  .strip-code {\n    font-size: 16px;\n    padding: 4px 12px;\n  }\n\n  .strip-right {\n    padding: 14px 12px 16px;\n    text-align: center;         /* center right side text */\n  }\n\n  .strip-why {\n    text-align: center;\n  }\n\n  .strip-benefits {\n    flex-direction: column;\n    align-items: center;        \n    gap: 8px;\n  }\n\n  .strip-benefit-item {\n    justify-content: center;\n  }\n\n  .benefit-title,\n  .benefit-sub {\n    white-space: normal;\n    text-align: left;           \n  }\n}\n\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 5
+      }
+    },
+    "featured_collection_iBJPrA": {
+      "type": "featured-collection",
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "most-popular-products",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 20,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "Trending Tech, [Earth-Friendly Vibes]",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h1",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_as_link": false,
+        "button_size": "medium",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 60,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 30
+      }
+    },
+    "1742561645b26974ec": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_trust_badge_JMPVzE": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-trust-badge/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "layout": "horizontal-slim",
+            "alignment": "fillContainer",
+            "scheme-type": "default",
+            "review-title": "Reviews",
+            "rating-icon": true,
+            "average-rating": true,
+            "loox-branding": false,
+            "review-count": true,
+            "open-reviews": true,
+            "show-border": false,
+            "border-radius": 8,
+            "font-size": 20,
+            "background-color": "#f8f9fd",
+            "secondary-background-color": "",
+            "text-color": "",
+            "rating-icon-color": "",
+            "border-color": ""
+          }
+        },
+        "shoppable_video_instagram_reel_video_pops_block_8aGL9J": {
+          "type": "shopify://apps/shoppable-video-instagram-reel/blocks/video-pops-block/f19e5d4b-198e-478b-9f10-15eb1964910e",
+          "disabled": true,
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_trust_badge_JMPVzE",
+        "shoppable_video_instagram_reel_video_pops_block_8aGL9J"
+      ],
+      "settings": {}
+    },
+    "1771394697b3237211": {
+      "type": "apps",
+      "blocks": {
+        "shoppable_video_instagram_reel_story_reels_block_939xYk": {
+          "type": "shopify://apps/shoppable-video-instagram-reel/blocks/story-reels-block/f19e5d4b-198e-478b-9f10-15eb1964910e",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "shoppable_video_instagram_reel_story_reels_block_939xYk"
+      ],
+      "settings": {}
+    },
+    "collection_carousel_PG3dar": {
+      "type": "collection-carousel",
+      "blocks": {
+        "collection_mn9TCy": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-refurbished-laptops-online-in-india",
+            "image": "shopify://shop_images/lenovo-laptops-8-gb-256-gb-ssd-free-1-year-lenovo-thinkpad-laptop-t570-i5-7th-gen-15-6-hd-win-11-refurbished-36693308244150.jpg",
+            "collection_heading": "Laptops",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_ymKphX": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-high-quality-refurbished-desktops",
+            "image": "shopify://shop_images/lenovo-desktops-8-gb-256-gb-ssd-free-1-year-lenovo-s510-desktop-computer-tower-pc-intel-i3-6th-gen-win-10-pro-refurbished-36865436942518.png",
+            "collection_heading": "Desktops",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_Dn8prn": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-refurbished-mini-pcs-online-at-best-price",
+            "image": "shopify://shop_images/hp-mini-pc-8-gb-256-gb-ssd-free-1-year-hp-prodesk-800-g3-high-performance-mini-pc-i5-6th-gen-win-11-pro-refurbished-36769617346742.jpg",
+            "collection_heading": "Mini PC",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_B6iMHg": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-chromebooks",
+            "image": "shopify://shop_images/1_e7a1d65b-a9f1-4ca5-923c-55f7140d910b.jpg",
+            "collection_heading": "ChromeBook",
+            "text_color": "#353332",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_mBJ36B": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-all-in-one-desktops-set",
+            "collection_heading": "All in One",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_biFwKG": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessories",
+            "image": "shopify://shop_images/1_db20dd17-99be-4f4c-b1e2-159d4405ff0c.webp",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_mn9TCy",
+        "collection_ymKphX",
+        "collection_Dn8prn",
+        "collection_B6iMHg",
+        "collection_mBJ36B",
+        "collection_biFwKG"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "carousel_type": "grid",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "Explore [Refurbished] Tech",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "enable_border": false,
+        "shape": "rounded",
+        "customshapes": "shape8",
+        "image_fit": "contain",
+        "image_style": "adapt",
+        "title_on_hover": false,
+        "product_count": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 30
+      }
+    },
+    "custom_liquid_ND9VaB": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".mob-live-img {display: none;}",
+        "@media (max-width: 500px) {.mob-live-img {display: block; } .web-live-img {display: none; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div onclick=\"window.location.href='https://newjaisa.com/pages/newjaisas-live-store'\" style=\"cursor:pointer;\">\n<img class=\"web-live-img\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/live_call_demo-03.jpg?v=1747464796\"/>\n<img class=\"mob-live-img\"\nsrc=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Live_Store_Banner_for_Home_Page_1.png?v=1764136967\"\n/>\n<div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 10
+      }
+    },
+    "collection_tab_ty6E3Q": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_dKRHUR": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "Best Sellers",
+            "collection": "best-sellers"
+          }
+        },
+        "collection_9rVGHk": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "New Arrivals",
+            "collection": "new-arrivals"
+          }
+        }
+      },
+      "block_order": [
+        "collection_dKRHUR",
+        "collection_9rVGHk"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_fullwidth": true,
+        "enable_background": true,
+        "collection_layout": "style2",
+        "tabs_layout": "pills",
+        "heading": "<strong>New Drops, Don’t Miss Them! [Grab Yours Now!]</strong>",
+        "highlight_style": "no_shape",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 10,
+        "card_size": "large",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "tab_alignment": "left",
+        "hide_tab_heading": false,
+        "slider_thumbnail": "only-arrow",
+        "tab_bg_image": "shopify://shop_images/laptop-glowing-in-the-dark.jpg",
+        "bg__color": "solid",
+        "gradient_color": "linear-gradient(320deg, rgba(3, 9, 15, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "solid_color": "#0d77b6",
+        "text_color": "#ffffff",
+        "hover_text_color": "#ffffff",
+        "color_scheme": "scheme-cd42b064-0c36-40bf-afc3-e282f99cb69a",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 30
+      }
+    },
+    "accordion_boxes_Pmf8wR": {
+      "type": "accordion-boxes",
+      "blocks": {
+        "text_CFA74e": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/budget_friendly1.png",
+            "block_heading": "",
+            "block_sub_heading": "",
+            "button_link": "shopify://collections/under-9-999",
+            "text_alignment": "text-left",
+            "block_description": "<p>Add popup content here</p>",
+            "image_position": "top"
+          }
+        },
+        "text_tybx8w": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/14k.png",
+            "block_heading": "",
+            "block_sub_heading": "",
+            "button_link": "shopify://collections/under-14-999",
+            "text_alignment": "text-left",
+            "block_description": "<p>Add popup content here</p>",
+            "image_position": "top"
+          }
+        },
+        "text_H9Kgmm": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/budget_friendly3.png",
+            "block_heading": "",
+            "block_sub_heading": "",
+            "button_link": "shopify://collections/under-19-999",
+            "text_alignment": "text-left",
+            "block_description": "<p>Add popup content here</p>",
+            "image_position": "top"
+          }
+        },
+        "text_HnG6LR": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/20k.png",
+            "block_heading": "",
+            "block_sub_heading": "",
+            "button_link": "shopify://collections/under-29-999",
+            "text_alignment": "text-left",
+            "block_description": "<p>Add popup content here</p>",
+            "image_position": "top"
+          }
+        }
+      },
+      "block_order": [
+        "text_CFA74e",
+        "text_tybx8w",
+        "text_H9Kgmm",
+        "text_HnG6LR"
+      ],
+      "name": "t:sections.accordion-boxes.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "enable_card_border": false,
+        "enable_card_shadow": false,
+        "heading": "<strong>Best Deals on a [Budget]</strong>",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "description": "",
+        "text_alignment": "text-center",
+        "grid_image_size": "auto",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 35,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_efbbmX": {
+      "type": "custom-liquid",
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<style>\n/* Base Styles (Mobile-First) */\n.hexa-section {\n  display: flex;\n  flex-direction: column;\n  max-width: 1200px;\n  padding: 5px 20px;\n  gap: 20px;\n  margin: auto;\n  text-align: center;\n}\n\n.section-headings {\n  font-size: 22px;\n  color: #000;\n  margin-bottom: 10px;\n  padding: 0 0px;\n  text-align: left;\n}\n\n.image-container {\n  width: 100%;\n  overflow: hidden;\n  border-radius: 12px;\n}\n\n.image-container img {\n  width: 100%;\n  max-width: 500px;\n  height: auto;\n  border-radius: 12px;\n  transition: transform 0.4s ease;\n}\n\n.image-container:hover img {\n  transform: scale(1.05);\n}\n\n.right-text {\n  width: 100%;\n  padding: 10px;\n\n}\n\n.right-text p {\n  font-size: 14px;\n  line-height: 1.5;\n}\n\n.learn-btn {\n  display: inline-block;\n  background-color: #0D77B6;\n  color: white;\n  padding: 10px 20px;\n  text-decoration: none;\n  border-radius: 20px;\n  font-weight: 600;\n  margin-top: 15px;\n}\n\n.learn-btn:hover {\n  background-color: #005b8a;\n}\n\n/* Desktop View (≥768px) */\n@media (min-width: 768px) {\n  .hexa-section {\n    flex-direction: row;\n    align-items: center;\n    padding: 40px 20px;\n    gap: 30px;\n    text-align: left;\n  }\n\n  .image-container,\n  .right-text {\n    width: 50%;\n  }\n\n  .right-text {\n    padding-left: 20px;\n    padding-right:10px;\n  }\n\n  .desktop-heading {\n    display: block;\n  }\n\n  .mobile-heading {\n    display: none;\n  }\n}\n\n/* Mobile View: Heading comes first, full-width image */\n@media (max-width: 767px) {\n  .desktop-heading {\n    display: none;\n  }\n\n  .mobile-heading {\n    display: block;\ntext-align:center;\n  }\n\n  .image-container img {\n    width: 100%;\n    height: auto;\n  }\np{\ntext-align:left;\n}\n</style>\n\n<section class=\"hexa-section\">\n  <!-- Heading for mobile view -->\n  <h2 class=\"section-headings mobile-heading\"><span style=\"color:#0DD688;\">HexaTrust </span>- The Gold Standard in Refurbished IT Asset</h2>\n\n  <!-- Image -->\n  <div class=\"image-container\">\n    <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/HexaTrust_Image_for_Home_Page.png?v=1764135312\" alt=\"Hexa Trust by NewJaisa\" loading=\"lazy\"/>\n  </div>\n\n  <!-- Text Content -->\n  <div class=\"right-text\">\n    <!-- Heading for desktop view -->\n    <h2 class=\"section-heading desktop-heading\"><span style=\"color:#0DD688;\">HexaTrust </span> - The Gold Standard in Refurbished IT Asset</h2>\n\n    <p>HexaTrust is our commitment to transparency, quality, and customer satisfaction. It defines the NewJaisa promise — to make refurbished IT products not just a smart choice, but a trusted one.</p>\n    <a class=\"learn-btn\" href=\"https://newjaisa.com/pages/newjaisa-trust\">Learn More</a>\n  </div>\n</section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "rich_text_YcAhaV": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_3QyXeM": {
+          "type": "heading",
+          "settings": {
+            "heading": "How We’re Changing the [Game] & the [Planet]",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_3QyXeM"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 5
+      }
+    },
+    "video_banner_DMbgDi": {
+      "type": "video-banner",
+      "settings": {
+        "section_visibility": "always",
+        "video_full_width": false,
+        "autoplay": true,
+        "hide_content": true,
+        "video_height": "550px",
+        "mobile_video_height": "350px",
+        "cover_image": "shopify://shop_images/Screenshot_2024-11-30_154128_4b94ea25-30de-4b5a-91b9-8e2ce4d24165.jpg",
+        "video_url": "https://youtu.be/X2HkgghG4ew?si=jxRkXoK9HgN2BoEd",
+        "heading": "",
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "description": "",
+        "play_btn_text": "",
+        "content_width": "large",
+        "content_position": "center",
+        "content_alignment": "center_center",
+        "heading_marquee": false,
+        "direction": "rtl",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 20,
+        "desktop_heading_size": 20,
+        "mobile_heading_size": 20,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "text": "#ffffff",
+        "button": "#000000",
+        "btn_shadow_color": "#ececec",
+        "button_text": "#ffffff",
+        "button_hover": "#000000",
+        "button_hover_text": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 30
+      }
+    },
+    "rich_text_aiKKQa": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_edpUMn": {
+          "type": "heading",
+          "settings": {
+            "heading": "The [Insider] Story",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_edpUMn"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 80,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 50,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_zBnMcT": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".carousel-slide {flex: 0 0 100%; position: relative; display: flex; justify-content: center;}",
+        ".carousel-slide img {max-width: 1400px; width: 100%; height: auto; display: block; object-fit: contain;}",
+        ".carousel-nav {position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; background: rgba(0, 0, 0, 0.5); color: white; padding: 0.5rem 1rem; cursor: pointer; font-size: 2rem; border: none; border-radius: 50%; opacity: 0.8;}",
+        "@media (max-width: 768px) {.carousel-nav {font-size: 1.5rem; padding: 0.3rem 0.6rem; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"container-sm\">\n  <div class=\"carousel-content-wrapper\">\n    <div style=\" position: relative; width: 100%; height: auto; margin: 0 auto; overflow: hidden; border-radius: 18px; background: #fff; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);\" class=\"carousel-container\">\n      <button style=\" left: 10px;\" class=\"carousel-nav left\" onclick=\"prevSlide()\">&#10094;</button>\n      <button style=\" right: 10px;\" class=\"carousel-nav right\" onclick=\"nextSlide()\">&#10095;</button>\n    \n      <div style=\" display: flex; transition: transform 0.5s ease-in-out;\" class=\"carousel-track\" id=\"carousel\">\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/1_insiderSTory_1cca9471-996e-411c-a4d2-c4defc5f9867.webp?v=1745490555\" alt=\"Image 1\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/2_insiderSTory_980c4de0-bbc6-413a-9372-88b832e039b8.webp?v=1745490555\" alt=\"Image 2\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/3_insiderSTory_fd859b78-b336-4de5-a050-6e59e93ee97d.webp?v=1745490554\" alt=\"Image 3\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/4_insiderSTory_aa4d3759-1e82-46a9-bef3-ad598f90f036.webp?v=1745490555\" alt=\"Image 5\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/5_insiderSTory_1_83c3abef-9f9e-4c20-aead-bbcc84687f46.webp?v=1745490555\" alt=\"Image 6\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/6_insiderSTory_8e70c0c7-133b-485a-976c-f803462ff656.webp?v=1745490554\" alt=\"Image 7\" loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/7_insiderSTory_cea5a73a-996f-41f2-b6d8-ef0176d30a97.webp?v=1745490555\" alt=\"Image 8\"loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/8_insiderSTory_a62c3917-b32e-40b5-8551-977394a84cd6.webp?v=1745490555\" alt=\"Image 9\"loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/9_insiderSTory_e14562fd-a3a6-4f1f-ac8f-0c432fc6cfb5.webp?v=1745490555\" alt=\"Image 10\"loading=\"lazy\"></div>\n        <div class=\"carousel-slide\"><img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/10_insiderSTory_1c060ebf-506e-4e29-8f76-fe1ceb889dcb.webp?v=1745490555\" alt=\"Image 11\"loading=\"lazy\"></div>\n      </div>\n    </div>\n  </div>\n</div>\n    \n      <script>\n  const track = document.getElementById('carousel');\n  const slides = document.querySelectorAll('.carousel-slide');\n  let currentIndex = 0;\n\n  function updateSlide() {\n    track.style.transform = `translateX(-${currentIndex * 100}%)`;\n  }\n\n  function nextSlide() {\n    currentIndex = (currentIndex + 1) % slides.length;\n    updateSlide();\n  }\n\n  function prevSlide() {\n    currentIndex = (currentIndex - 1 + slides.length) % slides.length;\n    updateSlide();\n  }\n\n  setInterval(() => {\n    nextSlide();\n  }, 4000);\n</script>\n\n<style>\n.carousel-content-wrapper {\n  max-width: 1400px; \n  width: 100%;\n  margin: 0 auto; \n}\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 10
+      }
+    },
+    "before_after_image_6tnzjw": {
+      "type": "before-after-image",
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "heading": "The NewJaisa Impact: [Sustainability Meets Style]",
+        "highlight_style": "underline",
+        "bg__color": "solid",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "before_image": "shopify://shop_images/slider_2-02_1_1.jpg",
+        "before_text": "",
+        "before_text_alignment": "center",
+        "after_image": "shopify://shop_images/slider_2-01_1_1.jpg",
+        "after_text": "",
+        "after_text_alignment": "center",
+        "drag_position": 50,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": true,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 30
+      }
+    },
+    "logo_list_zHGrgg": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_cEXDY9": {
+          "type": "logo",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/hp-business-partner-logo.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_MGUnAk": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/ibm.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_gHfipH": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/lenovo_df88abe1-01f2-45b4-8c45-14c243b6f25c.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_NLeccL": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/cytel.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_eJLdj9": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/asus_logo.jpg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_Ktm9i3": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/dell.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_cEXDY9",
+        "logo_MGUnAk",
+        "logo_gHfipH",
+        "logo_NLeccL",
+        "logo_eJLdj9",
+        "logo_Ktm9i3"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "column_spacing": 10,
+        "grid_alignment": "left",
+        "swipe_mobile": true,
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "Our Partners in [Green Crime]",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_R8BkGD": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div id=\"wid_1722516176549\">\n<h2>Planet-Friendly Praise: What They’re Saying</h2>\n</div>\n<script>\nsc = document.createElement(\"script\");\nsc.setAttribute(\"defer\",true);\nsc.setAttribute(\"src\",\"https://dbwx2z9xa7qt9.cloudfront.net/bundle.js?cachebust=1722516176549\");\nsc.setAttribute(\"theme\",\"light\");\nsc.setAttribute(\"footer\", \"true\"); \nsc.setAttribute(\"widget-type\",\"carousel\");\nsc.setAttribute(\"token\",\"65d2e73290c98e0ee088cc2b\");\nsc.setAttribute('apiurl', \"https://server.onlinereviews.tech/api/v0.0.9\");\nsc.setAttribute('stats',\"true\");\nsc.setAttribute('addReview',\"true\");\nsc.setAttribute('profile-pic',\"true\");\nsc.setAttribute('review-name',\"true\");\nsc.setAttribute('wl', \"true\");\nsc.setAttribute('wlndig', \"https://go.reviewuplift.com/newjaisa-technologies-limited\");\nsc.setAttribute('lang', \"us\");\nsc.setAttribute('brandStyle', \"%7B%22sidebar_background%22%3A%22%23ffffff%22%2C%22sidebar_text%22%3A%22%23000000%22%2C%22brand_button_text_color%22%3A%22white%22%2C%22brand_main_color%22%3A%22%23000000%22%2C%22brand_button_border_radius%22%3A%2220px%22%2C%22brand_sidebar_text_color_opacity%22%3A%22%230000001a%22%2C%22brand_button_hover%22%3A%22rgb(0%2C%200%2C%200)%22%2C%22brand_button_active%22%3A%22rgb(0%2C%200%2C%200)%22%2C%22brand_main_color_opacity%22%3A%22%230000001a%22%2C%22brand_font%22%3A%22Montserrat%22%2C%22star_color%22%3A%22%23FBBC05%22%2C%22brand_main_background%22%3A%22%23FBF8F6%22%2C%22brand_card_background%22%3A%22white%22%2C%22poweredByLink%22%3A%22https%3A%2F%2Freviewuplift.com%22%2C%22poweredicon%22%3A%22https%3A%2F%2Frecensioni-io-static-folder.s3.eu-central-1.amazonaws.com%2Fpublic_onlinereviews%2Fapp.reviewuplift.com%2Fpowered.png%22%7D\");\ndocument.getElementById(\"wid_1722516176549\").appendChild(sc);\n</script>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 20
+      }
+    },
+    "rich_text_LEp6ft": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_tVx9jx": {
+          "type": "heading",
+          "settings": {
+            "heading": "[Real] Reviews, [Real] Experiences",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tVx9jx"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "1764938047a8da5c87": {
+      "type": "apps",
+      "blocks": {
+        "shoppable_video_instagram_reel_app_block_cypYXn": {
+          "type": "shopify://apps/shoppable-video-instagram-reel/blocks/app-block/f19e5d4b-198e-478b-9f10-15eb1964910e",
+          "settings": {
+            "carousel_name": "Homepage 1"
+          }
+        }
+      },
+      "block_order": [
+        "shoppable_video_instagram_reel_app_block_cypYXn"
+      ],
+      "settings": {}
+    },
+    "product_short_videos_WnCTMn": {
+      "type": "product-short-videos",
+      "blocks": {
+        "video_Dtk63p": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/🔥 Intel i7 Refurbished Laptop Review _ Best Student Laptop 2026_(1080P_HD).mp4",
+            "product": "",
+            "view_count": ""
+          }
+        },
+        "video_gL7eW6": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Inside NewJaisa Factory 💻 Refurbished Laptop Scam Truth_(1080P_HD).mp4",
+            "product": "",
+            "view_count": ""
+          }
+        },
+        "video_CGHDy8": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Lenovo Thinkpad Low Budget  Unboxing _ Under 1500 Rupees Laptop newJaisa _ Surujmedia995(1080P_HD).mp4",
+            "product": "",
+            "view_count": ""
+          }
+        },
+        "video_HVJTNj": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/I Bought A Refurbished 🔥 Laptop From New jaisa For programming Use 💻 _newjaisa _captainr2(1080P_HD).mp4",
+            "product": "",
+            "view_count": ""
+          }
+        },
+        "video_JWN6Pm": {
+          "type": "video",
+          "settings": {
+            "video": "shopify://files/videos/Insta.mov",
+            "product": "",
+            "view_count": ""
+          }
+        }
+      },
+      "block_order": [
+        "video_Dtk63p",
+        "video_gL7eW6",
+        "video_CGHDy8",
+        "video_HVJTNj",
+        "video_JWN6Pm"
+      ],
+      "name": "t:sections.product-short-videos.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "desktop_height": 500,
+        "mobile_height": 400,
+        "show_view_count": false,
+        "heading": "What's [Expert] Says",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_gxBfwQ": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 767px) {.image-containers {display: flex; flex-direction: column; align-items: center; position: static !important; margin-bottom: 15px; } .image-containers .award-image, .image-containers .hover-image {position: static !important; opacity: 1 !important; max-width: 180px; height: auto; object-fit: contain; margin-bottom: 5px; } .nse-awardcard {position: relative; top: 30px; margin-top: 23px; } .nse-awarddesc {margin-top: 30px !important; } .r2Standard-image {margin: 10px !important; height: 35px !important; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"awards-page-container\" style=\" max-width: 1200px; margin: auto; padding: 10px 20px;\">\n\n<h2 class=h2><strong>Our Wins? They’re <span style=\"color:#0DD688;\">Green and Clean</span></strong></h2>\n   \n    <div class=\"awards-grid\" style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;\">\n\n      <!-- AWARD TEMPLATE -->\n\n      <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logos_for_award-12.jpg?v=1742792592\" alt=\"ET Logo\" class=\"award-image\"  loading=\"lazy\"/>\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Artboard_1_2.jpg?v=1742791408\" alt=\"Award Image\" class=\"hover-image\" loading=\"lazy\"/>\n        </div>\n        <div class=\"award-title\" style=\" color: #0d77b6; font-weight: bold; margin-top: 10px; text-align: center;\">Top Performing Listed Indian MSME</div>\n        <div class=\"award-desc\" style=\"color: #555; margin-top: 10px;\">\n          Honored at the Economic Times, the Top Performing Listed Indian MSME award celebrates our excellence and outstanding contribution in MSME sector.\n        </div>\n      </div>\n\n      <!-- 2 AWARD TEMPLATE -->\n    \n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img class=\"r2Standard-image\" style=\" width: 100%; height: 40%;margin-top:70px; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/amtivo-logo-new.png?v=1753361030\" alt=\"ET Logo\" class=\"award-image\" loading=\"lazy\"/>\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/New_Jaisa_Technology_R2_Certificate_2025_1_1__page-0002.jpg?v=1753357164\" alt=\"Award Image\" class=\"hover-image\" loading=\"lazy\"/>\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \"> R2 Standard v3 Certification</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">Certified by Amtivo, NewJaisa proudly meets the R2v3 (Responsible Recycling) Standard, showcasing our commitment to responsible electronics reuse, downstream vendor management, and IT asset testing and repair.\n        </div>\n      </div>\n\n      <!-- 3 AWARD TEMPLATE -->\n     <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/cnbc.png?v=1732964877\" alt=\"ET Logo\" class=\"award-image\" loading=\"lazy\"/>\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/WhatsApp_Image_2024-08-06_at_12.01.05_PM.jpg?v=1722927637\" alt=\"Award Image\" class=\"hover-image\" loading=\"lazy\"/>\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">Retail & E-commerce SME of the Year</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n                  Honored at the HSBC-CNBC TV18 SME Champions Awards 2024, this title celebrates our leadership in transforming retail and e-commerce for the refurbished tech industry.\n        </div>\n      </div>\n      <!-- End AWARD TEMPLATE -->\n\n    </div>\n\n    <div class=\"back-link\" style=\"text-align: center; margin-top: 30px;\">\n      <a href=\"https://newjaisa.com/pages/about-newjaisa?view=award-page\" style=\"color: white; text-decoration: none; padding: 7px 20px;\n      font-size: 14px; border-radius: 50px; display: inline-block; font-weight: bold; transition: background 0.3s ease;\">View More</a>\n    </div>\n  </div>\n\n<style>\n.award-card:hover {\n  transform: translateY(-5px);\n}\n.image-containers {\n  height: 180px;\n}\n.hover-image {\n  opacity: 0;\n}\n.award-card:hover .hover-image {\n  opacity: 1;\n}\n.award-card:hover .award-image {\n  opacity: 0;\n}\n.award-title {\n  font-size: 16px;\nmargin-top: 10px;\ntext-align:center;\n}\n.award-desc {\n  font-size: 14px;\n  margin-top: 10px;\n}\n.back-link a {\n  background: #0d77b6;\n}\n.back-link a:hover {\n  background: #03b4d7;\n}\n\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 10
+      }
+    },
+    "blog_posts_khM3pz": {
+      "type": "blog-posts",
+      "blocks": {
+        "post_EjpAw3": {
+          "type": "post",
+          "settings": {
+            "article": "technology/the-cost-benefit-analysis-of-buying-refurbished-laptops"
+          }
+        },
+        "post_B3MaEq": {
+          "type": "post",
+          "settings": {
+            "article": "technology/refurbished-laptops-vs-used-laptops-key-differences-you-need-to-know"
+          }
+        },
+        "post_F8MpNj": {
+          "type": "post",
+          "settings": {
+            "article": "technology/the-complete-guide-to-refurbished-desktops-for-small-businesses"
+          }
+        },
+        "post_8hLzWm": {
+          "type": "post",
+          "settings": {
+            "article": "technology/refurbished-laptops-for-students-the-perfect-blend-of-affordability-and-functionality"
+          }
+        },
+        "post_MewkmJ": {
+          "type": "post",
+          "settings": {
+            "article": "technology/tech-trends-2025-why-refurbished-electronics-are-the-future"
+          }
+        },
+        "post_GCKckC": {
+          "type": "post",
+          "settings": {
+            "article": "technology/what-to-check-before-purchasing-a-refurbished-macbook"
+          }
+        }
+      },
+      "block_order": [
+        "post_EjpAw3",
+        "post_B3MaEq",
+        "post_F8MpNj",
+        "post_8hLzWm",
+        "post_MewkmJ",
+        "post_GCKckC"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "heading": "[Eco] Tips & [Tech] Talks",
+        "highlight_style": "underline",
+        "blog_style": "carousel",
+        "card_layout": true,
+        "top_border_radius": false,
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "heading_alignment": "text-center",
+        "btn_text": "Button text",
+        "btn_link": "",
+        "button_size": "large",
+        "button_alignment": "center",
+        "button_as_link": false,
+        "show_date": true,
+        "show_author": true,
+        "show_excerpt": true,
+        "article_image_ratio": "square",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 30
+      }
+    },
+    "collapsible_content_Jy9NbK": {
+      "type": "Collapsible-content",
+      "blocks": {
+        "text_DxKADg": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">Why Choose Refurbished Laptops?</a>",
+            "page_content": "",
+            "description": "<ol><li><strong>Affordability:</strong>Refurbished laptops are often sold at a fraction of the cost of a new laptop. This means that you can get a high-quality laptop that fits your budget.</li><li><strong>Environmentally friendly:</strong>When you buy a refurbished laptop, you're helping to reduce electronic waste. Electronic waste is a significant problem worldwide, and by recycling electronic devices like laptops, we can help reduce the amount of waste that ends up in landfills.</li><li><strong>Quality:</strong>Refurbished laptops are tested and repaired by professionals to ensure that they're in good condition. This means that you can get a high-quality laptop that's just like new.</li></ol>"
+          }
+        },
+        "text_eW4TAT": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">What are some benefits of buying a refurbished laptop from NewJaisa?</a>",
+            "page_content": "",
+            "description": "<p>There are several benefits to buying a refurbished laptop from Newjaisa. First and foremost, our refurbished laptops are significantly more affordable than buying a brand new laptop, making it a great option for customers on a tight budget. Additionally, buying a refurbished laptop from Newjaisa helps reduce electronic waste by extending the life of an existing device, and it's a more environmentally - friendly option than buying a new laptop.</p>"
+          }
+        },
+        "text_bEXPGn": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">How do we know about the support and warranty services at NewJaisa?</a>",
+            "page_content": "",
+            "description": "<p>At Newjaisa we provide a 1 year warranty to all customers for our every product. and Customer Support for our users. Any customer can contact 80884 03455 (Mon-Sat between 10AM to 7PM) or drop the mail at -<a href=\"mailto:support@newjaisa.com\">support@newjaisa.com</a></p>"
+          }
+        },
+        "text_MkYg7f": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">How do I Return or Cancel an Order?</a>",
+            "page_content": "",
+            "description": "<ul><li>If, for any reason, You are not completely satisfied with a purchase We invite You to review our policy on refunds and returns. The following terms are applicable for any products that You purchased with Us. You are entitled to return your order within 14 days of receiving it.To start a return, you can contact us at support@newjaisa.com. If your return is accepted, we’ll send you instructions on how and where to send your package. Items sent back to us without first requesting a return will not be accepted. For Return/Replacement Queries you can reach out to us on :</li><li>Email ID :<a href=\"mailto:support@newjaisa.com\">support@newjaisa.com</a></li><li>Contact no. : 808840 03455 (Mon-Sat between 10AM to 7PM)</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_DxKADg",
+        "text_eW4TAT",
+        "text_bEXPGn",
+        "text_MkYg7f"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "style": "vertical",
+        "heading": "<strong>4 questions</strong> people always ask",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "enable_blur_overlay": true,
+        "default_open": "none",
+        "heading_color": "#000000",
+        "description_color": "#000000",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 20
+      }
+    },
+    "custom_liquid_tAnfXK": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".know-more {width: fit-content; border: none; outline: none; padding: 5px 8px; font-weight: 600; color: white; background-color: #0d77b6; border-radius: 3px; cursor: pointer;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<button class=\"know-more\"><a href=\"https://newjaisa.com/pages/get-quick-answers\" style=\"text-decoration:none;color:white\">Know More</a></button>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "slideshow_3PV3xy",
+    "multi_column_FLjhEF",
+    "custom_liquid_J4eEJH",
+    "featured_collection_iBJPrA",
+    "1742561645b26974ec",
+    "1771394697b3237211",
+    "collection_carousel_PG3dar",
+    "custom_liquid_ND9VaB",
+    "collection_tab_ty6E3Q",
+    "accordion_boxes_Pmf8wR",
+    "custom_liquid_efbbmX",
+    "rich_text_YcAhaV",
+    "video_banner_DMbgDi",
+    "rich_text_aiKKQa",
+    "custom_liquid_zBnMcT",
+    "before_after_image_6tnzjw",
+    "logo_list_zHGrgg",
+    "custom_liquid_R8BkGD",
+    "rich_text_LEp6ft",
+    "1764938047a8da5c87",
+    "product_short_videos_WnCTMn",
+    "custom_liquid_gxBfwQ",
+    "blog_posts_khM3pz",
+    "collapsible_content_Jy9NbK",
+    "custom_liquid_tAnfXK"
+  ]
+}

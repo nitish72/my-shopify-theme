@@ -1,0 +1,118 @@
+{% liquid
+  assign preorder = false
+  if settings.enable_preorder and current_variant.inventory_policy == 'continue' and current_variant.inventory_quantity <= 0
+    assign preorder = true
+  endif
+%}
+<div><input name="checkout" style="display: none;" pvc-override="true" pvc-atc-override="true" /><input name="checkout" style="display: none;" pvc-override="true" pvc-atc-override="true" /></div> 
+<div
+  style="cursor:pointer;color:blue;width:100%;display:flex;align-items:center;justify-content:center;margin-bottom:25px;background-color:white !important;border:1px solid #0d77b6;border-radius:50px;padding:10px 20px;min-height:42px;"
+  class="live-pdp-btn"
+  onclick="Popin('open')"
+>
+  <img
+    style="width:24px;height:24px;"
+    src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/zoom.png?v=1747300866"
+  >
+  &nbsp;&nbsp;
+  <span>|</span>
+  &nbsp;&nbsp;
+  <img
+    class="live-icon"
+    style="width:50px;"
+    src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/live_2.png?v=1747463063"
+  >
+  &nbsp;&nbsp;
+  <span style="color:#0d77b6;font-size:14px;font-weight:800;"> Store</span>
+</div>
+<div class="pdp-action-wrapper">
+  {% comment %}
+    {% if stickyProduct %}
+      {{ quantitySelectorBlock }}
+    {% endif %}
+  {% endcomment %}
+  <button
+    style="font-szie:14px !important;"
+    {% unless stickyProduct %}
+      id="AddToCart-{{ formid }}"
+    {% endunless %}
+    type="submit"
+    name="add"
+    class="ATC {% if stickyProduct %}large-btn button{% else %} medium-btn button{% endif %}{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+    {% if stickyProduct %}
+      data-form="{{ formid }}"
+    {% endif %}
+    data-add-to-cart
+    {% if settings.Cart_type == 'drawer' %}
+      data-side-drawer-open
+    {% endif %}
+    {% if current_variant.available == false %}
+      disabled="true"
+      data-sold-out
+    {% endif %}
+
+    {% unless current_variant.available %}
+      disabled
+    {% elsif settings.enable_terms_checkbox and settings.terms_conditions_text != blank %}
+      disabled
+    {% endunless %}
+    data-product-title-atc="{{ product.title }}"
+    data-product-id-atc="{{ product.id }}"
+    data-product-price-atc="{{ current_variant.price | divided_by: 100 }}"
+    data-shop-currency-atc="{{ shop.currency }}"
+  >
+    {%- unless current_variant.available -%}
+      <span>{{ 'products.product.sold_out' | t }}</span>
+    {%- else -%}
+      {%- if preorder -%}
+        <span>{{ 'products.product.preorder' | t }}</span>
+      {%- else -%}
+        <span>{{ 'products.product.add_to_cart' | t }}</span>
+      {%- endif -%}
+    {%- endunless -%}
+  </button>
+
+  {% unless stickyProduct %}
+    {%- if block.settings.show_dynamic_checkout and current_variant.available -%}
+      <!-- {{ form | payment_button }} -->
+      {% if product.selected_or_first_available_variant.available %}
+        <div class="breeze_button" style="position: relative;">
+          <breeze-button
+            class="product-form_breezeButton beginCheckoutBuyNow"
+            data-product-title-check="{{ product.title }}"
+            data-product-id-check="{{ product.id }}"
+            data-product-price-check="{{ current_variant.price | divided_by: 100 }}"
+            data-shop-currency-check="{{ shop.currency }}"
+            productdata="{{ product | json | base64_encode }}"
+            selectedproductvariantdata="{{ product.selected_or_first_available_variant | json | base64_encode }}"
+            buttonradius="50px"
+            buttoncolor="#ffffff"
+            buttonhovercolor="#0D77B6"
+            buttontextcolor="#0D77B6"
+            texthovercolor="#f7ede2"
+            buttonborder="1px solid #0D77B6"
+            checkouttext="Buy it now"
+            buynowtext="Buy it now"
+            buttonfontsize="14px"
+            letterspacing="0.01em"
+            fontfamily="Inter, sans-serif"
+            buttonfontweight="600"
+            buttonminheight="50px"
+            buttonminwidth="90px"
+            buttonpadding="11px 20px 11px 20px"
+            enable="{{ product.selected_or_first_available_variant.available }}"
+            showlogo="false"
+            logocolor="#ffffff"
+            logohovercolor="#ffffff"
+          >
+          </breeze-button>
+          <div
+            id="breeze-area-cover"
+            onclick="clickBreezeButton_productPage('product_page')"
+            style="position: absolute; cursor: pointer;height:100%; width:100%; display:block; top:0; z-index: 10;"
+          ></div>
+        </div>
+      {%- endif -%}
+    {%- endif -%}
+  {% endunless %}
+</div>

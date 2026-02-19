@@ -1,0 +1,503 @@
+{% capture productStickyBlocks %} 
+    {%- for block in section.blocks -%}
+    {%- case block.type -%}
+      
+      {%- when 'vendor' -%}
+       {% if block.settings.sticky_form and product.vendor %}
+          <p class="product-detail-item">
+            {% liquid
+              if product != blank
+                echo product.vendor | strip_html
+              else
+                echo 'onboarding.vendor' | t
+              endif
+            -%}
+          </p>
+       {% endif %}
+      {%- when 'text' -%}
+       {% if block.settings.sticky_form and block.settings.text != blank  %}
+         <!-- <p class="product-detail-item" style="margin-bottom:3%;">
+          {{ block.settings.text }}   
+        </p> -->
+        <!-- <div style="display:flex;justify-content:flex-start;align-items:center;margin-bottom:2%;">
+           <img style="width: 45px; margin-right: 8px; " src="https://cdn.shopify.com/s/files/1/0709/1768/5563/t/2/assets/603px-Amazon_logo.svg?v=6760685229035627741680502637" />
+           <span style="margin-bottom:1%;" class="text-var-price-2"  data-regular-price></span>
+        </div> -->
+         <div class="calc-parent-2" style="margin-bottom:25px;padding:5px;border-radius:6px;border:1px solid #0D77B6;cursor:pointer;background-color:white;">
+            <div style="" class="calculator">
+                <div style="display:flex;justify-content:space-between;align-items:center;gap:15px;" class="saving-btn">
+                    <p style="font-size:14px;font-weight:700;color:#0D77B6;">Why Pay More? </p>
+                </div>
+            <div style="display:none;">
+              <label class="label2">Amazon Price : </label>
+              ₹<span style="margin-bottom:1%;" class="amazonCurrentPriceSticky" data-regular-price></span><br>
+              <label class="label2">NewJaisa Price : </label>
+              ₹<span style="margin-bottom:1%;" class="currentPriceSticky" data-regular-price></span><br>
+              <label class="label2">Warranty Worth : </label>
+              ₹<span style="margin-bottom:1%;" class="warrantyWorth">1500</span><br>
+              <label class="label2">Quick Heal Total Security Worth : </label>
+              ₹<span style="margin-bottom:1%;" class="warrantyWorth">1909</span>
+            </div>
+
+
+          
+               <div class="saving-result"  style="color:#000;font-size:14px !important;">
+             
+              <div class="label3" style="font-size:14px !important;color:black;display:flex;justify-content:flex-start;align-items:center;">Save &nbsp;<span class="buyback-text-sticky" style="display: inline;font-size:14px;color:#0faf6f;font-weight:bold;"></span> &nbsp;<span>compared</span>&nbsp;<span>to</span> &nbsp; 
+                <img style="width: 42px; margin-right: 8px;margin-top:8px; " src={{ 'amazon.png' | asset_url }} /> 
+               <a class="breakdown-btn" style="font-size:11px; font-weight:600;background-color:#0DD688;color:white;padding:2px 3px;border-radius:3px;letter-spacing:1px;">View Savings Breakdown</a>
+              </div>
+           
+             
+             
+             
+            
+          </div>
+        
+      </div>
+    <div id="infoModal2" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background-color:rgba(0,0,0,0.7); z-index:1000;">
+    <div style="position:relative; margin:auto; padding:20px; background:white; width:90%;max-height:70%; overflow-y:auto; border-radius:10px; top:55%; transform:translateY(-50%);">
+    <div>
+        <div style="display:none;">
+        <label class="label2">Amazon Price : </label>
+        ₹<span style="margin-bottom:1%;" class="amazonCurrentPriceSticky" data-regular-price></span><br>
+        <label class="label2">NewJaisa Price : </label>
+        ₹<span style="margin-bottom:1%;" class="currentPriceSticky" data-regular-price></span><br>
+        <label class="label2">Warranty Worth : </label>
+        ₹<span style="margin-bottom:1%;" class="warrantyWorth">1500</span><br>
+        <label class="label2">Quick Heal Total Security Worth : </label>
+        ₹<span style="margin-bottom:1%;" class="warrantyWorth">1909</span>
+        </div>
+      <div style="display:flex;justify-content:flex-start;align-items:center;gap:8px;">
+        <div style="display:flex;justify-content:flex-start;align-items:center;gap:5px">
+          <span style="font-size:16px;font-weight:600;">Without Buyback</span>
+          <input 
+            type="radio" 
+            name="tableToggle" 
+            value="1" 
+            checked 
+            style="width:20px;height:20px;padding:0;margin:0;cursor:pointer;min-height:0px;" 
+            onclick="toggleTable(this)"/>
+        </div>
+        <div style="display:flex;justify-content:flex-start;align-items:center;gap:5px;">
+          <span style="font-size:16px;font-weight:600;">With Buyback</span>
+          <input 
+            type="radio" 
+            name="tableToggle" 
+            value="2"  
+            style="width:20px;height:20px;padding:0;margin:0;cursor:pointer;min-height:0px;"
+            onclick="toggleTable(this)"//>
+        </div>
+      </div>
+      <div style="overflow-x:scroll;" class="savings-table" id="withoutBB">
+      <h4 style="margin:1% 0%;">Save More By Shopping at NewJaisa</h4>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Marketplaces</th>
+            <th>NewJaisa</th>
+            <th>Worth/Value Saved</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Price</th>
+            <td>₹<span class="amazonCurrentPrice3" data-regular-price></span></td>
+            <td>₹<span class="currentPrice3" data-regular-price></span></td>
+            <td>₹<span class="dif2" data-regular-price></span></td>
+          </tr>
+          <tr>
+            <th>Warranty</th>
+            <td>6 months</td>
+            <td>12 months</td>
+            <td>₹1500</td>
+          </tr>
+          <tr>
+            <th>Antivirus</th>
+            <td>No</td>
+            <td>Free Quick Heal Total Security (1 year)</td>
+            <td>₹1909</td>
+          </tr>
+        <tr>
+            <th style="border:none !important;font-size:18px;font-weight:700;">Total</th>
+            <td style="border:none !important;"></td>
+            <td style="border:none !important;"></td>
+            <td style="border:none !important;font-size:18px;font-weight:700;color:#FFC72C !important;" class="total-saved"></td>
+          </tr>
+          <tr class="buyback-row">
+            <th>Buyback</th>
+            <td>No</td>
+            <td>Yes</td>
+            <td>50% of purchased amount <span style="font-style:italic;">*T&C Apply</span></td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+      <div style="overflow-x:scroll;display:none;" class="savings-table" id="withBB">
+      <h4 style="margin:1% 0%;">Maximize Your Savings: Buyback for Greater Assurance!</h4>
+      <a style="color:#E50047;font-weight:600;" href="https://newjaisa.com/pages/buy-back-policy">Click to View Buyback Policy</a>
+      <table>
+        <thead>
+          <tr>
+            <th></th>
+            <th>Marketplaces</th>
+            <th>NewJaisa</th>
+            <th>Worth/Value Saved</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Price</th>
+            <td>₹<span class="amazonCurrentPriceBB" data-regular-price></span></td>
+            <td>₹<span class="currentPriceBB" data-regular-price></span></td>
+            <td>₹<span class="difBB2" data-regular-price></span></td>
+          </tr>
+          <tr>
+            <th>Warranty</th>
+            <td>6 months</td>
+            <td>12 months</td>
+            <td>₹1500</td>
+          </tr>
+          <tr>
+            <th>Antivirus</th>
+            <td>No</td>
+            <td>Free Quick Heal Total Security (1 year)</td>
+            <td>₹1909</td>
+          </tr>
+          <tr class="">
+            <th>Buyback</th>
+            <td>No</td>
+            <td>Yes</td>
+            <td style="cursor:pointer;"  onclick="window.open('https://newjaisa.com/pages/buy-back-policy', '_blank')"><span  class="currentPriceBBPrice"></span> (50% of purchased amount)<span style="font-style:italic;">*T&C Apply</span></td>
+          </tr>
+        <tr>
+            <th style="border:none !important;font-size:18px;font-weight:700;">Total</th>
+            <td style="border:none !important;"></td>
+            <td style="border:none !important;"></td>
+            <td style="border:none !important;font-size:18px;font-weight:700;color:#FFC72C !important;" class="total-saved-with-buyback"></td>
+          </tr>
+          
+          
+        </tbody>
+      </table>
+        <p style="color:#0D77B6;font-size:14px;cursor:pointer;" onclick="window.open('https://newjaisa.com/pages/buy-back-policy', '_blank')">**You will get upto 50% of purchased amount, if buybacked under 1 year of purchase</p>
+    </div>
+    </div>
+        <button id="closeModal2" style="background-color:#0D77B6; color:white; border:none; padding:10px; border-radius:5px; cursor:pointer;margin-top:1%;">Close</button>
+    </div>
+</div>
+</div>
+       
+         
+         
+       {% endif %}
+      {%- when 'payu_widget' -%}
+      {% render 'payu-block', payu_amount: product.price %}
+      {%- when 'rating' -%}
+       {% if block.settings.sticky_form %}
+        {% render 'reviews-without-count', cardProduct: product %}
+       {% endif %}
+      {%- when 'price' -%}
+      <!-- and product.available -->
+       {% if block.settings.sticky_form  %}
+        {% liquid
+          assign compare_at_price = current_variant.compare_at_price
+          assign price = current_variant.price
+          assign money_price = price | money
+          assign amazon_price = price | times: 1.025
+          assign offText = 'Off'
+        %}
+    <!-- <div style="width:fit-content;display:flex;justify-content:flex-start;align-items:center;margin-right:3px;border:1px solid #0D77B6;border-radius:20px;padding:0px 4px;margin-bottom:4px">
+      <img style="height:12px !important;width:18px !important;"  src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logo-sign.webp?v=1729932954' }}>
+      <span style="font-size:12px;color:#0D77B6;font-weight:600;margin-bottom:0px;">NJ Assured</span>
+    </div> -->
+        <div
+          class="product-price no-js-hidden"
+          data-saving-status="{{ discountPercent }}"
+          data-saving-type="{{ settings.sale_label_type }}"
+          
+          data-price
+          {{ block.shopify_attributes }}
+        >
+          <!-- <span class="price-item actual-price {% if priceTag != false %}h3{% endif %}" data-regular-price>
+            {{- money_price| replace: '.00', '' -}}
+          </span> -->
+          <span class="price-item actual-price {% if priceTag != false %}h3{% endif %}" data-regular-price>
+            {{- money_price | replace: '.00', '' | replace: 'Rs.', '₹' -}}
+          </span>
+          
+           <div id="amazonLink" style="display:none;">
+              {{ product.metafields.product.amazon_link.value }}
+            </div>
+          <!-- <span
+            class="price-item compare-price {% unless compare_at_price > price  %} hidden{% endunless %}"
+            data-compare-price
+          >
+            {{ compare_at_price | money| replace: '.00', ''| replace: 'Rs.', '₹'  }}
+          </span> -->
+          {% if discountPercent %}
+            <span
+              class="product-percent-off {% unless compare_at_price > price %}hidden{% endunless %}"
+              data-price-saving
+            >
+              {% if settings.sale_label_type == 'percent-off' %}
+                {{ compare_at_price | minus: price | times: 100 | divided_by: compare_at_price | append: '% ' }}
+                {{ offText }}
+              {% else %}
+                {% comment %}
+                    {{ compare_at_price | minus: price | money| replace: '.00', ''  | replace: 'Rs.', '₹' }}
+                {% endcomment %}
+              
+                 {{ compare_at_price | minus: price | times: 100 | divided_by: compare_at_price | append: '% ' }}
+                {{ offText }}
+              {% endif %}
+            </span>
+          {% endif %}
+          <span class="hidden">{{ 'products.product.price.unit_price' | t }}</span>
+          <span
+            class="product-unit-price {% if unitSize %}text-xsmall{% else %}text-small{% endif %} {% unless current_variant.unit_price_measurement %} hidden{% endunless %}"
+            data-unit-price
+          >
+            {{ current_variant.unit_price | money }} /
+            {% if current_variant.unit_price_measurement.reference_value != 1 -%}
+              {{- current_variant.unit_price_measurement.reference_value -}}
+            {%- endif %}
+            {{ current_variant.unit_price_measurement.reference_unit }}
+          </span>
+          <span data-soldout-text class="text-small hidden">
+            {%- unless current_variant.available -%}{{ 'products.product.sold_out' | t }}{%- endunless -%}
+          </span>
+          {% unless block.settings.hide_shipping_content %}
+            {%- if cart.taxes_included or shop.shipping_policy.body != blank -%}
+              <p class="text-small product-tax-shipping">
+                {%- if cart.taxes_included -%}
+                  {{ 'products.product.include_taxes' | t }}
+                {%- endif -%}
+                {%- if shop.shipping_policy.body != blank -%}
+                  {{ 'products.product.shipping_policy_html' | t: link: shop.shipping_policy.url }}
+                {%- endif -%}
+              </p>
+            {%- endif -%}
+          {% endunless %}
+        </div>
+        {% if product != blank %}
+          {%- assign product_form_installment_id = 'product-form-installment-' | append: formid %}
+          {%- form 'product', product, id: product_form_installment_id -%}
+            <input
+              type="hidden"
+              name="id"
+              value="{{ product.selected_or_first_available_variant.id }}"
+              disabled
+            >
+            {{ form | payment_terms }}
+          {%- endform -%}
+        {% endif %}
+     {% endif %}
+   
+      {% when 'sku' %}
+       {% if block.settings.sticky_form %}
+          {% if current_variant.sku != blank %}
+            <p
+              class="product-detail-item"
+              data-variant-sku
+              {{ block.shopify_attributes }}
+            >
+              {{ current_variant.sku }}
+            </p>
+          {% endif %}
+      {% endif %}
+      {%- when 'buttons' -%}
+      {% if block.settings.sticky_form %}
+        <div class="pdp-form-action-wrapper" {{ block.shopify_attributes }}>
+          {% if settings.enable_terms_checkbox and settings.terms_conditions_text != blank %}
+            <div class="terms-conditions-block" data-terms-conditions {% unless current_variant.available %} style="display:none;" {% endunless %}>
+              <div class="checkbox-box">
+                <input type="checkbox" class="checkbox-input" name="terms-conditions" value="" id="terms-conditions" data-product-terms>
+                <span class="checkbox-tick"></span>
+                <label class="filter-hand-icon" for="terms-conditions" title="terms-conditions">{{ settings.terms_conditions_text }}</label>
+              </div>
+            </div>
+        {% endif %}
+        <div class="product_form_wrapper">
+          {% if product != blank %}
+            {% form 'product', product, id: formid,
+              class: 'form',
+              novalidate: 'novalidate',
+              data-type: 'add-to-cart-form' %}
+              <script type="application/json" data-product-variants>
+                {{ product.variants | json }}
+              </script>
+              <input
+                type="hidden"
+                name="id"
+                value="{{ current_variant.id }}"
+                disabled
+              >
+                <input type="hidden" name="quantity" value="1" data-sticky-input>
+              {%- liquid
+                assign gift_card_recipient_feature_active = false
+                if block.settings.show_recipient_form and product.gift_card?
+                  assign gift_card_recipient_feature_active = true
+                endif
+              %}
+              {% if gift_card_recipient_feature_active %}
+                {% render 'gift-card-recipient-form', product: product, form: form, section: section %}
+              {% endif %}
+              <div class="form-message error hidden" data-form-error></div>
+              {% render 'product-form-buttons' product:product,section:section,block:block,current_variant:current_variant,formid:formid,form:form %}
+            {% assign multiplierValue = block.settings.add_multipliers | split: ',' %}
+              {% if multiplierValue != blank %}
+             <div class="with-add-multipliers">
+              {% for multiplier in multiplierValue %}
+                {% if multiplier != blank %}
+                <div class="add-multiplier">
+                  <button type="button" class="btn btn--add-multiplier" data-value="{{ multiplier }}" data-add-multiplier>×{{ multiplier }}</button>
+                </div>
+                  {% endif %}
+                  {% endfor %}
+                </div>
+              {% endif %}
+            {% endform %}
+          {% else %}
+            <div class="pdp-action-wrapper">
+              <button type="submit" class="medium-btn button{% if settings.enable_button_shadow %} button-shadow{% endif %}" disabled="true">
+                <span>{{ 'products.product.sold_out' | t }}</span>
+              </button>
+            </div>
+          {% endif %}
+        </div>
+        </div>
+        {% endif %}
+    
+      {% comment %}Start Inventrory Status 21st Nov{% endcomment %}
+      {% when 'inventory-status' %}
+  {% if block.settings.sticky_form %}
+    {% if block.settings['inventory-status'] %}
+      {% assign stockValue = 5 %}
+
+      {% if current_variant.inventory_quantity <= stockValue and current_variant.available %}
+        <div
+          class="product-block inventory-counter"
+          data-stock="{{ current_variant.inventory_quantity }}"
+          data-min="{{ stockValue }}"
+          data-product-inventory-bar-wrapper
+        >
+          <ul>
+            <li
+              class="inventory-low-stock lowstock"
+              data-inventory-status
+            >
+              {% if current_variant.inventory_management != blank %}
+                {% render 'icons', icon: 'instock' %}
+                <span class="product-inventory-count">
+                  {{ current_variant.inventory_quantity }} Low stock
+                </span>
+              {% endif %}
+            </li>
+          </ul>
+        </div>
+      {% endif %}
+
+    {% endif %}
+  {% endif %}
+{% comment %}End Inventrory Status 21th nov{% endcomment %}
+     
+      {% when 'pickup' %}
+        {% if block.settings.sticky_form %}
+        {%- assign pickupAvailabilities = current_variant.store_availabilities | where: 'pick_up_enabled', true -%}
+        {% if pickupAvailabilities.size > 0 %}
+          <div
+            class="pickup-availability__container"
+            id="pickup-availability__container"
+            data-root-url="{{ routes.root_url }}"
+            {% if current_variant.available and pickupAvailabilities.size > 0 %}
+              available
+            {% endif %}
+            data-pickup-availability{{ block.shopify_attributes }}
+          >
+            {%- render 'pickup-availability-content',
+              product: product,
+              current_variant: current_variant,
+              showList: false
+            -%}
+          </div>
+        {% endif %}
+       {% endif %}
+      {% when 'query_form' %}
+      {% if block.settings.sticky_form %}
+        <div class="ask-question">
+          <a
+            href="#productQueryForm"
+            class="variant-info hyperlink"
+            data-side-drawer-open
+          >
+            {% render 'icons', icon: 'question' %}
+            <span>{{ block.settings.title }}</span>
+          </a>
+          {%- liquid
+            if block.settings.title != blank
+              render 'product-query-form', block: block, formTrigger: false
+            endif
+          -%}
+        </div>
+        {% endif %}
+      {% when 'shareicons' %}
+        {% if block.settings.sticky_form %}
+          {% if section.blocks.size > 1 %}
+            <div class="share-icons-parent">
+              <span class="share-icons">{{ 'products.product.share' | t }}:</span>
+              {% render 'social-sharing-icons',
+                block: block,
+                share_title: product.title,
+                share_permalink: product.url,
+                share_image: product
+              %}
+            </div>
+          {% endif %}
+        {% endif  %}
+  
+      {% when 'payment-icons' %}
+        {% if block.settings.sticky_form %}
+          {% if block.settings.enable_payment_icons %}
+             <div class="product-payments">
+              <ul class="unstylish-list list-payment">
+                {%- for type in shop.enabled_payment_types -%}
+                  <li class="list-payment-item">
+                    {{ type | payment_type_svg_tag: class: 'icon' }}
+                  </li>
+                {%- endfor -%}
+              </ul>
+             </div>
+           {% endif  %}
+        {% endif  %}
+    {% endcase %}
+  {% endfor %}
+  
+  {% endcapture %}
+
+{% capture productStickyComplementaryBlocks %} 
+    {%- for block in section.blocks -%}
+      {%- case block.type -%}
+        {% when 'complementary_products' %}
+            {% if block.settings.sticky_form %}
+              {%- liquid
+                render 'complementary-products', product , section, block: block
+              -%}
+            {% endif %}
+      {% endcase %}
+    {% endfor %}
+  {% endcapture %}
+{% if productStickyBlocks != blank or productStickyComplementaryBlocks != blank %}
+  <div class="product-right-content-sticky d-none d-xl-block">
+    {% if productStickyBlocks != blank %}
+      <div class="product-right-content-sticky-inner">
+        {{ productStickyBlocks }}
+      </div>
+    {% endif %}
+    {% if productStickyComplementaryBlocks != blank %}
+      {{ productStickyComplementaryBlocks }}
+    {% endif %}
+  </div>
+{% endif %}

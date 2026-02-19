@@ -1,0 +1,164 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_BmkTAP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_BqFVtY": {
+          "type": "heading",
+          "settings": {
+            "heading": "Explore Our channel [Partners]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        },
+        "text_m76hxh": {
+          "type": "text",
+          "settings": {
+            "text": "<p>These are our offline distributor partners. Many more coming up near you.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_BqFVtY",
+        "text_m76hxh"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 5
+      }
+    },
+    "rich_text_KMKFww": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_ANg7ej": {
+          "type": "heading",
+          "settings": {
+            "heading": "NewJaisa Partners Now in [2 Cities]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h4",
+            "seo_heading": "h4"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ANg7ej"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_3bNjaW": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"outer-map-container\" style=\"display: flex; justify-content: center;\">\n  <div class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Miracle Tech Distributors | Mumbai</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Email : channels@miracletech.in<br>\n          Phone : +91 8425852221 <br>\n          Patel Shopping Centre, 212, 2nd Floor,<br>\n         Sainath Rd, near Malad Subway, opposite Foodland Restaurant, Malad West, <br>\n          Mumbai,Maharashtra -400064, India\n        </span>\n      </div>\n\n      <div>\n       <iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d482321.518377867!2d72.2712938734375!3d19.189223700000007!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b6e3afb28af1%3A0xb5483a3589de4ba6!2sMiracle%20Tech%20Distributors%20Pvt.%20Ltd.%20-%20Laptops%20and%20Computers%2C%20Dealer%20and%20Distributor%20located%20in%20Mumbai%2C%20Malad!5e0!3m2!1sen!2sin!4v1751002821698!5m2!1sen!2sin\" \n        width=\"100%\" \n        height=\"100%\"\n         style=\"border:0;\" \n         allowfullscreen=\"\" \n         loading=\"lazy\" \n         referrerpolicy=\"no-referrer-when-downgrade\">\n    </iframe>\n        \n      </div>\n    </div>\n  </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "rich_text_BmkTAP",
+    "rich_text_KMKFww",
+    "custom_liquid_3bNjaW"
+  ]
+}

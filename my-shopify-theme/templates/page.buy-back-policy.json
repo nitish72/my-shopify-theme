@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "banner_image": "shopify://shop_images/Buy_back_policy.jpg",
+        "desktop_height": "200px",
+        "mobile_height": "100px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": false,
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "banner_background_color": "#ffffff",
+        "text_color": "",
+        "background_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_YDDegR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_WWt8Gc": {
+          "type": "heading",
+          "settings": {
+            "heading": "Terms and Conditions - Product Buyback Policy",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_WWt8Gc"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_38acx9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}",
+        "table td,th {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n <!--- <h1 class=\"h2\">Terms and Conditions - Product Buyback Policy</h1>--->\n  <p class=\"policy-title\">Eligibility</p>\n  <p class=\"policy-content\">To be eligible for the buyback program, customers must meet the following criteria:</p>\n  <ul class=\"policy-content\">\n    <li><b>1. </b> The product must be in good working condition without significant damage or wear.</li>\n    <li><b>2. </b> The original proof of purchase (invoice or receipt) must be provided.</li>\n    <li><b>3. </b>The return must include all original packaging, accessories, and documentation.</li>\n  </ul>\n\n  <p class=\"policy-title\">Exclusions</p>\n  <p class=\"policy-content\">NewJaisa reserves the right to refuse buyback of products that:</p>\n  <ul class=\"policy-content\">\n    <li><b>1. </b> Exhibit signs of intentional damage or misuse.</li>\n    <li><b>2. </b> Do not meet the specified eligibility criteria.</li>\n    <li><b>3. </b>Fall outside the stipulated time frames mentioned in this policy.</li>\n  </ul>\n\n  <p class=\"policy-title\">Buyback Percentage Calculation</p>\n  <p class=\"policy-content\">NewJaisa reserves the right to refuse buyback of products that:</p>\n  <ul class=\"policy-content\">\n    <li>\n      <b>1. </b> The buyback value is determined as a percentage of the product's original purchase price or the\n      equivalent configuration price (processor, generation, storage, etc.), whichever is lower at the time of\n      participating in the buyback policy.\n    </li>\n    <li><b>2. </b> The buyback percentage varies based on the time frame since purchase</li>\n  </ul>\n  <p class=\"policy-title\">Buyback Percentage:</p>\n\n <p class=\"policy-title\">Buyback Value Calculation:</p>\n\n<p class=\"policy-content\"> The Buyback Value will be calculated using the <strong>Reducing Balance Method</strong>. In this method, a depreciation of <strong>5% per month</strong> is applied on the <strong>remaining book value</strong> of the product, rather than on its original purchase price. </p>\n\n<ul class=\"policy-content\">\n    <li>\n        <b>1.</b> <strong>Months Elapsed –</strong> The number of full months since the product was purchased. (Each month is considered as 30 days.)\n    </li>\n    <li>\n        <b>2.</b> <strong>Reducing Depreciation Rate –</strong> The product’s value reduces by 5% reducing balance method on a compounding (reducing balance) basis or minimum depreciation of 12% applies, and the final buyback value will be calculated using whichever results in the higher deduction.\n    </li>\n</ul>\n\n<p class=\"policy-title\">Example Calculation:</p>\n\n<ul class=\"policy-content\">\n    <li>\n        <b>1.</b> If the product was purchased for <strong>₹10,000</strong>, \n        the minimum deduction of <strong>12%</strong> always applies.<br>\n        Minimum Buyback Value = ₹10,000 × 0.88 = <strong>₹8,800</strong>\n    </li>\n\n    <li>\n        <b>2.</b> After <strong>1 month</strong>, 5% monthly reducing balance applies:<br>\n        Month 1 Value = ₹10,000 × 0.95 = <strong>₹9,500</strong><br>\n        Final Buyback = Lower of (₹9,500, ₹8,800) = <strong>₹8,800</strong>\n    </li>\n\n    <li>\n        <b>3.</b> After <strong>2 months</strong>:<br>\n        Month 2 Value = ₹9,500 × 0.95 = <strong>₹9,025</strong><br>\n        Final Buyback = Lower of (₹9,025, ₹8,800) = <strong>₹8,800</strong>\n    </li>\n\n    <li>\n        <b>4.</b> After <strong>3 months</strong>:<br>\n        Month 3 Value = ₹9,025 × 0.95 = <strong>₹8,573.75</strong><br>\n        Final Buyback = Lower of (₹8,573.75, ₹8,800) = <strong>₹8,573.75</strong>\n    </li>\n\n    <li>\n        <b>5.</b> After <strong>12 months (1 year)</strong>:<br>\n        Value = ₹10,000 × (0.95<sup>12</sup>) ≈ <strong>₹5,404</strong><br>\n        Final Buyback = Lower of (₹5,404, ₹8,800) = <strong>₹5,404</strong>\n    </li>\n</ul>\n\n<p class=\"policy-content\">\n    This method ensures fair valuation by applying a minimum depreciation of 12% and \n    then calculating monthly depreciation at 5% on a reducing balance basis.  \n    The final buyback value is always the lower of the two, ensuring transparency and fairness.\n</p>\n\n  <p class=\"policy-title\">Process</p>\n  <ul class=\"policy-content\">\n    <li><b>1.</b> To initiate a buyback, customers must contact NewJaisa customer support.</li>\n    <li>\n      <b>2.</b> Customer support will provide detailed instructions on packaging and shipping the product for return.\n    </li>\n    <li>\n      <b>3.</b> Upon receipt and inspection of the product, the buyback value will be processed as a refund to the\n      original payment method or as store credit, per the customer's preference.\n    </li>\n    <li><b>4.</b> Pickup charges and consumable wear-and-tear charges will be applicable.</li>\n\n    <li>\n      <b>5.</b> Deductions will be applicable if any damages or any functional defects are found at the time of product\n      inspection\n    </li>\n    <li><b>6.</b> The value of the product will be credited only after all the verification process</li>\n  </ul>\n  <br>\n  <p class=\"policy-title\">Disclaimer</p>\n  <ul class=\"policy-content\">\n    <li>\n      <b>1.</b> NewJaisa reserves the right to modify the terms and conditions of this buyback policy without prior\n      notice.\n    </li>\n    <li>\n      <b>2.</b> The terms outlined in this policy are subject to change, and any updates will be communicated to\n      customers in advance.\n    </li>\n  </ul>\n  <br>\n\n  <p class=\"policy-title\">Agreement</p>\n  <ul class=\"policy-content\">\n    <li>\n      <b>1.</b> By participating in the buyback program, customers acknowledge and agree to abide by these terms and\n      conditions.\n    </li>\n  </ul>\n  <br>\n\n  <!-- CALCULATOR -->\n  <div style=\"width:100%;\">\n    <h4>Buyback Price Calculator</h4>\n\n    <div\n      style=\"width:100%;display:flex;align-items:flex-start;justify-content:flex-start;gap:10px;margin-top:20px;\"\n      class=\"buy-section\"\n    >\n      <div class=\"buy-cal\">\n        <div style=\"display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;margin-bottom:10px;\">\n          <label for=\"purchaseDate\">Enter Purchase Date:</label>\n          <input type=\"date\" id=\"purchaseDate\" required>\n        </div>\n        <div style=\"display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;margin-bottom:10px;\">\n          <label for=\"systemPrice\">Enter System Purchase Price (₹):</label>\n          <input type=\"number\" id=\"systemPrice\" required placeholder=\"9999\">\n        </div>\n\n        <div style=\"display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;margin-top:15px;\">\n          <button class=\"medium-btn button\" onclick=\"validateAndCalculate()\">Calculate</button>\n        </div>\n      </div>\n      <div class=\"table-main buy-table\">\n        <p id=\"result\" style=\"font-size:16px;font-weight:bold;margin-top:15px;\"></p>\n        <p>\n          <strong>Note : </strong>&nbsp;The calculated price is the maximum buyback value. Additional charges (due to\n          customer-induced damages) may apply based on the condition of the system.\n        </p>\n        <div\n          onclick=\"window.location.href='https://newjaisa.com/pages/return-policy-1#section3_2'\"\n          style=\"width:max-content;padding:4px 8px;border-radius:3px;background-color:#03B4D7;color:white;cursor:pointer;\"\n        >\n          View Customer Induced Charges\n        </div>\n      </div>\n    </div>\n  </div>\n<hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> Nov 19, 2025\n</p>\n</div>",
+        "text_alignment": "left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_YDDegR",
+    "custom_liquid_38acx9"
+  ]
+}

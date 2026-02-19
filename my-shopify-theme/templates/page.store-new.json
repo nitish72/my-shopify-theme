@@ -1,0 +1,232 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_gjzat9": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_pVjR4Y": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready for Discovery? Explore Our Stores Today!",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_pVjR4Y"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 5
+      }
+    },
+    "rich_text_rJeNzp": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_xzRzq3": {
+          "type": "heading",
+          "settings": {
+            "heading": "NewJaisa Physical Stores Now in [4 Major Cities]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h4",
+            "seo_heading": "h4"
+          }
+        }
+      },
+      "block_order": [
+        "heading_xzRzq3"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_MF38An": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div style=\"\" class=\"outer-map-container\">\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Bengaluru, Karnataka</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          38/39, 2nd Main Rd,<br>\n          next to Esteem Enclave, Esteem Enclave, <br>\n          Sarvobhogam Nagar, Arekere,<br>\n          Bengaluru, Karnataka 560076, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15556.80204839119!2d77.5618048!3d12.8948246!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbf6f0085bb%3A0xcde6f666b27b2935!2sNewJaisa%20Technologies%20PVT%20LTD!5e0!3m2!1sen!2sca!4v1687265390164!5m2!1sen!2sca\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!--  -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Aurangabad, Maharashtra</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Beside SBI Bank,<br>\n          Opposite Gate no. 1, MIT Campus,<br>\n          Beed Bypass, Chhatrapati Sambhajinagar.<br>\n          Aurangabad, Maharashtra - 431010, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          frameborder=\"0\"\n          scrolling=\"no\"\n          marginheight=\"0\"\n          marginwidth=\"0\"\n          src=\"https://maps.google.com/maps?q=newjaisacomputershopeeaurangabad&amp;t=m&amp;z=12&amp;output=embed&amp;iwloc=near\"\n          title=\"%3$s\"\n          aria-label=\"%3$s\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Ambattur -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Ambattur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Plot No. 43, T.S No.8,<br>\n          C.T.H Road, Krishnapuram, Ambattur, <br>\n          Chennai,Tamil Nadu-600053, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3885.642305098028!2d80.1482237!3d13.121831799999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5263aa1979ab99%3A0x1917e16b46fae5fc!2sPoorvika%20Mobiles%20Ambattur%20-%20Opp%20to%20Singapore%20Shopping.%20Buy%20Latest%20Mobiles%2C%20Laptops%2C%20Premium%20Gadgets%2C%20Mobile%20Accessories%20etc.!5e0!3m2!1sen!2sin!4v1745579490318!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Annanagar -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Annanagar</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No.164,<br>\n          Second Avenue, Anna Nagar West, <br>\n          Chennai, Tamil Nadu-600040, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d15544.866200709926!2d80.2031308!3d13.0854579!3m2!1i1024!2i768!4f13.1!2m1!1sPoorvika%20Annanagar!5e0!3m2!1sen!2sin!4v1745579835381!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Chromepet -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Chromepet</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Old No: 285, New No: 206,<br>\n          Gst Road, Chromepet, (Near Chrompet Bus Stand), <br>\n          Chennai, Tamil Nadu-600044, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.3178709934523!2d80.1397771!3d12.951500199999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525fad76510dcf%3A0x9cea2e49f3d13629!2sPoorvika%20Appliances%20Chromepet.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745580576286!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Dharmapuri -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Dharmapuri</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          TS.No 28 to 42,<br>\n          Mohammed Ali Club Road, Near Bus Stand, <br>\n          Dharmapuri, Tamil Nadu-636701, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3900.644815761004!2d78.15747212695308!3d12.136437000000015!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bac16f8a8ffcd83%3A0xe1b43b0a00fe8add!2sPoorvika%20Mobiles%20Dharmapuri.%20Buy%20Latest%20Mobiles%2C%20Laptops%2C%20Premium%20Gadgets%2C%20Mobile%20Accessories%20etc.!5e0!3m2!1sen!2sin!4v1745581325875!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Kanchipuram -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Kanchipuram</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Door No:1B, Ward No: 2, Block No.24,<br>\n          Kosa Street, Kamarajar Street, <br>\n          Kanchipuram,, Tamil Nadu--631501, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.1039480625454!2d79.70423389999999!3d12.836559!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52c25701788079%3A0x6c31ce2d5dc93210!2sPoorvika%20Appliances%20Kanchipuram.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745581730142!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Karur -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Karur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No 25,<br>\n          KVR Mall,Kovai Road, <br>\n          Karur, Tamil Nadu-639002, India\n        </span>\n      </div>\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3917.040477534259!2d78.07000167369854!3d10.96031505577765!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baa2fa5808228b7%3A0xcccd2ccf6c3ddd45!2sPoorvika%20Appliances%20Karur.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745581916431!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Kodambakkam -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Kodambakkam</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          New No.84, Old No.345,<br>\n          Arcot Road Kodambakkam, <br>\n          Chennai, Tamilnadu-600024, India\n        </span>\n      </div>\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.714771932274!2d80.2249887!3d13.0538188!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52679bfdebab9b%3A0x43d4285f73c3714c!2sPoorvika%20Appliances%20Kodambakkam!5e0!3m2!1sen!2sin!4v1745582134053!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Palavakkam -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Palavakkam</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          New No.132, Old No.112,<br>\n          East Coast Road, Near Palavakkam Post Office, Palavakkam, <br>\n          Chennai, Tamil Nadu-600041, India\n        </span>\n      </div>\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.185653281487!2d80.2556432!3d12.9599691!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525dcf65e29945%3A0x983ebd517f5beec2!2sPoorvika%20Appliances%20Palavakkam.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745582320559!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Store Porur -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Porur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Survey No.449/1B7B, 1B7A & 2A,<br>\n          Arcot Road, Lakshmi Nagar, Porur, <br>\n          Chennai, Tamil Nadu-600116, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.9548458502404!2d80.1652381!3d13.038546199999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a526148e92f7425%3A0x85cffaa592386d0b!2sPoorvika%20Appliances%20Porur.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745582512549!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances Salem -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Salem</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Survey No. 58/1B2A, <br>\n          Meyyanur By Pass Road, (ARRS Theatre Side, Street Corner), <br>\n          Salem, Tamil Nadu-636004, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3907.371326154162!2d78.1336792!3d11.6680747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3babf107517f5d4d%3A0x961e98e77e2a8f40!2sPoorvika%20Appliances%20Salem.%20Buy%20Home%20%26%20Kitchen%20Appliances%2C%20Ac%2C%20Tv%2C%20Fridge%2C%20Washing%20Machine%2C%20Laptops%2C%20Mobiles%20etc.!5e0!3m2!1sen!2sin!4v1745582712502!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances T.Nagar -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | T.Nagar</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No.49/2, No.44, <br>\n          North Usman Road, <br>\n          T.Nagar, Chennai Tamil Nadu 600017, India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.839018405326!2d80.2329786!3d13.0459169!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5267ca6d16939f%3A0x85c1b85c2ba79270!2sPoorvika%20Appliances%20T%20Nagar!5e0!3m2!1sen!2sin!4v1745582850763!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances Thoraipakkam -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Thoraipakkam</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Plot no 27,28,29 & 30, <br>\n          Rajiv Gandhi salai(omr), Annai Indira Nagar, Pettai, <br>\n          Thoraipakkam, Chennai, Tamil Nadu - 600097 India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.6636632386253!2d80.2316853!3d12.929325500000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525dae712de00d%3A0xcef93a5838c6dca1!2sPoorvika%20Appliances%20Thoraipakkam!5e0!3m2!1sen!2sin!4v1745583055331!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances Tiruvallur -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Tiruvallur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No.75, Survey No.201, New Survey No.201/7, <br>\n          J.N Road, Kakkalur Village, <br>\n          Tiruvallur, Tamil Nadu-602001 India\n        </span>\n      </div>\n\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d124343.96295177651!2d79.8806191!3d13.115091!3m2!1i1024!2i768!4f13.1!2m1!1sPoorvika%20Tiruvallur!5e0!3m2!1sen!2sin!4v1745581258661!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances Tiruvottiyur -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Tiruvottiyur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No.25, <br>\n          Tiruvottiyur High Road,Thangal,Tiruvottiyur, <br>\n          Chennai, Tamil Nadu-600019 India\n        </span>\n      </div>\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d62162.07746027047!2d80.2959251!3d13.1542089!3m2!1i1024!2i768!4f13.1!2m1!1sPoorvika%20Tiruvottiyur!5e0!3m2!1sen!2sin!4v1745581217458!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- Poorvika Appliances Velachery -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Poorvika Appliances | Velachery</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No.27 & 28,<br>\n          Vijaya Nagar Extn., Velachery Main Road, Velachery, <br>\n          Chennai, Tamil Nadu-600042 India\n        </span>\n      </div>\n      <div>\n        <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d15551.502734396829!2d80.2175331!3d12.9798022!3m2!1i1024!2i768!4f13.1!2m1!1sPoorvika%20Velachery!5e0!3m2!1sen!2sin!4v1745581173143!5m2!1sen!2sin\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_YHpD8b": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".container {display: grid; grid-template-columns: 1fr; justify-items: center;}",
+        ".card {max-width: 250px; overflow: hidden; box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08); transition: transform 0.3s, box-shadow 0.3s; padding: 15px;}",
+        ".card img {object-fit: cover;}",
+        ".card:hover {transform: translateY(-5px); box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);}",
+        "@media (min-width: 300px) {.container {grid-template-columns: repeat(1, 1fr); gap: 15px; font-size: 2px; }}",
+        "@media (min-width: 900px) {.container {grid-template-columns: repeat(4, 1fr); }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"container\">\n    <a href=\"https://newjaisa.com/pages/newjaisa-store-bangalore\" class=\"card\" style=\" width: 100%; text-decoration: none; color: #333; background-color: #fff; border-radius: 10px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Bangalore.svg?v=1747388772\" alt=\"Processor Filter\" style=\"height: 100px;  width: 100%; object-fit: none;\">\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600;\" ><h4>Bengaluru</h4></div>\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600; color:#d24839;\" >6 STORES</div>\n    </a>\n\n     <a href=\"https://newjaisa.com/pages/newjaisa-store-mysuru\" class=\"card\" style=\" width: 100%; text-decoration: none; color: #333; background-color: #fff; border-radius: 10px; \">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Mysore.svg?v=1763360869\" alt=\"Processor Filter\" style=\"height: 100px;  width: 100%; object-fit: none;\">\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600;\" ><h4>Mysuru</h4></div>\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600; color:#d24839;\" >1 STORE</div>\n    </a>\n\n    <a href=\"https://newjaisa.com/pages/newjaisa-store-chennai\" class=\"card\" style=\" width: 100%; text-decoration: none; color: #333; background-color: #fff; border-radius: 10px; \">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Chennai.svg?v=1747388773\" alt=\"Processor Filter\" style=\"height: 100px;  width: 100%; object-fit: none;\">\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600;\" ><h4>Chennai</h4></div>\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600; color:#d24839;\" >15 STORES</div>\n    </a>\n\n      <a href=\"https://newjaisa.com/pages/newjaisa-store-aurangabad\" class=\"card\" style=\" width: 100%; text-decoration: none; color: #333; background-color: #fff; border-radius: 10px; \">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Mumbai.svg?v=1747388772\" alt=\"Processor Filter\" style=\"height: 100px;  width: 100%; object-fit: none;\">\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600;\" ><h4>Aurangabad</h4></div>\n      <div class=\"card-text\" style=\"padding: 0px; text-align: center; font-size: 16px; font-weight: 600; color:#d24839;\" >1 STORE</div>\n    </a>\n  </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_VrAWAh": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_mExz9E": {
+          "type": "heading",
+          "settings": {
+            "heading": "Authorized Service Centers in [350+ Cities]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_KmGTzz": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this description about your brand with your customers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_mExz9E",
+        "text_KmGTzz"
+      ],
+      "disabled": true,
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "service_locator_efKQPT": {
+      "type": "service-locator",
+      "disabled": true,
+      "name": "Service Locator",
+      "settings": {}
+    },
+    "rich_text_EkjUXx": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YFwA38": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": true,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_mY4Q69": {
+          "type": "text",
+          "settings": {
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "heading_YFwA38",
+        "text_mY4Q69"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 90,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 90,
+        "bottom_space_mobile": 10
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_gjzat9",
+    "rich_text_rJeNzp",
+    "custom_liquid_MF38An",
+    "custom_liquid_YHpD8b",
+    "rich_text_VrAWAh",
+    "service_locator_efKQPT",
+    "rich_text_EkjUXx"
+  ]
+}

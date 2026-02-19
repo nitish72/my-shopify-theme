@@ -1,0 +1,94 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "banner_image": "shopify://shop_images/warranty_9a458153-02d2-48ae-bd4e-13db89988eeb.png",
+        "desktop_height": "200px",
+        "mobile_height": "100px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": false,
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "banner_background_color": "#ffffff",
+        "text_color": "",
+        "background_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_gA4HmF": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4pJU9E": {
+          "type": "heading",
+          "settings": {
+            "heading": "Warranty Policy",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4pJU9E"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_38acx9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        "a {color: #e50047;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Overview of the warranty</p>\n  <p class=\"policy-content\">\n    NewJaisa is committed to delivering high-quality refurbished products that meet your expectations. This warranty\n    policy outlines the terms and conditions under which NewJaisa offers warranty service for its refurbished hardware\n    products and accessories.\n  </p>\n\n  <p class=\"policy-content\">\n    Please Note: This warranty applies only to products purchased directly from NewJaisa's official website or physical\n    store. Products purchased from third-party marketplaces where NewJaisa is a seller are not covered under this\n    warranty. For those purchases, please refer to the specific warranty and return policies provided by the respective\n    marketplace.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Warranty Period</p>\n  <p class=\"policy-content\">\n    <strong>Standard Policy</strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>For All Products Except Apple : The standard warranty is valid for one year from the date of original\n      retail purchase by the end-user.\n    </li>\n    <li>\n      <b>2. </b>For Apple Products: The warranty is valid for six months from the date of original retail purchase by\n      the end-user.\n    </li>\n<li>\n      <b>3. </b>The Motorola Powerful Tri-Band AC2200 WiFi Mesh System is not covered under any warranty.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Extended Warranty </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>Customers may purchase an extended warranty, which provides additional coverage for up to two years. The\n      extended warranty terms are valid in addition to the standard warranty and extend the total coverage period\n      accordingly.\n    </li>\n  </ul>\n\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">What is Covered by this Warranty?</p>\n  <p class=\"policy-content\">\n    <strong>Defects in Materials and Workmanship </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>NewJaisa warrants that the refurbished hardware product and refurbished accessories contained in the\n      original packaging are free from defects in materials and workmanship when used normally in accordance with\n      NewJaisa's published guidelines. These guidelines include information in technical specifications, user manuals,\n      and service communications.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Hardware Components </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>This warranty covers all hardware components of the refurbished product, including the main device and\n      any branded accessories that are included in the original packaging.\n    </li>\n    <ul>\n      <li>• Screen</li>\n      <li>• Motherboard</li>\n      <li>• Keyboard</li>\n      <li>• Hard drive and memory (RAM)</li>\n      <li>• Accessories including in the original packaging (6 Month Warranty)</li>\n      <li>\n        NewJaisa will repair or replace covered hardware issues resulting from manufacturing defects or normal use\n        during the warranty period.\n      </li>\n    </ul>\n  </ul>\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">What is Not Covered by this Warranty?</p>\n  <p class=\"policy-content\">\n    <strong>Third-Party Accessories </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>This warranty does not cover any third-party accessories or components used with the refurbished\n      product, even if they are purchased from NewJaisa.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Software </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>Any software, whether included with or installed on the refurbished product, is not covered by this\n      warranty. This includes operating systems, applications, and other software components. Please refer to the\n      licensing agreement that accompanies the software for details regarding your rights and responsibilities.\n    </li>\n  </ul>\n\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Exclusions from Warranty</p>\n  <p class=\"policy-content\">This warranty does not apply to:</p>\n  <ul>\n    <li>\n      <b>1. </b>\n      Consumable parts, such as batteries, unless failure has occurred due to a defect in materials or workmanship.\n    </li>\n\n    <li>\n      <b>2. </b>\n      Superficial damage, including but not limited to scratches, dents, and broken plastic on ports, unless the damage\n      occurred due to a defect in materials or workmanship.\n    </li>\n    <li>\n      <b>3. </b>\n      Damage caused by the use of third-party components that do not meet the specifications of the refurbished product.\n    </li>\n    <li>\n      <b>4. </b>\n      Damage caused by external factors, including but not limited to accidents, abuse, misuse, fire, liquid contact,\n      earthquake, or other external causes.\n    </li>\n    <li>\n      <b>5. </b>\n      Damage caused by operating the product outside of NewJaisa’s published guidelines or in an environment not\n      recommended by NewJaisa.\n    </li>\n    <li>\n      <b>6. </b>\n      Damage resulting from unauthorized repairs, modifications, or upgrades performed by anyone other than an\n      authorized NewJaisa service provider.\n    </li>\n    <li><b>7. </b>Normal wear and tear or defects due to the aging of the refurbished product.</li>\n    <li><b>8. </b>Products with removed or defaced serial numbers.</li>\n    <li>\n      <b>9. </b>\n      Products reported as stolen or those that cannot be accessed due to security measures like passcodes, and where\n      ownership cannot be verified.\n    </li>\n  </ul>\n\n  <!--  -->\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Your Responsibilities</p>\n  <p class=\"policy-content\">\n    <strong>Backup of Data </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>If your refurbished product is capable of storing software programs, data, and other information, you\n      are responsible for maintaining periodic backup copies of the information stored on the product. NewJaisa is not\n      responsible for any data loss that may occur during repair, replacement, or any other warranty service.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Proof of Purchase </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>Before receiving warranty service, you may be required to provide proof of purchase, respond to\n      questions designed to assist with diagnosing potential issues, and follow NewJaisa's instructions for\n      troubleshooting and seeking warranty service.\n    </li>\n  </ul>\n\n  <br>\n\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">How to Obtain Warranty Service</p>\n  <p class=\"policy-content\">\n    <strong>Contacting NewJaisa Support </strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>To initiate a return, please contact our customer support team via <a href=\"https://newjaisa.com/pages/contact-us-1\" style=\"color:#E50047;\">Contact Us</a> page. Provide a detailed description of the\n      issue along with proof of purchase to begin the process.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Initial Complaint Resolution</strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>Once the complaint is raised, NewJaisa will attempt to resolve the issue remotely within 24 hours to 48\n      hours. Our support team may guide you through troubleshooting steps or perform a remote diagnosis to address the\n      issue.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Engineer/ Technical Expert Visit</strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>Within 5–6 working days, our onsite engineer will visit your location to diagnose the issue (for onsite serviceable locations). For non-serviceable locations, our ASP will guide you to walk in to the nearest Authorized Service Center.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Facility Inspection</strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>If the engineer’s visit does not resolve the issue, NewJaisa may pickup the product / require you to send the unit to our service facility. At the facility, the product will undergo a thorough inspection and necessary repairs will be\n      made.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Replacement</strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>If, after the facility inspection, the issue still cannot be resolved, NewJaisa may replace the unit\n      with another one of equivalent value and specifications\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Replacement and Refunds </strong>\n  </p>\n  <ul>\n    <li>\n      <b> - </b>If a replacement is provided, the replacement product will be covered under the remaining term of the\n      original warranty. Refunds, if offered, will be processed back to your original payment method, with the <a href=\"https://newjaisa.com/pages/return-policy-1#section2_2\">depreciation value</a> specified in the return process.\n    </li>\n  </ul>\n\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Shipping and Handling</p>\n  <p class=\"policy-content\">\n    <strong>Shipping Costs </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>If warranty service is required due to a defect covered under this policy, NewJaisa will cover the\n      shipping costs to and from the service center. If the service request is found to be ineligible, you may be\n      responsible for the shipping costs.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <strong>Packaging for Return </strong>\n  </p>\n  <ul>\n    <li>\n      <b>1. </b>When returning a product for warranty service, ensure that it is properly packaged to prevent damage\n      during transit. NewJaisa is not responsible for any damage that occurs during shipping due to improper packaging.\n    </li>\n  </ul>\n\n  <br>\n  <!--  -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Limitation of Liability</p>\n\n  <ul>\n    <li><b>1. </b>No Guarantee of Error-Free Operation</li>\n    <li>\n      <b>2. </b>NewJaisa does not guarantee that the operation of the refurbished product will be uninterrupted or\n      error-free. The warranty covers defects in materials and workmanship, but it does not cover software issues, user\n      errors, or other non-hardware-related problems.\n    </li>\n  </ul>\n\n  <br>\n  <!--  -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Limitation of Damages</p>\n\n  <ul>\n    <li>\n      <b>1. </b>Except as provided in this warranty and to the maximum extent permitted by law, NewJaisa is not\n      responsible for direct, indirect, special, incidental, or consequential damages resulting from any breach of\n      warranty or condition, or under any other legal theory, including but not limited to loss of use, loss of revenue,\n      loss of actual or anticipated profits (including loss of profits on contracts), loss of the use of money, loss of\n      anticipated savings, loss of business, loss of opportunity, loss of goodwill, or loss of reputation.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    Any decision made by NewJaisa regarding warranty claims, service options, or any related matters will be final and\n    binding.\n  </p>\n\n  <br>\n  <!--  -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Changes to the Warranty Policy</p>\n  <p class=\"policy-content\"><strong>Right to Modify</strong></p>\n  <ul>\n    <li>\n      <b>1. </b>NewJaisa reserves the right to modify or update this warranty policy at any time without prior notice.\n      Any changes will be effective immediately upon posting on our website. It is your responsibility to review this\n      policy periodically for any updates.\n    </li>\n  </ul>\n  <p class=\"policy-content\"><strong>Service and Support Availability </strong></p>\n  <ul>\n    <li>\n      Service and support for warranty claims will be provided based on parts availability and Newjaisa's service center\n      capabilities. Certain models may require additional lead time for repair or replacement due to component sourcing\n      or specific part requirements.\n    </li>\n  </ul>\n  <p class=\"policy-content\"><strong>Force Majeure </strong></p>\n  <ul>\n    <li>\n      Newjaisa is not liable for delays, interruptions, or inability to fulfil warranty obligations due to events beyond\n      its reasonable control, including but not limited to natural disasters, acts of war, terrorism, government\n      restrictions, pandemics, strikes, supply shortages, or other unforeseen events. In such cases, warranty\n      obligations will be adjusted or deferred until the resolution of the event, as permitted by law.\n    </li>\n  </ul>\n  <p class=\"policy-content\"><strong>Transferability of Warranty </strong></p>\n  <ul>\n    <li>\n      This warranty is nontransferable and applies only to the original purchaser of the refurbished product. Any resale\n      or transfer of the product voids this warranty.\n    </li>\n  </ul>\n  <p class=\"policy-content\"><strong>Conduct of Customers and Staff</strong></p>\n  <ul>\n    <li>\n      Newjaisa. is committed to providing a respectful and professional environment for both customers and employees.\n      Customers are expected to treat our staff with courtesy and respect. Any abusive behaviour—such as verbal or\n      physical threats, harassment, or disruptive conduct—will not be tolerated and may result in the limitation of\n      warranty services or support.\n    </li>\n    <li>\n      Conversely, Newjaisa Technologies Ltd. expects its employees to uphold the highest standards of professionalism.\n      If a customer feels they have experienced abusive or inappropriate language from our staff, they are encouraged to\n      report the incident to management immediately. Such reports will be taken seriously and investigated thoroughly.\n      Appropriate action will be taken to address any employee behaviour that does not align with our commitment to\n      respect and professionalism. For such cases the same can be escalated to cs@newjaisa.com\n    </li>\n  </ul>\n  <br>\n  <!--  -->\n  <!--  -->\n\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Governing Law</p>\n  <p class=\"policy-content\"><strong>Service Options </strong></p>\n  <p class=\"policy-content\">\n    At its discretion, NewJaisa will repair, replace, or refund the defective product. Replacement products may consist\n    of refurbished items that are equivalent in performance and reliability to the original product.\n  </p>\n  <p class=\"policy-content\"><strong>Limitation of Liability </strong></p>\n  <p class=\"policy-content\">\n    NewJaisa’s liability is limited to the repair or replacement of defective products as described in this warranty\n    policy. NewJaisa is not responsible for any indirect, incidental, or consequential damage arising from the use of\n    its products.\n  </p>\n  <p class=\"policy-content\"><strong>Jurisdiction </strong></p>\n  <ul>\n    <li>\n      <b>1. </b>This warranty policy is governed by the laws of the jurisdiction in which the purchase was made. Any\n      disputes arising from this warranty will be subject to the exclusive jurisdiction of the courts in that\n      jurisdiction.\n    </li>\n  </ul>\n<hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> Nov 13, 2025\n</p>\n  <br>\n</div>",
+        "text_alignment": "left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_gA4HmF",
+    "custom_liquid_38acx9"
+  ]
+}

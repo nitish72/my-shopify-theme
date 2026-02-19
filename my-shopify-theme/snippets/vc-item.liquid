@@ -1,0 +1,101 @@
+{% comment %} <div
+  class="uk-margin-left uk-button uk-text-center uk-position-absolute live"
+  style="display:flex;width:80%;gap:10px;align-items:center;position:absolute;background: transparent !important; z-index: 99; font-size: 14px; line-height: 38px; text-transform: capitalize !important; top: 5%;padding:0px;left:5%;"
+>
+  <!--
+    <a href="#quickHeal" class="quick-heal-link">
+      <img class="quick-logo-2 " src="{{ 'qh-logo.png' | asset_url }}">
+    </a>
+  -->
+  <button
+    class=" uk-button"
+    style="background: transparent !important;padding-left:0px;display:flex;align-items:center;width:50%;margin-bottom:5%;"
+    data-et-click-type="start-call"
+    data-et-agent-id="645bd0a9c02659078fc6dc09"
+    onclick="Popin('open')"
+  >
+    <img
+      width="32px"
+      height="32px"
+      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/video-camera_1.png?v=1735367695'}}"
+      class="circle pulse-vc"
+    >
+    <span style="font-size:14px;color:#E50047">Live Store</span>
+  </button>
+</div> {% endcomment %}
+
+{% comment %} For Sale Live Video Call {% endcomment %}
+ <div 
+  class="live-store-tag" 
+  onclick="Popin('open')"
+>
+  <img
+    width="28"
+    height="28"
+    src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/video-camera_1.png?v=1735367695"
+    class="circle pulse-vc"
+  >
+  <span>Live Store</span>
+</div>
+
+<style>
+/* ---------------------------------------------
+   LIVE STORE BUTTON — FIXED & RESPONSIVE
+---------------------------------------------- */
+.live-store-tag {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 99;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+
+  background: #fff;
+  border-radius: 50px;
+  padding: 6px 10px;
+
+  font-size: 14px;
+  font-weight: 600;
+  color: #E50047;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+
+  cursor: pointer;
+}
+
+/* ---------------------------------------------
+   MOBILE RESPONSIVE FIXES
+---------------------------------------------- */
+@media (max-width: 480px) {
+  .live-store-tag {
+    top: 10px;
+    left: 10px;
+    padding: 5px 8px;
+    gap: 5px;
+    transform: scale(0.95);
+  }
+  .live-store-tag img {
+    width: 24px !important;
+    height: 24px !important;
+  }
+  .live-store-tag span {
+    font-size: 13px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .live-store-tag {
+    transform: scale(0.90);
+    left: 8px;
+    top: 8px;
+  }
+}
+</style>
+
+
+  <!--
+    <a href="#quickHeal" class="quick-heal-link">
+      <img class="quick-logo-2 " src="{{ 'qh-logo.png' | asset_url }}">
+    </a>
+  -->

@@ -1,0 +1,123 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_rVQ7Bq": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JCiUkB": {
+          "type": "heading",
+          "settings": {
+            "heading": "Affiliate Program Terms & Conditions",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JCiUkB"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_fQqXaa": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  \n  <p class=\"policy-content\">\n    Welcome to Newjaisa! Thanks for joining our Affiliate program. These following terms and conditions apply to\n    individuals who are accessing or using the Program both as a merchant (“we” or “merchant”) and an affiliate (“you”\n    or “affiliate”) who refers customers to use product or service from the merchant. By participating in the Program,\n    Affiliate agrees to use the Program in the manner specified in, and are bound by, these Terms and Conditions. If you\n    do not agree to these Terms and Conditions in their entirety you are not authorized to register as an Affiliate or\n    participate in the Program in any manner.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">1. Approve or Reject of the Registration</p>\n  <p class=\"policy-content\">\n    We reserve the right to approve or reject ANY Affiliate Program Registration in our sole and absolute discretion.\n    You will have no legal recourse against us for the rejection of your Affiliate Program Registration.\n  </p>\n\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">2. Affiliate Links and Coupon</p>\n  <p class=\"policy-content\">\n    Affiliate link is automatically generated, but you can also generate an affiliate link for a specific product or\n    collection. If a person clicks on someone else’s referral link and then later they click on yours, yours is the one\n    that counts.\n\n    Affiliate might or might not be assigned to one coupon code with details and usage clarified on Dashboard. If\n    customer both click on the affiliate link and use coupon code, you will not receive a double commission. If you’re\n    not assigned a branded coupon, then you’re not allowed to promote the coupon.\n\n    Affiliate may also advertise merchant website on online channels such as Facebook, Instagram,... or offline\n    classified channel ads, magazines, and newspapers.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">3. Commissions and payment</p>\n  <p class=\"policy-content\">\n    Refer any customer to make a purchase on our website, you will get a commission amount which is calculated based on\n    Commission structure. Commission amount is dependent on order value and not including extra fee (tax, shipping\n    cost,...).\n\n    For an Affiliate to receive a commission, you need to specify the payment details on Settings. Payment schedule will\n    be notified on Affiliate Guide page.\n\n    Payments will only be sent for transactions that have been successfully completed and for orders which are not\n    return. Use of the Affiliate Program is subject to a fair use policy which gives merchant the right to review each\n    and every referral order. Status of commission is displayed in the Commission tab, any paid commission will be\n    listed on Payment tab. Transactions that result in charge backs or refunds will not be paid out.\n\n    You will be eligible for the commission payment only after you get the minimum sales value of 2 (Two) Lakh overall.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">4. Marketing tool</p>\n  <p class=\"policy-content\">\n    We may share promotion media such as banner, logo or specific collection promotion to you through Marketing tool\n    tab. You can download the media or get the HTML embed code in order to share on affiliate channels.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">5. Network</p>\n  <p class=\"policy-content\">\n    If Network tab is activated, affiliate can invite others to become their downline affiliate. If any downline\n    affiliate brings order to merchant shop, upline affiliate will also get network commission which depends on merchant\n    settings.\n\n    To invite other affiliates into the system, share network link and any other affiliate who click on that link and\n    sign up will become a downline affiliate.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">6. Cookie</p>\n  <p class=\"policy-content\">\n    We use a cookie to track people who have clicked on your link, so they need to be using cookies for us to track\n    them.\n\n    If a person doesn't allow cookies or clears their cookies then we can't track them so can't pay earnings on that\n    person's activity.\n\n    Cookies day is said on the Affiliate registration form. The tracking day will start from the time a customer clicks\n    on the affiliate’s link or use the coupon. Within the cookie time, every order made by this customer at merchant\n    website will automatically result in commissions to the affiliate (There’s no need for the customer to click on the\n    affiliate link then).\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">7. Removal from Referral Program</p>\n  <p class=\"policy-content\">\n    If an affiliate wishes to be removed from the affiliate program, they can do so by contacting:\n    <a style=\"color:#03B4D7;text-decoration:none;\" href=\"mailto:web@newjaisa.com\">web@newjaisa.com</a>\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"font-weight:800;\">Go forward and refer!</p>\n  <p class=\"policy-content\">\n    We're very glad you've made it to the end of this important document.\n\n    We wish you all the very best. You can always re-visit these Affiliate Program terms and conditions in the future\n    and if you have any questions you can send email to\n    <a style=\"color:#03B4D7;text-decoration:none;\" href=\"mailto:web@newjaisa.com\">web@newjaisa.com</a> for support.\n  </p>\n  <hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> July 18, 2025\n</p>\n</div>",
+        "text_alignment": "left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "rich_text_rVQ7Bq",
+    "custom_liquid_fQqXaa"
+  ]
+}

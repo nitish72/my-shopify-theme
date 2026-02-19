@@ -1,0 +1,93 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "banner_image": "shopify://shop_images/sale_offer_policy-01_2_-min_1.jpg",
+        "desktop_height": "200px",
+        "mobile_height": "100px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": false,
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "banner_background_color": "#ffffff",
+        "text_color": "",
+        "background_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_qnzMF8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_6EBUYD": {
+          "type": "heading",
+          "settings": {
+            "heading": "GrabOn - NewJaisa Offers",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_6EBUYD"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_38acx9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  <p class=\"policy-content\">\n    At NewJaisa, we are excited to bring you our exclusive Sale Offer! Please read the following policy carefully to\n    take full advantage of this limited-time promotion:\n  </p>\n\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">GrabOn Offers :</p>\n  <p class=\"policy-content\">\n    <ul>\n      <li>Get a flat ₹299 off by using the GBIPL15 coupon code.</li>\n      <li>**Customers must make a minimum purchase of ₹10,000.</li>\n    </ul>\n  </p>\n  <br>\n\n  <br>\n  <!-- <p class=\"policy-title\" style=\"text-transform:uppercase;\">Website Offers :</p> -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Website Offers :</p>\n  <p class=\"policy-content\">\n    <strong>1. Free IPL jersey on orders above ₹22,999.</strong> ( NOTE : You will not get freebie if you are eligible for free IPL jersey.)\n  </p>\n\n  <p class=\"policy-content\">\n    <strong\n      >2. Lucky draw : Chance to win a free IPL Semi-Finals ticket.It will be declared on 25th April, 2025.</strong\n    >\n  </p>\n\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>3. Free Quick Heal Total Security :</b>\n      </li>\n      <li>- Customers purchasing a laptop will receive Free Quick Heal Total Security worth <b> ₹ 1,900</b></li>\n      <li>- This offer is not applicable for desktop purchases.</li>\n    </ul>\n  </p>\n\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>4. Freebies :</b>\n      </li>\n      <li>\n        - With every purchase, you will receive a surprise gift. Gifts may include either a\n        mouse, cooling pad, or laptop bag.\n      </li>\n      <li>\n        - <b>Please note:</b> Customers cannot choose their surprise gift; it will be given based on availability and\n        distributed on a first-come, first-served basis.\n      </li>\n    </ul>\n  </p>\n\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>5. Warranty Offer :</b>\n      </li>\n      <li>- All purchases will come with a 1+1 Year Warranty.(Excluding MacBook)</li>\n    </ul>\n  </p>\n  <br>\n\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Changes to the Warranty Policy</p>\n  <p class=\"policy-content\"><strong>Right to Modify</strong></p>\n  <ul>\n    <li>\n      <b>1. </b>NewJaisa reserves the right to modify or update this policy at any time without prior notice. Any\n      changes will be effective immediately upon posting on our website. It is your responsibility to review this policy\n      periodically for any updates.\n    </li>\n  </ul>\n\n  <br>\n  <!--  -->\n  <!--  -->\n\n  <p class=\"policy-content\">\n    We appreciate your understanding and look forward to serving you during our Sale! Happy shopping!\n  </p>\n  <br>\n  <p class=\"policy-content\">\n    For any inquiries, please contact our customer service team at +91-9026265699 or email at support@newjaisa.com .\n  </p>\n\n  <br>\n</div>",
+        "text_alignment": "left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_qnzMF8",
+    "custom_liquid_38acx9"
+  ]
+}

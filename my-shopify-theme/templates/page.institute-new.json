@@ -1,0 +1,750 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_7cnpVG": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_QtK8Kx": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Educational_Page_Young_girl_pointing_blackboard.png",
+            "image_mobile": "shopify://shop_images/Educational_Page_Young_girl_pointing_blackboard2.png",
+            "subheading": "",
+            "heading": "Equip your institute with refurbished PC from NewJaisa",
+            "heading_size": "h2",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "We offer high quality refurbished laptops, desktops, mini PC and chromeboxes at unbeatable price, tailored to meet school's budget and sustainablility goals.",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "medium",
+            "desktop_content_position": "d-center-left",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#ffffff",
+            "overlay_opacity": 0,
+            "subtext_color": "#ffffff",
+            "text_color": "#ffffff",
+            "description_color": "#ffffff",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_QtK8Kx"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "dots",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_ELLJ6h": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".why-out-container {display: grid; grid-template-columns: repeat(6, 1fr); justify-content: center; align-items: start; gap: 2%;}",
+        ".why-title {font-size: 14px; font-weight: bold;}",
+        "@media (max-width: 500px) {.why-out-container {grid-template-columns: repeat(3, 1fr); gap: 2%; }}",
+        "@media (max-width: 400px) {.why-out-container {grid-template-columns: repeat(2, 1fr); gap: 3%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"uk-section s-2\" >\n  <div class=\"uk-container\">\n    <div class=\" why-out-container\">\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/saving.png?v=1722054392'   }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Cost Saving</span>\n      <span class=\"why-subtitle\">Up to 70% off </span>\n    </div>\n    <div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/handshake.png?v=1722054848'   }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Reliability</span>\n      <span class=\"why-subtitle\">Rigorously Tested </span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/shield_1.png?v=1722054621'  }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Warranty</span>\n      <span class=\"why-subtitle\">1-year Warranty</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/press-button.png?v=1722054930'  }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Wide Selection</span>\n      <span class=\"why-subtitle\">For Every Need</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ChatGPT_Image_Jul_14_2025_02_17_58_PM.png?v=1752482896'  }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Buyback Policy</span>\n      <span class=\"why-subtitle\">Smart Investment</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:40px;width:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/sustainability.png?v=1722055681' }} loading=\"lazy\"/></div>\n      <span class=\"why-title\">Sustainability </span>\n      <span class=\"why-subtitle\">Save the Earth</span>\n    </div>\n  </div>\n</div>\n</section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_NmpDLk": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_CCJJfH": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop as per your [<strong>Requirement]</strong>",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h3"
+          }
+        }
+      },
+      "block_order": [
+        "heading_CCJJfH"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "image_with_text_carousel_ppXrRH": {
+      "type": "image-with-text-carousel",
+      "blocks": {
+        "image_with_text_e7nfJ7": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Educational_Page_Young_girl_pointing_blackboard2_685d3383-9b31-4762-9c3d-5e9477f890c9.png",
+            "image_position": "left",
+            "icon_text": "",
+            "heading": "For Classrooms and Labs",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "<p>Equip your lab & classroom with reliable, cost-effective refurbished laptops. Enjoy top-tier performance and durability while saving on budget and supporting sustainability.</p>",
+            "btn_text": "Enquire Now",
+            "btn_link": "https://newjaisa.com/pages/requirement-query-form",
+            "button_as_link": false,
+            "button_size": "small",
+            "content_alignment": "center",
+            "content_position": "center",
+            "container_bg": "#ffffff",
+            "heading_color": "#0b0e0d",
+            "text_color": "#0b0e0d",
+            "highlight_color": "#000000",
+            "card_border_color": "#000000",
+            "button_bg": "#0d77b6",
+            "btn_shadow_color": "#575757",
+            "button_bg_hover": "#03b4d7",
+            "link_color": "#ffffff",
+            "link_color_hover": "#ffffff",
+            "border_color": "#03b4d7",
+            "border_color_hover": "#03b4d7"
+          }
+        },
+        "image_with_text_fJypqL": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/woman-teaching-classroom_1.jpg",
+            "image_position": "left",
+            "icon_text": "",
+            "heading": "For Teachers",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "<p>Unlock affordable, high-performance technology for you with refurbished laptops. Enjoy reliable, eco-friendly devices that enhance teaching while fitting your budget.</p>",
+            "btn_text": "Shop Now",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false,
+            "button_size": "small",
+            "content_alignment": "center",
+            "content_position": "center",
+            "container_bg": "#ffffff",
+            "heading_color": "#0b0e0d",
+            "text_color": "#0b0e0d",
+            "highlight_color": "#000000",
+            "card_border_color": "#000000",
+            "button_bg": "#0d77b6",
+            "btn_shadow_color": "#575757",
+            "button_bg_hover": "#03b4d7",
+            "link_color": "#ffffff",
+            "link_color_hover": "#ffffff",
+            "border_color": "#03b4d7",
+            "border_color_hover": "#03b4d7"
+          }
+        },
+        "image_with_text_B3iXjp": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/photo-1524069290683-0457abfe42c3.jpg",
+            "image_position": "left",
+            "icon_text": "",
+            "heading": "For Students",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "<p>Get high-quality, budget-friendly laptops that power your studies and projects. Choose refurbished for reliable performance and a smarter, eco-friendly choice.</p>",
+            "btn_text": "Shop Now",
+            "btn_link": "https://newjaisa.com/pages/for-students",
+            "button_as_link": false,
+            "button_size": "small",
+            "content_alignment": "center",
+            "content_position": "center",
+            "container_bg": "#ffffff",
+            "heading_color": "#0b0e0d",
+            "text_color": "#0b0e0d",
+            "highlight_color": "#000000",
+            "card_border_color": "#000000",
+            "button_bg": "#0d77b6",
+            "btn_shadow_color": "#5c5c5c",
+            "button_bg_hover": "#03b4d7",
+            "link_color": "#ffffff",
+            "link_color_hover": "#ffffff",
+            "border_color": "#03b4d7",
+            "border_color_hover": "#03b4d7"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_e7nfJ7",
+        "image_with_text_fJypqL",
+        "image_with_text_B3iXjp"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_fullwidth": false,
+        "enable_card_border": false,
+        "enable_image_zoom": true,
+        "carousel_type": "grid",
+        "auto_rotate": true,
+        "change_slides_speed": 3,
+        "desktop_height": "550px",
+        "desktop_width": "medium",
+        "mobile_height": "350px",
+        "image_fit": "cover",
+        "enable_custom_radius": true,
+        "card_radius_desktop": 15,
+        "card_radius_mobile": 10,
+        "dots_color": "#0b0e0d",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    },
+    "collection_tab_tjYfKj": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_VirFB3": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "Best Sellers",
+            "collection": "products-for-institute"
+          }
+        }
+      },
+      "block_order": [
+        "collection_VirFB3"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_fullwidth": false,
+        "enable_background": true,
+        "collection_layout": "style2",
+        "tabs_layout": "pills",
+        "heading": "Red <strong>Hot</strong>... Moving <strong>Fast.</strong>..",
+        "highlight_style": "no_shape",
+        "highlight_bg__color": "solid",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 6,
+        "card_size": "large",
+        "grid_image_size": "landscape",
+        "grid_image_fit": "contain",
+        "tab_alignment": "left",
+        "hide_tab_heading": false,
+        "slider_thumbnail": "only-arrow",
+        "tab_bg_image": "shopify://shop_images/close-up-laptop-keyboard-colorful-neon-illumination-backlit-keyboard.jpg",
+        "bg__color": "solid",
+        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "solid_color": "#ffffff",
+        "text_color": "#ffffff",
+        "hover_text_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_x3BAcR": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".bulks p {font-size: 20px;}",
+        ".contact-links {font-size: 16px;}",
+        "@media (max-width: 600px) {.bulks h2 {font-size: 22px; } .bulks p, .contact-links {font-size: 14px; } .btns {padding: 12px 30px; font-size: 14px; } .contact-links {display: flex; flex-direction: column; gap: 10px; align-items: center; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<!-- 🔷 Call-to-Action Banner -->\n<div class=\"bulk-banners\" style=\"text-align: center; padding: 15px 20px; border-radius: 10px; background: linear-gradient(to right, #03b4d7, #0d77b6);\">\n  <h2 class=\"h3\" style=\"margin-bottom: 20px; color:white;\">\n   Save money with NewJaisa’s refurbished devices !\n  </h2>\n\n<div class=\"contact-links\" style=\"color: #fff; margin-bottom: 15px;\">\n      <a href=\"tel:+919995897913\" title=\"Call us\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n         <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 22px; height: 22px;\" loading=\"lazy\"> 9995897913\n      </a>\n      <a href=\"mailto:business@newjaisa.com\" title=\"Email us\" style=\"display: inline-flex; color: #ece6e6; text-decoration: none; margin: 0 5px; gap: 5px; align-items: center;\">  <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gmail.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\">\n        rishin@newjaisa.com\n      </a>\n  <a href=\"https://wa.me/919995897913\" target=\"_blank\" title=\"Chat on WhatsApp\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_51baa62f-a985-48d0-91ac-0532b461225b.png?v=1750067154\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\">WhatsApp Us\n      </a>\n    </div>\n    </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 5
+      }
+    },
+    "rich_text_DD9Tcr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_cmgq7P": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Flexible</strong> [Payment] Options",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_cmgq7P"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 35,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 25,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_3g6Jcw": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (min-width: 768px) {.card {flex-direction: row; }}",
+        ".card-image {flex: 1; min-width: 40%;}",
+        ".card-image img {width: 100%; height: 100%; object-fit: cover; display: block;}",
+        ".card-content {flex: 1; padding: 15px; text-align: left;}",
+        ".card-content h2 {font-size: 16px; margin-bottom: 8px;}",
+        ".card-content p {font-size: 14px; color: #555; margin-bottom: 10px;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"card-wrapper\">\n  <section class=\"card-section\">\n    <!-- Card 1 -->\n    <div class=\"card\">\n      <div class=\"card-image\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/2903544.jpg?v=1721997406\" alt=\"Image 1\" loading=\"lazy\">\n      </div>\n      <div class=\"card-content\">\n        <h2 class=\"h3\">Upfront Payment</h2>\n        <p>Save instantly and gain immediate ownership with full payment, ensuring peace of mind. Enjoy full control with no ongoing commitments, hidden costs, or unexpected fees ever, giving you freedom and security.</p>\n    \n      </div>\n    </div>\n\n    <!-- Card 2 -->\n    <div class=\"card\">\n      <div class=\"card-image\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/bulk_discount.webp?v=1725452494\" alt=\"Image 2\" loading=\"lazy\">\n      </div>\n      <div class=\"card-content\">\n        <h2 class=\"h3\">Bulk Purchase Discount</h2>\n        <p>Simplify budgeting with convenient monthly installments tailored to your financial plan. Reinforce long-term savings while meeting your tech needs efficiently, especially when purchasing in larger quantities.</p>\n\n      </div>\n    </div>\n  </section>\n</div>\n  \n<style>\n.card-wrapper {\n    max-width: 1100px;\n    margin: 0 auto;\n    padding: 20px;\n  }\n\n  .card-section {\n    display: grid;\n    grid-template-columns: 1fr;\n    gap: 30px;\n  }\n\n  @media (min-width: 768px) {\n    .card-section {\n      grid-template-columns: 1fr 1fr; /* 2 cards per row on desktop */\n    }\n.card-content {\n    display: flex;\n    flex-direction: column;\n    justify-content: center; /* Vertically center text */\n    height: 100%;\n  }\n .card {\n    align-items: center; /* Vertically center image and text */\n  }\n  }\n\n  .card {\n    display: flex;\n    flex-direction: column;\n    background: white;\n    border-radius: 10px;\n    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);\n    overflow: hidden;\n    transition: transform 0.3s;\n  }\n\n  .card:hover {\n    transform: scale(1.02);\n  }\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 10
+      }
+    },
+    "featured_collection_jdDhqP": {
+      "type": "featured-collection",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "best-sellers",
+        "collection_style": "grid",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 5,
+        "card_size": "small",
+        "grid_image_size": "auto",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "Red Hot... Moving Fast... Check our <strong>Bestsellers</strong>",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_as_link": false,
+        "button_size": "medium",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "accordion_boxes_EVrbFM": {
+      "type": "accordion-boxes",
+      "blocks": {
+        "text_eLyYNG": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/2903544.jpg",
+            "block_heading": "Upfront Payment",
+            "block_sub_heading": "Save instantly and gain immediate ownership with full payment, ensuring peace of mind",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Save instantly and gain immediate ownership with full payment, ensuring peace of mind</p>",
+            "image_position": "top"
+          }
+        },
+        "text_XbUAmX": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/4952521.jpg",
+            "block_heading": "Rent or Lease",
+            "block_sub_heading": "Spread payments over time for flexible & pocket friendly budget management and ease",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Spread payments over time for flexible budget management and ease</p>",
+            "image_position": "top"
+          }
+        },
+        "text_iiqFmJ": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/bulk_discount.png",
+            "block_heading": "Bulk Purchase Discount",
+            "block_sub_heading": "Simplify budgeting with convenient monthly installments tailored to your financial plan",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Simplify budgeting with convenient monthly installments tailored to your financial plan</p>",
+            "image_position": "top"
+          }
+        },
+        "text_rqHNcH": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/emi.png",
+            "block_heading": "EMI",
+            "block_sub_heading": "Simplify budgeting with convenient monthly installments tailored to your financial plan",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Simplify budgeting with convenient monthly installments tailored to your financial plan</p>",
+            "image_position": "top"
+          }
+        }
+      },
+      "block_order": [
+        "text_eLyYNG",
+        "text_XbUAmX",
+        "text_iiqFmJ",
+        "text_rqHNcH"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "enable_card_border": false,
+        "enable_card_shadow": false,
+        "heading": "<strong>Flexible</strong> Payment Options",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "text_alignment": "text-center",
+        "grid_image_size": "square",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "logo_list_3XY8nV": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_gU8BEg": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Logo_of_S_E_A.svg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_rQKyJJ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/2_2c69be72-676b-4cfe-a125-e9034509723b.svg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_d6abMd": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/4_279f68c5-a396-4fa1-b433-0a6de6510536.svg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_TQprfR": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/1_dd3166a8-18c3-42e6-8e61-90fa5ccd093e.svg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_YkYGKH": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/KPGU.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_nmMJRc": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/DPU.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_Bzdcm4": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/MIT.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_iAUKDD": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Literacy.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_HkkxKN": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/mit-logo-removebg-preview.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_gU8BEg",
+        "logo_rQKyJJ",
+        "logo_d6abMd",
+        "logo_TQprfR",
+        "logo_YkYGKH",
+        "logo_nmMJRc",
+        "logo_Bzdcm4",
+        "logo_iAUKDD",
+        "logo_HkkxKN"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 3,
+        "column_spacing": 10,
+        "grid_alignment": "left",
+        "swipe_mobile": true,
+        "scrolling_speed": 8,
+        "scrolling_speed_mobile": 8,
+        "direction": "rtl",
+        "heading": "Our [<strong>Business] </strong>Partners",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "contact_form_HtLmDp": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Ready to Get <strong>Started </strong>?",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "Contact us today to learn more about how NewJaisa can help your school save money and reduce its environmental impact.Browse our selection of refurbished electronics and find the perfect devices for your needs.",
+        "content_alignment": "text-center",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_zknKat": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FUFdrh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to Get Started ?",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_TrK3Gt": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Contact us today to learn more about how NewJaisa can help your school save money and reduce its environmental impact.Browse our selection of refurbished electronics and find the perfect devices for your needs.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FUFdrh",
+        "text_TrK3Gt"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_YFacYx": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-xs\">\n    <form id=\"ContactFormInstitute\" class=\"get-in-touch-form\" method=\"POST\">\n      <div class=\"row\">\n\n        <!-- Left Column -->\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          \n          <!-- Customer Name -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"customerName\">Customer Name</label>\n            <input\n              type=\"text\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"customerName\"\n              id=\"customerName\"\n              placeholder=\"Customer Name\"\n              required\n            >\n          </div>\n\n          <!-- Institute Name -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"instituteName\">{{ 'templates.contact.form.name' | t }}</label>\n            <input\n              type=\"text\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"instituteName\"\n              id=\"instituteName\"\n              placeholder=\"Institute Name\"\n              required\n            >\n          </div>\n\n          <!-- Email -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"email\">{{ 'templates.contact.form.email' | t }}</label>\n            <input\n              type=\"email\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"email\"\n              id=\"email\"\n              placeholder=\"{{ 'templates.contact.form.email' | t }}\"\n              pattern=pattern=\"^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.(edu|org|ac\\.in|school|college|gov|net|com)$\"\n              title=\"Please enter a valid Gmail address (example@gmail.com)\"\n              required\n            >\n          </div>\n\n          <!-- Contact Number -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"contactNumber\">{{ 'templates.contact.form.phone' | t }}</label>\n            <input\n              type=\"tel\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"contactNumber\"\n              id=\"contactNumber\"\n              placeholder=\"{{ 'templates.contact.form.phone' | t }}\"\n              pattern=\"^[0-9]{10}$\"\n              title=\"Please enter a valid 10-digit mobile number\"\n              required\n            >\n          </div>\n        </div>\n\n        <!-- Right Column -->\n        <div class=\"col-12 col-sm-6 col-md-6\">\n\n          <!-- Designation -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"designation\">{{ 'templates.contact.form.name' | t }}</label>\n            <input\n              type=\"text\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"designation\"\n              id=\"designation\"\n              placeholder=\"Designation\"\n              required\n            >\n          </div>\n\n          <!-- Required Units -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"nosOfUnit\">Required no. of Units</label>\n            <input\n              type=\"number\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"nosOfUnit\"\n              id=\"nosOfUnit\"\n              placeholder=\"Required no. of Units\"\n              min=\"1\"\n              required\n            >\n          </div>\n\n          <!-- Requirement Type -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"requirementType\">Requirement Type</label>\n            <input\n              type=\"text\"\n              class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              name=\"requirementType\"\n              id=\"requirementType\"\n              placeholder=\"What kind of requirement? (e.g., Laptops, Desktops, AIO)\"\n              required\n            >\n          </div>\n\n          <!-- Message -->\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"comment\">{{ 'templates.contact.form.comment' | t }}</label>\n            <textarea\n              id=\"comment\"\n              name=\"comment\"\n              placeholder=\"{{ 'templates.contact.form.comment' | t }}\"\n              class=\"form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n              required\n            ></textarea>\n          </div>\n        </div>\n\n        <!-- Submit Button -->\n        <div class=\"col-12 d-flex justify-content-center align-items-center\">\n          <button\n            type=\"submit\"\n            class=\"button btn-block medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}\"\n            style=\"width:300px;\"\n          >\n            {{ 'templates.contact.form.send' | t }}\n          </button>\n        </div>\n      </div>\n\n      <!-- Response + Loader -->\n      <div id=\"formMessageInstitute\"></div>\n      <div id=\"formLoaderEdu\" style=\"display: none;\">\n        <div class=\"spinnerB2B\"></div>\n      </div>\n    </form>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 30
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_7cnpVG",
+    "custom_liquid_ELLJ6h",
+    "rich_text_NmpDLk",
+    "image_with_text_carousel_ppXrRH",
+    "collection_tab_tjYfKj",
+    "custom_liquid_x3BAcR",
+    "rich_text_DD9Tcr",
+    "custom_liquid_3g6Jcw",
+    "featured_collection_jdDhqP",
+    "accordion_boxes_EVrbFM",
+    "logo_list_3XY8nV",
+    "contact_form_HtLmDp",
+    "rich_text_zknKat",
+    "custom_liquid_YFacYx"
+  ]
+}

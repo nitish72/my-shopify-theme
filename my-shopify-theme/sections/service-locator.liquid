@@ -1,0 +1,617 @@
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+<style>
+    /* Main container fix for Shopify */
+    .sl-body-wrapper { 
+        margin: 0; 
+        display: flex; 
+        height: 650px; 
+        width: 100%;
+        font-family: inherit;
+        border-radius: 10px;
+        overflow: hidden;
+        border: 1px solid #eee;
+        position: relative;
+        z-index: 1; /* LOWERED z-index to stop overlaying the Nav Bar */
+    }
+
+    /* Desktop Sidebar */
+    #sidebar { 
+        width: 550px; 
+        padding: 10px 10px 30px 30px !important; 
+        background: #f8f9fd; 
+        box-shadow: 2px 0 5px rgba(0,0,0,0.1); 
+        z-index: 10; /* Lowered from 1000 */
+        flex-shrink: 0; 
+        box-sizing: border-box;
+        overflow-y: auto;
+    }
+
+    #map { 
+        flex-grow: 1; 
+        height: 100%; 
+        z-index: 1; 
+    }
+
+    .search-container input { 
+        width: 100%; 
+        padding: 15px; 
+        margin-bottom: 12px; 
+        border: 1px solid #ddd; 
+        border-radius: 5px; 
+        box-sizing: border-box; 
+        font-size: 16px; 
+    }
+
+    .search-container button { 
+        width: 100%; 
+        padding: 15px; 
+        background: #007bff; 
+        color: white; 
+        border: none; 
+        border-radius: 5px; 
+        cursor: pointer; 
+        font-weight: bold; 
+        font-size: 16px; 
+    }
+
+    .result-card { 
+        margin-top: 25px; 
+        padding: 20px; 
+        border: 1px solid #eee; 
+        border-radius: 8px; 
+        display: none; 
+        background: #fff; 
+    }
+
+    .sidebar-image {
+        width: 100%;
+        height: auto;
+        margin-bottom: 15px; /* Added margin-bottom since it is now on top */
+        border-radius: 8px;
+        display: block;
+    }
+
+    /* MOBILE VIEW FIXES */
+    @media screen and (max-width: 768px) {
+        .sl-body-wrapper { 
+            flex-direction: column; 
+            height: auto; 
+        }
+        #sidebar { 
+            width: 100%; 
+            padding: 20px; 
+            order: 1; 
+            box-shadow: none;
+            border-bottom: 1px solid #eee;
+        }
+        #map { 
+            width: 100%; 
+            height: 350px; 
+            order: 2; 
+        } 
+    }
+
+    .leaflet-control-attribution { display: none !important; }
+    
+    .bg-marker-dot {
+        background: #007bff;
+        border: 1px solid white;
+        width: 12px;   
+        height: 12px;
+        border-radius: 50%;
+        opacity: 1;
+    }
+</style>
+
+<div class="container-sm">
+    <div class="sl-body-wrapper">
+        <div id="sidebar">
+            <img src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/mobile_Live_trusted_400_400-1.png?v=1766252263" alt="Service Support" class="sidebar-image">
+            
+            <h3 style="margin-top:5;">NewJaisa Authorized Service Centers </h3>
+            <h3> Now Available in <b>350+ Cities</b></h3>
+            <p style="font-size: 16px; color: #555;">Enter your PIN code to find the nearest service center.</p>
+            
+            <div class="search-container">
+                <input type="text" id="pinInput" placeholder="Enter PIN (e.g., 400001)" maxlength="6">
+                <button onclick="searchPincode()">Check</button>
+            </div>
+            
+            <div id="resultCard" class="result-card">
+                <span id="nearestLabel" style="color: #d32f2f; font-size: 13px; font-weight: bold; display:none; margin-bottom: 5px;">Nearest Service Center Found:</span>
+                <h4 id="cityName" style="margin: 5px 0;">City Name</h4>
+                <span style="background: #e8f5e9; color: #2e7d32; padding: 4px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">ACTIVE</span>
+                <p id="cityDetails" style="color: #666; font-size: 14px; margin-top: 10px;"></p>
+                <p style="color: #007bff; font-weight: bold; font-size: 16px; margin: 5px 0;">📞 8088403455</p>
+                <p style="color: #007bff; font-weight: bold; font-size: 16px; margin: 5px 0;">✉️ support@newjaisa.com</p>
+            </div>
+        </div>
+        <div id="map"></div>
+    </div>
+</div>
+
+<script>
+    function initializeServiceLocator() {
+        // Official India Bounds (Legal Compliance for India)
+        const indiaBounds = L.latLngBounds(L.latLng(6.5, 68.1), L.latLng(37.6, 97.4));
+        const isMobile = window.innerWidth < 768;
+        const startZoom = isMobile ? 4 : 5;
+
+        var map = L.map('map', {
+            center: [22.5937, 78.9629],
+            zoom: startZoom,
+            minZoom: isMobile ? 4 : 5,
+            maxZoom: 12,
+            maxBounds: indiaBounds,
+            maxBoundsViscosity: 1.0,
+            attributionControl: false
+        });
+
+        // Tiles are standard, but the Overlay (below) makes it legal for India
+        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+
+        // --- THE LEGAL FIX ---
+        // This draws the official Survey of India boundary over the OSM tiles
+        fetch('https://raw.githubusercontent.com/datameet/maps/master/Country/india-composite.json')
+            .then(res => res.json())
+            .then(data => {
+                L.geoJSON(data, {
+                    style: { color: "#333", weight: 2, fillOpacity: 0, dashArray: '3' }
+                }).addTo(map);
+            }).catch(err => console.log("Map boundary loaded internally"));
+
+        const bgIcon = L.divIcon({ className: 'bg-marker-dot', iconSize: [12, 12] });
+        const serviceDatabase = {
+            // --- EAST ZONE ---
+"791110": { name: "Naharlagun, Arunachal", lat: 27.1067, lng: 93.7047, desc: "Arunachal Pradesh" , asc: "P.L. Mobile Service (Naharlagun, AR)", address:"03, First Floor, G-Extension, G-Extension Road, Naharlagun, Papum Pare, Arunachal Pradesh"},
+"781315": { name: "Barpeta, Assam", lat: 26.3244, lng: 91.0044, desc: "Assam" },
+"781122": { name: "BIJOYNAGAR, Assam", lat: 26.0594, lng: 91.5039, desc: "Assam" , asc: "K.K.Service Point (Bijoynagar, AS)", address:"Manju Talukdar building, Uparhali , Bijoynagar, Opposite - Uparhali L P school, Pin - 781122"},
+"783380": { name: "Bongaigaon, Assam", lat: 26.4912, lng: 90.5584, desc: "Assam" , asc: "Maa Telecom (Bongaigaon, AS)", address:"Bongaigaon, Near D.C. Office, Opp. Soni Mandir, Bongaigaon, Assam"},
+"783101": { name: "Goalpara, Assam", lat: 26.1738, lng: 90.6278, desc: "Assam" , asc: "Mollah Multimedia Centre (Goalpara, AS)", address:"New Market, Near ASTC Bus Stand, Goalpara, Assam"},
+"785621": { name: "Golaghat, Assam", lat: 26.5239, lng: 93.9618, desc: "Assam" },
+"781008": { name: "Guwahati, Assam", lat: 26.1445, lng: 91.7362, desc: "Assam" },
+"785001": { name: "Jorhat, Assam", lat: 26.7509, lng: 94.2037, desc: "Assam" , asc: "Cellular Hut (Jorhat,AS)", address:"Deepanjali Medical Complex, A.T. Road, Opp. BOC Petrol Pump, Jorhat, Assam"},
+"782001": { name: "Nagaon, Assam", lat: 26.3478, lng: 92.6841, desc: "Assam" , asc: "Mobile Care (Nagaon, AS)", address:"A.T. Road, Mission Market, Near Mission School, Nagaon, Assam"},
+"784001": { name: "Tezpur, Assam", lat: 26.6338, lng: 92.7926, desc: "Assam" , asc: "System Solution (Tezpur, AS)", address:"2nd Floor, Above LIC Office, Tribeni Complex, Tezpur, Assam"},
+"786125": { name: "Tinsukia, Assam", lat: 27.4922, lng: 95.3558, desc: "Assam" , asc: "Dharm's Mobile (Tinsukia)", address:"BELOW SAHARA INDIA BUILDING,BESIDES MITRA AGENCY, G.N.B ROAD,TINSUKIA ASSAM-786125"},
+"802301": { name: "Ara, Bihar", lat: 25.5532, lng: 84.6644, desc: "Bihar" , asc: "Sri Shiv Communication (Ara,BR)", address:"In Front of Circuit House, Pakri, Ara, Bihar"},
+"824101": { name: "Aurangabad, Bihar", lat: 24.7500, lng: 84.3700, desc: "Bihar" , asc: "PANNA JEE Enterprises (Aurangabad, BR)", address:"Ward No.12, First Floor, LG Shoppee, Street No.01, Aurangabad, Bihar"},
+"813102": { name: "Banka, Bihar", lat: 24.8787, lng: 86.9208, desc: "Bihar" , asc: "Shivam Telecom (Banka, BR)", address:"1st Floor, Sona Market, Gandhi Chowk, Banka, Bihar"},
+"851101": { name: "Begusarai, Bihar", lat: 25.4167, lng: 86.1333, desc: "Bihar" },
+"812001": { name: "Bhagalpur, Bihar", lat: 25.2425, lng: 86.9718, desc: "Bihar" , asc: "Janki Enterprises (Bhagalpur,BR)", address:"1st Floor, Above Nirmal Pustak Bhandar, D.N. Singh Road, Near Dena Bank, Khalifabagh Chowk, Bhagalpur, Bihar"},
+"841301": { name: "Chapra, Bihar", lat: 25.7848, lng: 84.7274, desc: "Bihar" , asc: "Bharat IT Solutions (Chapra, BR)", address:"Mateshwari Complex, Salem Pur, Near Shilpi Pokhra, Chapra, Bihar"},
+"846004": { name: "Darbhanga, Bihar", lat: 26.1542, lng: 85.8918, desc: "Bihar" , asc: "CIPL Technology (Darbhanga,BR)", address:"Near V-Mart Mall, Raj Kumar Ganj, Near Singh Maruti, Darbhanga, Bihar"},
+"854318": { name: "Forbesganj, Bihar", lat: 26.3005, lng: 87.2519, desc: "Bihar" , asc: "Puja Communication (Forbesganj,BR)", address:"NEAR JYOTI COMPLEX,FORBESGANJ, ARARIA"},
+"823001": { name: "Gaya, Bihar", lat: 24.7914, lng: 85.0002, desc: "Bihar" , asc: "Hindustan Service (Gaya, Bihar)", address:"1st Floor, Adarsh Market, Near Prem Talkies, Shaheed Road, Gaya, Bihar"},
+"844101": { name: "Hajipur, Bihar", lat: 25.6833, lng: 85.2167, desc: "Bihar" , asc: "Adishree Enterprises (Hajipur, BR)", address:"1st Floor, Railway Station Road, Above Fino Payment Bank, Vaishanli, Hazipur, Bihar"},
+"804408": { name: "Jehanabad, Bihar", lat: 25.2131, lng: 84.9863, desc: "Bihar" , asc: "IT Care (Jehanabad, BR)", address:"Near Krishana Mahila Collage, Main Road, Shanti Nagar, Jehanabad, Bihar"},
+"854105": { name: "Katihar, Bihar", lat: 25.5521, lng: 87.5720, desc: "Bihar" },
+"845401": { name: "Motihari, Bihar", lat: 26.6491, lng: 84.9089, desc: "Bihar" , asc: "City Care (Motihari, Bihar)", address:"RBL Bank Building, Inside Nilgiri Hardware, Behind City Kart Mall, Baluatal, Motihari, Bihar"},
+"842002": { name: "Muzaffarpur, Bihar", lat: 26.1197, lng: 85.3910, desc: "Bihar" , asc: "Shree Sai Enterprises (Muzaffarpur, BR)", address:"1st floor, Ganesh Market,Harsawa Chauk, near of Jawahar Cinema ,842002"},
+"805110": { name: "Nawada, Bihar", lat: 24.8894, lng: 85.5397, desc: "Bihar" , asc: "Smart Care (Nawada, Bihar)", address:"Ram Nagar, Opp. Nawada Block, Office at First Floor, Beside Suzuki Bike Showroom, Nawada, Bihar"},
+"800020": { name: "Patna, Bihar", lat: 25.5941, lng: 85.1376, desc: "Bihar" },
+"852201": { name: "Saharsa, Bihar", lat: 25.8833, lng: 86.6000, desc: "Bihar" , asc: "Raj Electronics (Saharsa, BR)", address:"Mahaveer Chowk, Bangoan Road, Near Ropwati High School, Saharsa, Bihar"},
+"821115": { name: "Sasaram, Bihar", lat: 24.9540, lng: 84.0177, desc: "Bihar" , asc: "Hi Tech Multi Service (Sasaram, BR)", address:"1st Floor, Aretsia, Malkini Mohalla, Near Over Bridge, Gaurakshni, Sasaram, Bihar"},
+"843302": { name: "Sitamarhi, Bihar", lat: 26.5916, lng: 85.4975, desc: "Bihar" , asc: "Kanchan Mobile Service", address:"Mata Mandir Marg, Near Naka No-1, Sitamarhi, Bihar"},
+"827004": { name: "Bokaro, Jharkhand", lat: 23.6693, lng: 86.1511, desc: "Jharkhand" , asc: "Ginia Care (Bokaro, Jharkhand)", address:"KF/8, City Center Near Maruti Showroom, Opp. Style Baazar M Baazar, Sector-4, Bokaro Steel City, Bokaro, Jharkhand"},
+"822101": { name: "Daltonganj, Jharkhand", lat: 24.0375, lng: 84.0725, desc: "Jharkhand" , asc: "Maa Mobiles (Daltonganj, JH)", address:"Near SBI Bank, Jain Road, Jail Hata, Palamau, Daltonganj, Jharkhand"},
+"814112": { name: "Deoghar, Jharkhand", lat: 24.4833, lng: 86.7000, desc: "Jharkhand" , asc: "Mahadeo Infotech Agencies (Deoghar, JH)", address:"Near Baidyanathdham Railway Station, B.Deoghar, Deoghar, Jharkhand"},
+"826001": { name: "DHANBAD, Jharkhand", lat: 23.7957, lng: 86.4304, desc: "Jharkhand" , asc: "Aarav Services (Dhanbad, JH)", address:"ABANK MORE KARBALA ROAD, NEAR HOTEL CLASSIC, BASANT KUNJ 2nd FLOOR."},
+"814101": { name: "Dumka, Jharkhand", lat: 24.2667, lng: 87.2500, desc: "Jharkhand" , asc: "Micro World (Dumka,JH)", address:"Bandh Para, Pakur Road, Near Pokhra Chowk, Dumka, Jharkhand"},
+"815301": { name: "Giridih, Jharkhand", lat: 24.1900, lng: 86.3000, desc: "Jharkhand" , asc: "Muskan Telecom (Giridih, JH)", address:"C/o Muskan Telecom, Near Vishwnath Mandi, Barganda, Giridih, Jharkhand"},
+"825301": { name: "Hazaribagh, Jharkhand", lat: 23.9925, lng: 85.3636, desc: "Jharkhand" , asc: "MOBILE WORLD (HAZARIBAGH,JHARKHAND)", address:"Shop No. 5&6, Second Floor, City Plaza, Bhagat Singh Chowk, Coltex Chowk, Malviya Marg, Hazaribagh, Jharkhand"},
+"831001": { name: "Jamshedpur, Jharkhand", lat: 22.8046, lng: 86.2029, desc: "Jharkhand" , asc: "M/S Tech Solution (Jamshedpur, Jharkhand)", address:"Holding No.77A, Naina Neha Palace, Tank Road, Sakchi, Jamshedpur, Jharkhand"},
+"829122": { name: "Ramgarh Cantt., Jharkhand", lat: 23.6331, lng: 85.5165, desc: "Jharkhand" , asc: "KGN Mobile Centre (Ramgarh Cantt., JH)", address:"Modi Complex, 1st Floor, Opp. Dr. Anup Clinic Chhatti Bazar, Ramgarh Cantt, Jharkhand"},
+"834001": { name: "Ranchi, Jharkhand", lat: 23.3441, lng: 85.3096, desc: "Jharkhand" , asc: "Maa Gauri Services (Lalpur Chowk)", address:"Opp. Indusind Bank, Circular Road, Near Hotel Landmark, Lalpur Chowk, Ranchi, Jharkhand"},
+"793002": { name: "Shillong, Meghalaya", lat: 25.5788, lng: 91.8933, desc: "Meghalaya" },
+"797112": { name: "Dimapur, Nagaland", lat: 25.9048, lng: 93.7251, desc: "Nagaland" , asc: "Cell Heart (Dimapur, Nagaland)", address:"Room No. 35, City Tower Junction, Dimapur, Nagaland"},
+"759122": { name: "Angul, Odisha", lat: 20.8444, lng: 85.1011, desc: "Odisha" , asc: "Mobile Zone (Angul, OR)", address:"Room No. 36, 1st Floor, Milan Market Complex, Near Angul Kadam Padia, Angul Bus Stand, Angul, Orissa"},
+"756001": { name: "Balasore, Odisha", lat: 21.4942, lng: 86.9317, desc: "Odisha" , asc: "Jay Jaganatth Ent (Balasore, OR)", address:"Room No. 18, Sudam Hotel Gali, Fandi Chhaka, Balasore, Orissa"},
+"768028": { name: "Bargarh, Odisha", lat: 21.3333, lng: 83.6167, desc: "Odisha" , asc: "S.S. Point (Bargarh, OR)", address:"Near Sudha Clinic, PO/Distt.Bargarh, Near Shiva Temple, Bargarh, Orissa"},
+"757001": { name: "Baripada, Odisha", lat: 21.9353, lng: 86.7513, desc: "Odisha" , asc: "Rajib Mobile (Baripada, Odisha)", address:"Sastri Market, Near Gandhi Park, Mayurbhanj, Baripada, Orissa"},
+"760001": { name: "Berhampur, Odisha", lat: 19.3150, lng: 84.7941, desc: "Odisha" , asc: "AMULYA ENTERPRISE (BERHAMPUR,Odisha)", address:"Behind Pyaris Bakery, Near Gandhi Statue, Gandhi Nagar Main Road, Berhampur, Orissa"},
+"756100": { name: "Bhadrak, Odisha", lat: 21.0573, lng: 86.5029, desc: "Odisha" , asc: "AB Associates(Bhadrak, OR)", address:"BYPASS CHHAK,NEAR PRESIDENCY COLLAGE, AUTO STAND BACK SIDE, Bhadrak, Orissa"},
+"766001": { name: "Bhawanipatna, Odisha", lat: 19.9073, lng: 83.1644, desc: "Odisha" , asc: "Sagarika Services (Bhawanipatna, Odisha)", address:"2nd floor,Gopinath Bhawan , near central bank of india , above samsung care center , Mahavirpada , Bhawanipatna , Orissa -766001"},
+"751009": { name: "Bhubaneshwar, Odisha", lat: 20.2961, lng: 85.8245, desc: "Odisha" , asc: "Saranya Associates (Bhubneshwar, OR)", address:"Plot No.74, Opp. Venus Inn, St. Bapuji Nagar, Bhubneshwar, Orissa"},
+"753001": { name: "Cuttack, Odisha", lat: 20.4625, lng: 85.8830, desc: "Odisha" , asc: "Tele-Tech", address:"Damamaharaj Side Lane, Mangalabag, Near Zenith Care,Cuttack, Orissa-753001"},
+"754103": { name: "Jagatsinghpur, Odisha", lat: 20.2667, lng: 86.1667, desc: "Odisha" , asc: "Smart service (Jagatsinghpur, Odishha)", address:"Near V-Bazaar, Jagatsinghpur2, Jagatsinghpur, Orissa"},
+"755019": { name: "Jajpur, Odisha", lat: 20.8517, lng: 86.3331, desc: "Odisha" },
+"764001": { name: "Jeypore, Odisha", lat: 18.8623, lng: 82.5621, desc: "Odisha" , asc: "Mobile Planet (Jeypore, OR)", address:"Krushna Raghunath Complex, Main Road, Near Jeypore SBI Bazar Branch, Jeypore, Koraput, Orissa"},
+"752002": { name: "Puri, Odisha", lat: 19.8134, lng: 85.8312, desc: "Odisha" },
+"765001": { name: "Rayagada, Odisha", lat: 19.1667, lng: 83.4167, desc: "Odisha" },
+"769001": { name: "Rourkela, Odisha", lat: 22.2604, lng: 84.8536, desc: "Odisha" , asc: "Smile Services (Rourkela, OR)", address:"SSGR-28, Front Lane, New Bus Stand, Rourkela, Orissa"},
+"768004": { name: "Sambalpur, Odisha", lat: 21.4669, lng: 83.9812, desc: "Odisha" , asc: "Maa Samleswari Mobile Care (Sambalpur,OR)", address:"1st Floor, Jockey Showroom Budharaja, Sambalpur, Orissa"},
+"799001": { name: "Agartala, Tripura", lat: 23.8315, lng: 91.2868, desc: "Tripura" , asc: "Laxmi Telecom (Agartala, TR)", address:"22, Office Lane, Opp. Of Directorate of Higher Education & Near SDM Office, Melarmath, Agartala"},
+"736121": { name: "Alipurduar, WB", lat: 26.4919, lng: 89.5273, desc: "West Bengal" , asc: "Gouri Enterprises (Alipurduar, WB)", address:"Stall No. 26, 1st Floor, Super Market (ST.26), Alipurduar, Municipality, Alipurduar, West Bengal"},
+"713301": { name: "Asansol, WB", lat: 23.6739, lng: 86.9524, desc: "West Bengal" },
+"700123": { name: "BARACKPORE, WB", lat: 22.7650, lng: 88.3750, desc: "West Bengal" , asc: "PriyoDarshini Infotech (Barrackpore, WB)", address:"167/1, Old Calcutta Road, Rail Gate No.14, Opp. SBI Life Insurance, Anandapuri, Barrackpore, Kolkata"},
+"700124": { name: "Barasat, WB", lat: 22.7239, lng: 88.4873, desc: "West Bengal" , asc: "Manashi (Barasast, WB)", address:"22/1, Ashutosh Ghosh Road, Seth Pukur Bus Stop, Barasat, West Bengal"},
+"721650": { name: "Chandipur, WB", lat: 22.0156, lng: 87.9004, desc: "West Bengal" , asc: "Satelite Telecom (Chandipur, West Bengal)", address:"Kalika Khali Math Chandipur, Near Chitranjali Cinema Hall, Chandipur, West Bengal"},
+"736101": { name: "Coochbehar, WB", lat: 26.3271, lng: 89.4471, desc: "West Bengal" },
+"700108": { name: "Dunlop, WB", lat: 22.6517, lng: 88.3686, desc: "West Bengal" },
+"721429": { name: "Egra, WB", lat: 21.9000, lng: 87.5333, desc: "West Bengal" , asc: "Mobile Care(Egra, WB)", address:"Stall No.14, Egra, Purba Medinapur, Baradeshwari Market, Egra, West Bengal"},
+"721602": { name: "Haldia, WB", lat: 22.0667, lng: 88.0667, desc: "West Bengal" , asc: "Rana Service (Haldia, West Bengal)", address:"Rana Service, Near MI Service Centre, Village Post Office Khanjanchak, P.S. Durga Chowk, Distt. East Medinipur, Haldia West Bengal"},
+"711104": { name: "Howrah, WB", lat: 22.5851, lng: 88.3107, desc: "West Bengal" , asc: "RK Mobile Service (Howrah, WB)", address:"223/3, Mahendra Bhattacharya Road, Opp. Of Engineering Institute for Junior Executive, EIJE, Dalalpukur, Howrah, West Bengal"},
+"733202": { name: "Islampur, WB", lat: 26.2667, lng: 88.2000, desc: "West Bengal" , asc: "Smart Care (Islampur, WB)", address:"Old Bus Stand, Islampur, Distt. Uttar Dinajpur, Islampur, West Bengal"},
+"700144": { name: "Kolkata, WB", lat: 22.5726, lng: 88.3639, desc: "West Bengal" , asc: "Ananya Infotech (Baruipur, WB)", address:"73/A/B, KULPI Road, Baruipur, Distt. South 24 Paragans, Kolkata, West Bengal"},
+"700023": { name: "Kolkata South, WB", lat: 22.5312, lng: 88.3229, desc: "West Bengal" , asc: "Smart Service (Kolkata, West Bengal)", address:"GRAND FANCY SHOP NO-20 (2nd Floor), 86A, MANSATALA LANE KHIDDERPORE"},
+"742101": { name: "Murshidabad, WB", lat: 24.1759, lng: 88.2627, desc: "West Bengal" },
+"741101": { name: "NADIA, WB", lat: 23.4000, lng: 88.5000, desc: "West Bengal" , asc: "Sarkar Communication (Krishnagar, WB)", address:"D.L. Roy Road, Bowbazar, Between Bowbazar, Battala, HDFC Bank, Krishnagar, Nadia, West Bengal"},
+"723101": { name: "Purulia, WB", lat: 23.3322, lng: 86.3653, desc: "West Bengal" },
+"733134": { name: "Raiganj, WB", lat: 25.6167, lng: 88.1167, desc: "West Bengal" , asc: "Basana Mobile (Raiganj, WB)", address:"Thana Road, Ukilpara, Near Thana Road, Raiganj, West Bengal"},
+"734001": { name: "Siliguri, WB", lat: 26.7271, lng: 88.3953, desc: "West Bengal" , asc: "Raima's Communication Point (Siliguri, WB)`", address:"Sevoke Road, 2nd Mile, Opposite Vishal Cinema Hall, Siliguri, West Bengal-734001"},
+"712201": { name: "Srirampur, WB", lat: 22.7500, lng: 88.3400, desc: "West Bengal" , asc: "Sagun Infotech (Srirampore, WB)", address:"Shop No. 34/A, Kalidas Bhattcaharya Lane, FLAT - G.O.-1, DOSTILNAE, MANIKTALA,SERAMPORE, HOOGHLY - 712201"},
+
+// --- NORTH ZONE ---
+"160022": { name: "Chandigarh", lat: 30.7333, lng: 76.7794, desc: "Chandigarh" },
+"110033": { name: "Azad Pur, Delhi", lat: 28.7112, lng: 77.1815, desc: "Delhi" , asc: "N.D. Traders (Azadpur, DL)", address:"451, 1st floor Ring Road Azadpur Village New delhi 110033"},
+"110044": { name: "Badarpur, Delhi", lat: 28.5034, lng: 77.3013, desc: "Delhi" , asc: "KGN Mobile Galaxy (Badarpur,DL)", address:"Shop no. 1 Chaudhary chandra mal complex Dharamveer Market, opposite Badarpur Metro station near HP petrol pump Badarpur new delhi 110044"},
+"110094": { name: "Bhajanpura, Delhi", lat: 28.7001, lng: 77.2618, desc: "Delhi" , asc: "JBV Communication (Shahdara, DL)", address:"F-396, 1st Floor, Main Wazirabad Road, Opp. Main Bhajanpura Market, Delhi"},
+"110078": { name: "Dwarka, Delhi", lat: 28.5823, lng: 77.0500, desc: "Delhi" , asc: "Green Wep Technology (Madhu Vihar, Dwarka,DL)", address:"Plot Number - C-1/B , Ground Floor Block -C Killa Number -1 Mustail No -13 , Patel Garden Kakrola Dwarka New Delhi"},
+"110019": { name: "Kalkaji, Delhi", lat: 28.5412, lng: 77.2515, desc: "Delhi" , asc: "Kare First Electronics (Kalkaji,DL)", address:"K-75/A, Basement, Near Kalkaji Jewellers, Kalkaji, New Delhi"},
+"110005": { name: "Karol Bagh, Delhi", lat: 28.6513, lng: 77.1907, desc: "Delhi" , asc: "Ashwani Communication(Karol Bagh, DL)", address:"Office-23, 10/54, BD Chambers, D.B. Gupta Road, Opposite Vijay Sales , Karol Bagh, New Delhi Karol Bagh 110005"},
+"110024": { name: "Lajpat Nagar, Delhi", lat: 28.5677, lng: 77.2433, desc: "Delhi" , asc: "B.R. Services (Lajpat Nagar, DL)", address:"C-15, First Floor, Opposite Bikanerwala, Lajpat Nagar, Part-2, New Delhi"},
+"110092": { name: "Laxmi Nagar, Delhi", lat: 28.6306, lng: 77.2777, desc: "Delhi" , asc: "Globe Connexion & Services", address:"47-A, VIJAY BLOCK, OPP. METRO PILLAR NO. 53, NEAR-NATHU SWEETS, LAXMI NAGAR."},
+"110015": { name: "RAMESH NAGAR, Delhi", lat: 28.6481, lng: 77.1350, desc: "Delhi" , asc: "Godsons Enterprises (Ramesh Nagar, DL)", address:"G-1, Rattan Park, Near Metro Pillar No.345, Ramesh Nagar, Delhi"},
+"110085": { name: "Rohini, Delhi", lat: 28.7041, lng: 77.1025, desc: "Delhi" , asc: "Shikha Enterprises (Rohini, DL)", address:"A-3/29, First Floor, Rohini Sector-5, Vishram Chowk"},
+"110032": { name: "Shahdara, Delhi", lat: 28.6734, lng: 77.2885, desc: "Delhi" , asc: "The Care Point (Shahdara,DL)", address:"B-85, Main Loni Road, Jyoti Colony, Durga Mandir, Shahdara, Delhi"},
+"133001": { name: "Ambala Cantt, Haryana", lat: 30.3325, lng: 76.8286, desc: "Haryana" , asc: "Mobitech India (Ambala Cantt, HR)", address:"5688/5, Kabari Bazar , Opp Navjeevan Uniforms , Ambala Cantt, Haryana 133001"},
+"127021": { name: "Bhiwani, Haryana", lat: 28.7833, lng: 76.1333, desc: "Haryana" , asc: "Nandani Enterprises (Bhiwani, HR)", address:"Shop No.4, First Floor, City Mall, Bhiwni, Haryana"},
+"121002": { name: "Faridabad, Haryana", lat: 28.4089, lng: 77.3178, desc: "Haryana" , asc: "Goyal Communication (Faridabad, HR)", address:"Shop No.1098, Puran Enclave, Oil Mill, Faridabad, Haryana"},
+"122022": { name: "Gurgaon, Haryana", lat: 28.4595, lng: 77.0266, desc: "Haryana" , asc: "Bhagwati Telecom (Gurgaon, HR)", address:"Shop No. LG-3, Sector-12, Hotel Devi Palace, Opp. Raj Cinema, Gurgaon, Haryana"},
+"125001": { name: "Hissar, Haryana", lat: 29.1504, lng: 75.7205, desc: "Haryana" , asc: "Tech Solution (Hisar, HR)", address:"SCF 30 Red Cross Market, Behind White House Computer, Near Hotel Disire & HDFC Bank, Hisar, Haryana"},
+"126102": { name: "Jind, Haryana", lat: 29.3100, lng: 76.3100, desc: "Haryana" , asc: "Dhingra Services (Jind, HR)", address:"Shop No.19-20, Lower Ground Floor, SD School Building, Near Red Rocks Cinemas, Jind, Haryana"},
+"132001": { name: "Karnal, Haryana", lat: 29.6857, lng: 76.9907, desc: "Haryana" , asc: "Tara Tele & Mobile", address:"SHOP NO.-08, Beej Market, Old Sabji Mandi, Karnal, Haryana-132001"},
+"136118": { name: "Kurukshetra, Haryana", lat: 29.9695, lng: 76.8783, desc: "Haryana" , asc: "Brothers Telecom (Kurukshetra, HR)", address:"3rd Gate, Opp.Kurukshetra University, Near ICON Hotel, Kaithal Road, Kurukshetra, Haryana"},
+"123029": { name: "MahenderGarh, Haryana", lat: 28.2667, lng: 76.1500, desc: "Haryana" , asc: "Shivam Communication (Mahendergarh,HR)", address:"Cinema Road, Opp. PNB Bank, Gireraj Complex, Mahender Garh, Haryana"},
+"134109": { name: "Panchkula, Haryana", lat: 30.6942, lng: 76.8606, desc: "Haryana" , asc: "Navya Enterprises (Panchkula, HR)", address:"SCO No 270, Cabin No- B-8 Sector-14 , Near blue dart courier office ,Panchkula Pincode- 134109"},
+"132103": { name: "Panipat, Haryana", lat: 29.3909, lng: 76.9635, desc: "Haryana" , asc: "Gaurav Communication (Panipat, HR)", address:"NHBC Road, Opp. Mitthan Mithai Wala, Near Sai Baba Chowk, Panipat, Haryana"},
+"123401": { name: "Rewari, Haryana", lat: 28.1833, lng: 76.6167, desc: "Haryana" , asc: "New Bhardwaj Communication (Rewari,HR)", address:"Shop No. 366, Nai Wal Chowk, Rewari, Haryana"},
+"124001": { name: "Rohtak, Haryana", lat: 28.8955, lng: 76.6066, desc: "Haryana" , asc: "MT-Golden Enterprises (Rohtak, HR)", address:"C/o MT-Golden Enterprises (Rohtak, HR) Shop No. 1 & 2 & 3 & 4, Aashram Bapu Complex, Chotu Ram Chowk, Rohtak, Haryana"},
+"125055": { name: "Sirsa, Haryana", lat: 29.5300, lng: 75.0300, desc: "Haryana" , asc: "Shri Satguru Mobile (Sirsa, HR)", address:"C/o Shri Satguru Mobile, Near Shivam Hospital, Street Singla Mc Wali, Sirsa, Haryana"},
+"122103": { name: "Sohna, Haryana", lat: 28.2500, lng: 77.0667, desc: "Haryana" , asc: "Shree Shyam Enterprises (Sohna, HR)", address:"Chungi No. 1. Near 66 KV Power House & Mahindra Agency, Sohna, Haryana"},
+"135001": { name: "Yamunanagar, Haryana", lat: 30.1296, lng: 77.2674, desc: "Haryana" , asc: "TeleWorld(Yamuna Nagar, HR)", address:"Shop No. 24/75, Thapar Colony, Near Fauntain Chowk, Yamuna Nagar, Haryana"},
+"174021": { name: "Ghumarwin, HP", lat: 31.4391, lng: 76.7114, desc: "Himachal Pradesh" , asc: "Nikhil Services (Ghumarwin, HP)", address:"New Bus Stand Road, Ghumarwin, Distt. Bilaspur, Himachal Pradesh"},
+"176001": { name: "Kangra, HP", lat: 32.1000, lng: 76.2700, desc: "Himachal Pradesh" , asc: "R.S. Communications (Kangra, HP)", address:"OPP-New Stand Near SBI ATM Kangra, Himachal Pradesh"},
+"175125": { name: "Kullu, HP", lat: 31.9579, lng: 77.1095, desc: "Himachal Pradesh" , asc: "R.K. Times & Communication (Kullu,HP)", address:"Main Bazar, Near Central Bank of India, Bhunter, Kullu, Himachal Pradesh"},
+"151103": { name: "Mandi, HP", lat: 31.5892, lng: 76.9182, desc: "Himachal Pradesh" , asc: "Divyam Communication (Mandi, HP)", address:"1st Floor, Near Police Station, Gandhi Chowk, Mandi, Himachal Pradesh"},
+"171001": { name: "Shimla, HP", lat: 31.1048, lng: 77.1734, desc: "Himachal Pradesh" , asc: "Kamal Mobile Zone (Shimla, HP)", address:"Shop No. 11, Ram Bazar, Shimla, Himachal Pradesh"},
+"173212": { name: "Solan, HP", lat: 30.9033, lng: 77.0967, desc: "Himachal Pradesh" , asc: "Shoolini Communication (Solan, HP)", address:"Shop No. 3, Near Thodo Ground, Solan, Himachal Pradesh"},
+"174303": { name: "Una, HP", lat: 31.4684, lng: 76.2708, desc: "Himachal Pradesh" , asc: "Sankhyan Mobile Care (Una, HP)", address:"Opposite DAV Public School, 1st Floor, Nangal Road, Una, Himachal Pradesh"},
+"192101": { name: "Ananthnag, J&K", lat: 33.7311, lng: 75.1487, desc: "Jammu & Kashmir" , asc: "Mobile Point (Anantnag,J&K)", address:"Lal Chowk, Near Bata Showroom, Anantnag, Jammu & Kashmir"},
+"193101": { name: "Baramula, J&K", lat: 34.2000, lng: 74.3500, desc: "Jammu & Kashmir" , asc: "Newtech Communication (Baramulla, J&K)", address:"National Highway Nanak Bhawan, Opposite Guru Nanak School, Baramulla, Jammu & Kashmir"},
+"191111": { name: "Budgam, J&K", lat: 34.0167, lng: 74.7167, desc: "Jammu & Kashmir" , asc: "Suzain Communication (Budgam, J&K)", address:"Near Police Station, Budgam, Jammu & Kashmir"},
+"180001": { name: "Jammu, J&K", lat: 32.7266, lng: 74.8570, desc: "Jammu & Kashmir" , asc: "Dutta Enterprises (BC road)", address:"Shop no.- 35F first floor Trikuta complex BC road,Jammu"},
+"182101": { name: "Udhampur, J&K", lat: 32.9221, lng: 75.1328, desc: "Jammu & Kashmir" },
+"143001": { name: "Amritsar, Punjab", lat: 31.6340, lng: 74.8723, desc: "Punjab" , asc: "Kohli Enterprises (Amritsar, Punjab)", address:"Upstairs PNB Bank, Opp. Arneja Agency, Piller Number 19A, Batala Road, Amritsar, Punjab"},
+"151001": { name: "Bathinda, Punjab", lat: 30.2110, lng: 74.9455, desc: "Punjab" },
+"151203": { name: "Faridkot, Punjab", lat: 30.6769, lng: 74.7583, desc: "Punjab" , asc: "Cell World", address:"Cell World Bhai Khaniya Chowk, Faridkot, Punjab"},
+"152002": { name: "Ferozpur, Punjab", lat: 30.9265, lng: 74.6190, desc: "Punjab" , asc: "Jai Sai Communication (Ferozpur, PB)", address:"O/s Mori Gate, Opp. Rajindera Machinery Store, Firozpur City, Firozpur, Punjab"},
+"143521": { name: "Gurdaspur, Punjab", lat: 32.0400, lng: 75.4000, desc: "Punjab" , asc: "Arora Communications (Gurdaspur,PB)", address:"Near Gandhi School, Railway Road, Gurdaspur, Punjab"},
+"146001": { name: "Hoshiarpur, Punjab", lat: 31.5143, lng: 75.9115, desc: "Punjab" , asc: "Seehra IT Infotech (Hoshiarpur, PB)", address:"Government Colony, Opp. ITI Jalandhar Road, Hoshiarpur, Punjab"},
+"144001": { name: "Jalandhar, Punjab", lat: 31.3260, lng: 75.5762, desc: "Punjab" },
+"141401": { name: "Khanna, Punjab", lat: 30.7072, lng: 76.2160, desc: "Punjab" , asc: "Ravindera Mobiles", address:"Gurudwara Ramgaria Building,"},
+"141001": { name: "Ludhiana, Punjab", lat: 30.9010, lng: 75.8573, desc: "Punjab" },
+"145001": { name: "Pathankot, Punjab", lat: 32.2659, lng: 75.6461, desc: "Punjab" , asc: "Mobile Planet (Pathankot, PB)", address:"Dhangu Road, Opp. Allahabad Bank, Pathankot, Punjab"},
+"147001": { name: "Patiala, Punjab", lat: 30.3398, lng: 76.3869, desc: "Punjab" , asc: "New Phone Xpert (Patiala, PB)", address:"Shop No.2, Near SBI ATM, Tikona Park, Dashmesh Nagar-A, Tripuri Town, Patiala, Punjab"},
+"148001": { name: "Sangrur, Punjab", lat: 30.2458, lng: 75.8420, desc: "Punjab" , asc: "National Computers", address:"National Computers Opp Bus stand,Near Red Light D.C.Office Road,Khalsa School Complex no 4, SANGRUR PIN148001."},
+"305001": { name: "Ajmer, Rajasthan", lat: 26.4499, lng: 74.6399, desc: "Rajasthan" , asc: "C.K. Traders (Ajmer, RJ)", address:"F-7, First Floor, Amar Plaza, Opp. To Daulat Bagh, Ajmer, Rajasthan"},
+"327001": { name: "Banswara, Rajasthan", lat: 23.5461, lng: 74.4348, desc: "Rajasthan" , asc: "King Dot Com (Banswara, Rajasthan)", address:"1st Floor, Row 1st, Chetak Complex, Dahod Road, Banswara, Rajasthan"},
+"344001": { name: "Barmer, Rajasthan", lat: 25.7500, lng: 71.3833, desc: "Rajasthan" , asc: "New Choudhary Mobiles(Barmer, Rajasthan)", address:"F-7, Palika Bazar, Station Road, Opp. Railway Station, Barmer, Rajasthan"},
+"321001": { name: "Bharatpur, Rajasthan", lat: 27.2151, lng: 77.5030, desc: "Rajasthan" , asc: "Raj Mobile (Bharatpur, Rajasthan)", address:"IN FRONT OF HEERADAS BUS STAND, BHARATPUR (RAJASTHAN)"},
+"311001": { name: "Bhilwara, Rajasthan", lat: 25.3407, lng: 74.6313, desc: "Rajasthan" , asc: "Kanawat Mobiles Repairing Center (Bhilwara,RJ)", address:"Shop No. A2, Opp. New Cloth Market, Near Ganga Pura Chouraha, Gangapura Chouraya Road, Bhilwara, Rajasthan"},
+"334001": { name: "Bikaner, Rajasthan", lat: 28.0229, lng: 73.3119, desc: "Rajasthan" , asc: "Vinayaka Mobile Solutions(Bikaner, Rajasthan)", address:"Shop No. B-18, Bothra Complex, Modern Market, Bikaner, Rajasthan-334001"},
+"312001": { name: "Chittorgarh, Rajasthan", lat: 24.8887, lng: 74.6269, desc: "Rajasthan" , asc: "Digital Solution (Chittorgarh,RJ)", address:"C-4, Meera Nagar, Near Collector Chauraha, Chittorgarh, Rajashtan"},
+"303303": { name: "Dausa, Rajasthan", lat: 26.8929, lng: 76.3353, desc: "Rajasthan" , asc: "AmeriaEnterprise (Dausa, RJ)", address:"Avadh Complex, In Front of Daak Banglow, Near Allahabad Bank, Dausa, Rajasthan"},
+"328001": { name: "Dholpur, Rajasthan", lat: 26.6961, lng: 77.8925, desc: "Rajasthan" , asc: "Tirupati Telecom (Dholpur,RJ)", address:"Above Mi Service Center 1st Floor Kachari Road Dholpur Rajasthan-328001"},
+"335512": { name: "Hanumangarh, Rajasthan", lat: 29.5800, lng: 74.3200, desc: "Rajasthan" },
+"322230": { name: "Hindaun City, Rajasthan", lat: 26.7268, lng: 77.0232, desc: "Rajasthan" , asc: "Balaji Mobile Point (Hindaun City, RJ)", address:"Shyam Plaza, In Front of Dilsukh Ki Tal, Hindaun City, Karauli, Rajasthan"},
+"302033": { name: "Jaipur, Rajasthan", lat: 26.9124, lng: 75.7873, desc: "Rajasthan" , asc: "Kushal Services (Tonk Road)", address:"Behind Thaneshwar Mahadev Mandir, Airport Circle, Tonk Road, Near HDFC Bank, Jaipur, Rajasthan"},
+"333001": { name: "Jhunjhunu, Rajasthan", lat: 28.1289, lng: 75.3995, desc: "Rajasthan" , asc: "Realtech Communication (Jhunjhunu, Rajasthan)", address:"Near Manmohan Traders & Gudha Bus Stand, Opposite Bachpan Child Hospital, Between Road No.2-3, Jhunjhunu, Rajasthan"},
+"342001": { name: "Jodhpur, Rajasthan", lat: 26.2389, lng: 73.0243, desc: "Rajasthan" , asc: "Vijay Communication (Jodhpur, RJ)", address:"BEHIND OFF ANDHRA BANK GALI NO.2 NEW KOHINOOR CINEMA MASURIYA,"},
+"313324": { name: "Kankroli, Rajasthan", lat: 25.0667, lng: 73.8833, desc: "Rajasthan" , asc: "RUDRAKSH INFOSYS (Kankroli, RJ)", address:"145, Surbhi Complex, Near Jalchakki Nathdwara Road, Distt. Rajsamand, Kankroli, Rajsambandh, Rajasthan"},
+"324005": { name: "Kota, Rajasthan", lat: 25.1761, lng: 75.8573, desc: "Rajasthan" , asc: "Kota Mobile (Kota, RJ)", address:"Shop no.C-20 , Shopping Centre , Choupati Road , Opp . Bandhan Bank , Gumanpura , Kota , Rajasthan. Pin Code - 324007"},
+"303108": { name: "Kotputli, Rajasthan", lat: 27.7000, lng: 76.2000, desc: "Rajasthan" },
+"306401": { name: "Pali, Rajasthan", lat: 25.7713, lng: 73.3234, desc: "Rajasthan" },
+"332001": { name: "Sikar, Rajasthan", lat: 27.6094, lng: 75.1397, desc: "Rajasthan" , asc: "DP Associates (Station Road)", address:"FIRST FLOOR, SANJIVANI DOCTORS COL=MPLEX, OPP SRI RAM TROMA HOSPITAL, NEAR RADHAKISHANPURA UNDERPASS SIKAR RAJASTHAN CUSTOMER CARE NO 8104229180 MOBILE 9462563636"},
+"335001": { name: "Sri Ganganagar, Rajasthan", lat: 29.9170, lng: 73.8780, desc: "Rajasthan" , asc: "Sahil Enterprises (Sri Ganganagar, RJ)", address:"292, Aggersen Nagar, Near Aggersen Hospital, Sriganga Nagar, Rajasthan"},
+"313002": { name: "Udaipur, Rajasthan", lat: 24.5854, lng: 73.7125, desc: "Rajasthan" , asc: "Panesar Telecom (Udaipur, Rajasthan)", address:"128, 1st Floor, Anand Plaza, University Road, Ayad, Udaipur, Rajasthan"},
+"282002": { name: "Agra, UP", lat: 27.1767, lng: 78.0081, desc: "Uttar Pradesh" },
+"202001": { name: "Aligarh, UP", lat: 27.8974, lng: 78.0880, desc: "Uttar Pradesh" , asc: "Yash Communication (Aligarh, UP)", address:"1ST FLOOR, SHOP NO 2, COMPLEX SHANKAR MARKET BLOCK B, MAYA SADAN G T ROAD, DUBE MITHI KHIDAKI, Aligarh, Aligarh, Uttar Pradesh, 202001"},
+"276001": { name: "Azamgarh, UP", lat: 26.0617, lng: 83.1833, desc: "Uttar Pradesh" , asc: "Ayaan Associcates (Azamgarh, UP)", address:"Kundigarh (Katra) Choti Masjid Near Of Old Sumsung Care Ayaan Associates Azamgarh 8299603259"},
+"243601": { name: "Badaun, UP", lat: 28.0471, lng: 79.1262, desc: "Uttar Pradesh" , asc: "Akash Enterprises (Badaun, UP)", address:"Indra Chowk, Kader Market, Near Bank of Baroda, Badaun, Uttar Pradesh"},
+"277001": { name: "Ballia, UP", lat: 25.7600, lng: 84.1500, desc: "Uttar Pradesh" , asc: "Quality Communication (Ballia, UP)", address:"Bhirgu Ashram, Near Lal Bahadur Shashtri Park, Behind Bhirgu Mandir, Ballia, Uttar Pradesh"},
+"250611": { name: "Baraut, UP", lat: 29.1025, lng: 77.2650, desc: "Uttar Pradesh" , asc: "F.K. Telecom (Baraut,UP)", address:"Delhi Saharanpur Road, Near Katiyar Hospital, Opp. IBP Petrol Pump, Baraut, Uttar Pradesh"},
+"243001": { name: "Bareilly, UP", lat: 28.3670, lng: 79.4304, desc: "Uttar Pradesh" , asc: "MT-Sonara Informatic (Bareilly, UP)", address:"A-38, Buttler Plaza, Bareilly, Uttar Pradesh"},
+"246701": { name: "Bijnore, UP", lat: 29.3732, lng: 78.1348, desc: "Uttar Pradesh" , asc: "RAMJI Services (Bijnor, Uttar Pradesh)", address:"B-14, Nai Basti, Near Civil Lines, Punjab & Sindh Bank, Bijnor, Uttar Pradesh"},
+"203001": { name: "Bulandshahar, UP", lat: 28.4069, lng: 77.8497, desc: "Uttar Pradesh" , asc: "Chaudhary Communication (Bulandshahr, UP)", address:"First Floor, DM Road, Brahmputra Complex, Kala Aam, Bulandshahr, Uttar Pradesh"},
+"274001": { name: "Deoria, UP", lat: 26.5050, lng: 83.7780, desc: "Uttar Pradesh" },
+"206001": { name: "Etawah, UP", lat: 26.7766, lng: 79.0234, desc: "Uttar Pradesh" , asc: "Vijay Telecom (Etawah, UP)", address:"Sabit Ganj, Opp. Ashiyana Hotel, Etawah, Uttar Pradesh"},
+"224001": { name: "Faizabad, UP", lat: 26.7730, lng: 82.1458, desc: "Uttar Pradesh" , asc: "Ananya Traders (Faizabad, UP)", address:"109, Mohalla Sahebganj, Near Police Station Sahebganj, Faizabad, Uttar Pradesh"},
+"212601": { name: "Fatehpur, UP", lat: 25.9300, lng: 80.8100, desc: "Uttar Pradesh" },
+"283203": { name: "Firozabad, UP", lat: 27.1513, lng: 78.3953, desc: "Uttar Pradesh" , asc: "M.S. Mobile Communication (UP)", address:"Shop No. 14, 1st Floor, Seth Vimal Chand Jain Shoping Complex, By Pass Road,"},
+"201002": { name: "Ghaziabad, UP", lat: 28.6692, lng: 77.4538, desc: "Uttar Pradesh" , asc: "K S Mobile (Ghaziabad, UP)", address:"C-6, 1 st floor , Near Bandhan Bank and opp SBI bank , RDC, Raj Nagar, Ghaziabad, Uttar Pradesh"},
+"271001": { name: "Gonda, UP", lat: 27.1300, lng: 81.9600, desc: "Uttar Pradesh" , asc: "Bharat Enterprises", address:"Hemraj Market, Near,Dukhharan Nath Mandir, Opp.City Kotwali, Station Road Gonda U.P."},
+"273001": { name: "Gorakhpur, UP", lat: 26.7606, lng: 83.3731, desc: "Uttar Pradesh" , asc: "Radhika Telecom (Gorakhpur, UP)", address:"Radha Krishna Trade Centre, Opp. Hotel Sun Plaza, Near Cinema Road, Gorakhpur, Uttar Pradesh"},
+"245101": { name: "Hapur, UP", lat: 28.7306, lng: 77.7758, desc: "Uttar Pradesh" , asc: "Agarwal Care (Hapur, UP)", address:"Shop No. 2, Main Road Jawahar Ganj, Railway Road,, Hapur, Uttar Pradesh"},
+"241001": { name: "Hardoi, UP", lat: 27.4000, lng: 80.1333, desc: "Uttar Pradesh" , asc: "Shipra Electrical & Appliances", address:"Kisan bazar shop no-14 near utsav hotel circular road railwayganj hardoi"},
+"222002": { name: "Jaunpur, UP", lat: 25.7464, lng: 82.6837, desc: "Uttar Pradesh" , asc: "MM Enterprises (Jaunpur, UP)", address:"Olandganj, Near J.P. Hotel, Jaunpur, Uttar Pradesh"},
+"284001": { name: "Jhansi, UP", lat: 25.4484, lng: 78.5685, desc: "Uttar Pradesh" , asc: "Anand Gift & Mobile Centre (Jhansi, UP)", address:"1st Floor, Kisan Bazar, Near Galla Mandi, Talpura Road, Jhansi, Uttar Pradesh"},
+"208001": { name: "Kanpur, UP", lat: 26.4499, lng: 80.3319, desc: "Uttar Pradesh" , asc: "M.G. Enterprises", address:"25/39, Karachi Khana, Birhana Road KANPUR, UTTAR PRADESH, 208001"},
+"207123": { name: "Kasganj, UP", lat: 27.8100, lng: 78.6400, desc: "Uttar Pradesh" , asc: "Gautam Communication (Kasganj, UP)", address:"Mohalla Nawab Gali Dhobiyan Puaran SDM Court Soron Gate Kasganj Uttar Pradesh-207123"},
+"262701": { name: "Lakhimpur Khiri, UP", lat: 27.9500, lng: 80.7800, desc: "Uttar Pradesh" , asc: "Shakir Mobile Care (Lakhimpur, UP)", address:"Hushana Market, Nighasan Road, Lakhimpur, Uttar Pradesh"},
+"226016": { name: "Lucknow Gomti, UP", lat: 26.8467, lng: 80.9462, desc: "Uttar Pradesh" , asc: "Infocare Services (Lucknow, UP)", address:"1st Floor, Vaibhav Complex, Maruti Puram, Faizabad Road, Opp. Lekhraj Market, Lucknow, Uttar Pradesh"},
+"226001": { name: "Lucknow, UP", lat: 26.8467, lng: 80.9462, desc: "Uttar Pradesh" },
+"273303": { name: "Maharajganj, UP", lat: 27.1500, lng: 83.5600, desc: "Uttar Pradesh" },
+"205001": { name: "Mainpuri, UP", lat: 27.2300, lng: 79.0200, desc: "Uttar Pradesh" , asc: "B.R. Communication (Mainpuri, UP)", address:"Near State Bank of India , Main Branch Old LIC, station road Manipuri, 205001"},
+"281001": { name: "Mathura, UP", lat: 27.4924, lng: 77.6737, desc: "Uttar Pradesh" , asc: "Jai Maa Bhagwati Enterprises (Mathura, UP)", address:"921 F MAHA VIDYA COLONY GOVIND NAGAR THANA NEAR JAWAR INTER COLLEGE Mathura UP 281001"},
+"250002": { name: "Meerut, UP", lat: 28.9845, lng: 77.7064, desc: "Uttar Pradesh" },
+"231001": { name: "mirzapur, UP", lat: 25.1333, lng: 82.5667, desc: "Uttar Pradesh" , asc: "Ambika Innovation(Mirzapur, Uttar Pradesh)", address:"TRIVENI CAMPUS, RATANGANJ, Mirzapur, Uttar Pradesh-231001"},
+"244001": { name: "Moradabad, UP", lat: 28.8386, lng: 78.7733, desc: "Uttar Pradesh" , asc: "G.N. Enterprises (Moradabad, UP)", address:"S7-S8, Second Floor, Vikas Manzil, GMD Road, Near Excise Office, Moradabad, Uttar Pradesh"},
+"251001": { name: "Muzaffarnagar, UP", lat: 29.4727, lng: 77.7085, desc: "Uttar Pradesh" },
+"201301": { name: "Noida, UP", lat: 28.5355, lng: 77.3910, desc: "Uttar Pradesh" , asc: "Shubham Telecom (Noida, UP)", address:"Shop No. G15, Baisoya Complex, Naya Bans, Sector-15, Near Syndicate Bank, Noida, Uttar Pradesh"},
+"230002": { name: "Pratapgarh, UP", lat: 25.9200, lng: 81.9800, desc: "Uttar Pradesh" },
+"211003": { name: "Prayagraj, UP", lat: 25.4358, lng: 81.8463, desc: "Uttar Pradesh" , asc: "Usha Traders", address:"Usha Traders 52/56 Makkhan Lal Market, Near chameli bai dharmshala,viveka nand marg,hivet road, Prayagraj-211003"},
+"229001": { name: "Raebareli, UP", lat: 26.2236, lng: 81.2403, desc: "Uttar Pradesh" , asc: "Karuna Enterprises (Raebareli, Uttar Pradesh)", address:"Arihant Complex, Near SJS School, Nirala Nagar, Raibarelly, Uttar Pradesh"},
+"231216": { name: "Roberts Ganj, UP", lat: 24.6800, lng: 83.0700, desc: "Uttar Pradesh" , asc: "M.S.Enterprises (Robertsganj, UP)", address:"Dharmshala Road, Sonebhadra, Robertsganj, Uttar Pradesh"},
+"247001": { name: "Saharanpur, UP", lat: 29.9640, lng: 77.5460, desc: "Uttar Pradesh" , asc: "Arun Enterprises", address:"Near Narayanpuri Mandir Court road"},
+"201007": { name: "Sahibabad, UP", lat: 28.6700, lng: 77.3500, desc: "Uttar Pradesh" , asc: "Rishi Enterprises (Sahibabad, UP)", address:"11-G.T. Road, Near MMX Mall, Mohan Nagar"},
+"272207": { name: "SIDDHARTHNAGAR, UP", lat: 27.2800, lng: 82.8800, desc: "Uttar Pradesh" , asc: "SSC Communication (Siddharth Nagar, UP)", address:"Civil Lines, Tetari Bazar, Naugarh, Siddharth Nagar, Uttar Pradesh"},
+"261001": { name: "Sitapur, UP", lat: 27.5667, lng: 80.6833, desc: "Uttar Pradesh" , asc: "Shri Narayan Associates (Sitapur, UP)", address:"Station Road, Opp. Sethi Hospital, 2nd BAT. PAC, Sitapur, Uttar Pradesh"},
+"228001": { name: "Sultanpur, UP", lat: 26.2600, lng: 82.0700, desc: "Uttar Pradesh" , asc: "Mobile Care (Sultanpur, UP)", address:"Darya Pur Teraha, Near Dena Bank, Sultanpur, Uttar Pradesh"},
+"229841": { name: "Unnao, UP", lat: 26.5500, lng: 80.4900, desc: "Uttar Pradesh" , asc: "Nivedita Enterprises (Unnao,UP)", address:"1, Shyiya Pyari Plaza, Near Hardoi Over Bridge, Babu Ganj, Unnao, Uttar Pradesh"},
+"221010": { name: "Varanasi, UP", lat: 25.3176, lng: 82.9739, desc: "Uttar Pradesh" , asc: "MT-Elite Communication (Varanasi, UP)", address:"D-59/8 & 19, Mahmoor Ganj, Opp. Anokha Saloon & Spa, Varanasi, Uttar Pradesh"},
+"263601": { name: "Almora, UK", lat: 29.5892, lng: 79.6444, desc: "Uttarakhand" , asc: "Mobile Care (Almora, UK)", address:"Dharanula , Infront of KMOU, Almora, Uttrakhand"},
+"248001": { name: "Dehradun, UK", lat: 30.3165, lng: 78.0322, desc: "Uttarakhand" , asc: "M/s Mehta Watch Company (Dehradun, UK)", address:"R-16, First Floor, MDDA Complex, Near Clock Tower, Dehradun, Uttrakhand"},
+"263139": { name: "Haldwani, UK", lat: 29.2183, lng: 79.5131, desc: "Uttarakhand" , asc: "Deepak Communication & Light (Haldwani, UK)", address:"Nawabi Road, Near Shiv Mandir, Haldwani, Nainital, Uttranchal"},
+"249407": { name: "Haridwar, UK", lat: 29.9457, lng: 78.1642, desc: "Uttarakhand" , asc: "Singh Traders (Haridwar, UK)", address:"88 NEW HARIDWAR COLLONY OPP WATER TANK , Ranipur Mode, Haridwar, Uttrakhand"},
+"262501": { name: "Pithoragarh, UK", lat: 29.5800, lng: 80.2200, desc: "Uttarakhand" , asc: "Chauhan Sales And Service (Pithoragarh, UK)", address:"Saun Market, Near Nagar Palika, Pithoragarh, Uttrakhand"},
+"244715": { name: "RAM NAGAR, UK", lat: 29.3900, lng: 79.1200, desc: "Uttarakhand" , asc: "Parvez Mobile Master (Ramnagar, UK)", address:"Near M.P.Inter Collage, Choudhary Bhawan Ranikhet Road, RamNagar, Nainital, Uttrakhand"},
+"247667": { name: "Roorkee, UK", lat: 29.8543, lng: 77.8880, desc: "Uttarakhand" , asc: "Kapil Enterprises (Roorkee, UK)", address:"1st Floor, Roorkee Talkies Complex, 22 Civil Lines, Nokia Care, Roorkee, Uttrakhand"},
+
+// --- SOUTH ZONE ---
+"744103": { name: "Port Blair, A&N", lat: 11.6234, lng: 92.7265, desc: "Andaman & Nicobar" , asc: "Mobitech (South Andaman, Port Blair)", address:"Shop No.5, Survey No. 98/1/5, Opp. Mahamati Complex, Polythenic Road, Old Pahar Gaon Village, South Andaman, Andaman & Nicobar Islands, Port Blair"},
+"517001": { name: "Chittoor, AP", lat: 13.2172, lng: 79.1003, desc: "Andhra Pradesh" , asc: "Friends Communication (Chittor, AP)", address:"18-961, First Floor, P.H. Road, PCR Govt. High School, Chittor, Andhra Pradesh"},
+"534001": { name: "Eluru, AP", lat: 16.7107, lng: 81.1035, desc: "Andhra Pradesh" , asc: "Baba Cel Point (Eluru,AP)", address:"DND-23B-A-63, Near Srinivasa Theater Road, RR Pet, Eluru, Andhra Pradesh"},
+"522001": { name: "Guntur, AP", lat: 16.3067, lng: 80.4365, desc: "Andhra Pradesh" , asc: "Sujay Communications (Guntur,AP)", address:"D.NO.12-25-10, Opp. RAMAKOTAIAH HOSPITAL Beside Kotak Mahindra Bank ATM, Kothapet Road , Guntur-522001"},
+"516001": { name: "Kadapa, AP", lat: 14.4673, lng: 78.8242, desc: "Andhra Pradesh" },
+"533003": { name: "Kakinada, AP", lat: 16.9891, lng: 82.2475, desc: "Andhra Pradesh" , asc: "S.S. Communications (Kakinada, AP)", address:"DR. NO.1-12-66, Opp. Purshotam Complex, Military Road, Bhangudi Junction, Near SBI Bank, Kakinada, Andhra Pradesh"},
+"522601": { name: "Narasaraopet, AP", lat: 16.2361, lng: 80.0547, desc: "Andhra Pradesh" , asc: "Devi Communications (Narasaraopet, AP)", address:"Shop No.29, Railway Station Road, SC Complex, Opp. B.New Mobiles Store, Narasaraopet, Andhra Pradesh"},
+"524001": { name: "Nellore, AP", lat: 14.4426, lng: 79.9865, desc: "Andhra Pradesh" , asc: "NAZ-Mobiles (Nellore)", address:"Shop No. 18, JVR Building, Near Gandhi Bomma Centre, Beside Kotta Hall, Nellore, Andhra Pradesh ,Nellore,Andhra Pradesh"},
+"516360": { name: "Proddatur, AP", lat: 14.7500, lng: 78.5500, desc: "Andhra Pradesh" , asc: "S.V. Technologies (Proddatur, AP)", address:"D.No. 8/10-4, Sri Namulapeta Opp. K.V. Bank, Gandhi Road, Proddatur, Andhra Pradesh"},
+"533101": { name: "Rajahmundry, AP", lat: 17.0005, lng: 81.7835, desc: "Andhra Pradesh" },
+"517501": { name: "Tirupati, AP", lat: 13.6288, lng: 79.4192, desc: "Andhra Pradesh" , asc: "Siva Communication (Tirupathi, AP)", address:"Shop No.202, 1st Floor, Central Park, #580, Tilak Road, Near Municipal Office Opp. Tirupathi, Andhra Pradesh"},
+"520002": { name: "Vijayawada, AP", lat: 16.5062, lng: 80.6480, desc: "Andhra Pradesh" , asc: "M&M Technologies (Vijaywada, AP)", address:"D no: 28-17-8, 1st Floor, Ramandiram Street, Arundal Pet, Eluru Road, Vijaywada, AP"},
+"530016": { name: "Visakhapatnam, AP", lat: 17.6868, lng: 83.2185, desc: "Andhra Pradesh" },
+"535003": { name: "Vizianagaram, AP", lat: 18.1067, lng: 83.3956, desc: "Andhra Pradesh" , asc: "Sri Lakshmi Ganapathi Technology (Vizinagaram)", address:"Door No. 1-9-21/A, 1st Floor, Idea Showroom, Upstair, Himagiri Road, Vizinagaram, Andhra Pradesh"},
+"587101": { name: "Bagalkot, KA", lat: 16.1817, lng: 75.6958, desc: "Karnataka" , asc: "Swamy Mobiles (Bagalkot, KK)", address:"Laturkar building above surabhi electronics bus stand road Bagalkot, Karnataka"},
+"560023": { name: "Bangalore West, KA", lat: 12.9716, lng: 77.5946, desc: "Karnataka" },
+"560004": { name: "Bangalore South, KA", lat: 12.9400, lng: 77.5800, desc: "Karnataka" , asc: "Srinivas Telecom (Basvan Gudj)", address:"85/1, D.V.G Road, Basvan Gudj, Opp. Liberty Showroom, Bangalore, Karnataka"},
+"560037": { name: "Bangalore East, KA", lat: 12.9691, lng: 77.7499, desc: "Karnataka" , asc: "TECHTRONIX WORLD (Bangalore, KK)", address:"No.04, First Floor, Sigma Arcade Building, HAL Old Airport Rd, Beside Tulasi Theater, Bangalore, Karnataka"},
+"583101": { name: "Bellary, KA", lat: 15.1394, lng: 76.9214, desc: "Karnataka" , asc: "KBN Mobile Service (Ballari, KK)", address:"Shop No.5, 1st Floor, Near Union Bank of India, Sri Sapthagiri Complex, K.C.Road, Ballari, Karnataka"},
+"585401": { name: "Bidar, KA", lat: 17.9121, lng: 77.5199, desc: "Karnataka" , asc: "Anand Enterprises (Bidar, KK)", address:"Shop No 2 & 3 ,Mangala Complex, opp Poorvika Mobiles ,Near Apolo Medical Udgir Road Bidar Land Mark Opp Guru Nanak Kaman Bidar, Karnataka"},
+"577501": { name: "Chitradurga, KA", lat: 14.2251, lng: 76.4011, desc: "Karnataka" , asc: "Millennium Comp Care (Chitradurga, KK)", address:"# 17, Vani Ghotra Complex, 1st Floor, B.D. Road, Near SBI Bank, Chitradurga, Karnataka"},
+"585101": { name: "Gulbarga, KA", lat: 17.3297, lng: 76.8343, desc: "Karnataka" , asc: "Pranav Mobiles (Kalaburgi, KK)", address:"1-102/4/G6, Kandoor Maill, Timmarpuri Circle, Kalaburagi, Next to Bata Showroom, Karnataka"},
+"563101": { name: "Kolar, KA", lat: 13.1364, lng: 78.1292, desc: "Karnataka" , asc: "SEAN MATRIX (Kolar, KK)", address:"384, Suguna Nursing Home Complex, Anthar Gange Road, Opp. KSRTC Bus Stand & Near Sai Dham Hotel, Kolar, Karnataka"},
+"575004": { name: "Mangalore, KA", lat: 12.9141, lng: 74.8560, desc: "Karnataka" , asc: "BG Technologies", address:"G-6, Meridian Guru Plaza, Near KSRTC Bus Stand, Bejai, Mangalore, Karnataka"},
+"570023": { name: "Mysore, KA", lat: 12.2958, lng: 76.6394, desc: "Karnataka" },
+"572101": { name: "Tumkur, KA", lat: 13.3400, lng: 77.1000, desc: "Karnataka" , asc: "Impana Infotech (Tumkur, KK)", address:"RENUKA COMPLEX,1ST FLOOR,CSI LAYOUT,B.H ROAD ABOVE NR METALS OR NEXT TO SMS HOSPITAL TUMKUR , KARNATAKA -572101"},
+"576101": { name: "Udupi, KA", lat: 13.3409, lng: 74.7421, desc: "Karnataka" , asc: "Royal Communication (Udupi, KK)", address:"D.No.11-1-5A 6, Shambhavi Fortune, Near KSRTC Bus Stand, Moodanidamboor Village, Udupi, Karnataka"},
+"586101": { name: "Vijayapura, KA", lat: 16.8302, lng: 75.7100, desc: "Karnataka" },
+"590001": { name: "Belagavi, KA", lat: 15.8497, lng: 74.4977, desc: "Karnataka" },
+"577002": { name: "Davangere, KA", lat: 14.4644, lng: 75.9218, desc: "Karnataka" , asc: "Mobile Care (Davangere,KK)", address:"LVR Complex, 7th Main 8th Cross Chethana Hotel Road, P.J. Extention, Davangere, Karnataka"},
+"673004": { name: "Calicut, Kerala", lat: 11.2588, lng: 75.7804, desc: "Kerala" },
+"682011": { name: "ERNAKULAM, Kerala", lat: 9.9816, lng: 76.2999, desc: "Kerala" , asc: "Gallexy Services (Ernakulam, KL)", address:"2nd Floor, Erumbayil Complex, Chittoor Road, Opp. Hotel Kavitha International, Maharajah's Ground Junction, Cochin, Kerala"},
+"670001": { name: "Kannur, Kerala", lat: 11.8745, lng: 75.3704, desc: "Kerala" , asc: "IQ technologies ( Kannur, Kerala)", address:"First Floor, 52/3093/4, TKT Building, Rajiv Gandhi Road, Kannur, Kerala"},
+"671121": { name: "Kasaragod, Kerala", lat: 12.5100, lng: 74.9800, desc: "Kerala" , asc: "Niha Marketing (Kasaragod, KL)", address:"KMC-III/1315/3-C-16-32/2190, Thekkil Complex, Near Mehboob I Heater, Nayaks Road, Kasaragod, Kerala"},
+"691001": { name: "Kollam, Kerala", lat: 8.8932, lng: 76.6141, desc: "Kerala" , asc: "Max Solution (Kollam, KL)", address:"S.S. Complex, Kollam East Village, Aandamukam, Near Private Bus Stand, Kollam, Kerala"},
+"686001": { name: "Kottayam, Kerala", lat: 9.5916, lng: 76.5221, desc: "Kerala" , asc: "AS Technologies (Kottayam, KL)", address:"Safa Trade Centre, Railway Station Road, Nagampadam, Kottayam, Kerala"},
+"676121": { name: "Manjeri, Kerala", lat: 11.1200, lng: 76.1200, desc: "Kerala" , asc: "3 Star Mobiles (Manjeri, KL)", address:"Makah Tower, Court Road, Near Samsung Service Centre & Karuvambram, Manjeri, Kerala"},
+"678001": { name: "Palakkad, Kerala", lat: 10.7867, lng: 76.6547, desc: "Kerala" , asc: "ACME Technologies (Palakkad, KL)", address:"1st Floor, Metro Complex, Opp. Govt. Ayurveda Hospital, Head Post Office Road, Palakkad, Kerala"},
+"680004": { name: "Thrissur, Kerala", lat: 10.5276, lng: 76.2144, desc: "Kerala" , asc: "Techno Communications (Thrissur, KL)", address:"3rd Floor, Rowdha Tower, Near Passport Office, Poothole, Thrissur, Kerala"},
+"695002": { name: "Trivandrum, Kerala", lat: 8.5241, lng: 76.9366, desc: "Kerala" },
+"673592": { name: "WAYANAD, Kerala", lat: 11.6854, lng: 76.1320, desc: "Kerala" , asc: "IVA Systems (Wayanad, KL)", address:"First Floor, City Center Shopping Complex, Above Punchayil Textails, Sulthan Bathery, Near Jubilee Hotel, Wayanad, Kerala"},
+"605013": { name: "Karaikal, Pondy", lat: 10.9254, lng: 79.8380, desc: "Pondicherry" , asc: "Smart Care (Pondicherry,TN)", address:"No.2, Ayyanar Kovil Street, Raja Nagar, New Bus Stand, Pondicherry, TamilNadu"},
+"600053": { name: "Chennai Ambattur, TN", lat: 13.0827, lng: 80.2707, desc: "Tamil Nadu" },
+"641012": { name: "Coimbatore, TN", lat: 11.0168, lng: 76.9558, desc: "Tamil Nadu" , asc: "Madura Check Point (Coimbatore,TN)", address:"458-462, Rajendra Prasad Road, 100ft, Univercell Mobile Building, Opp to Gokulam Towers, Coimbatore, Tamil Nadu"},
+"631501": { name: "Kanchipuram, TN", lat: 12.8342, lng: 79.7036, desc: "Tamil Nadu" , asc: "Smiley Communication (Kanchipuram, TN)", address:"No.322, First Floor, Gandhi Road, Kanchipuram, Tamilnadu"},
+"625001": { name: "Madurai, TN", lat: 9.9252, lng: 78.1198, desc: "Tamil Nadu" , asc: "Maa Meenakshi Mobile (MADURAI ,TN)", address:"64,1st floor, west perumal maistry street, (OPP. TO REGAL PRESS & NEAR NEW ROOBY LODGE),Madurai-625001"},
+"636009": { name: "Salem, TN", lat: 11.6643, lng: 78.1460, desc: "Tamil Nadu" , asc: "We Care (Salem, Tamilnadu)", address:"Shop No.113 & 114, Light House Complex, Omalur Main Road, Road-4, Salem, Tamilnadu"},
+"626123": { name: "Sivakasi, TN", lat: 9.4533, lng: 77.8024, desc: "Tamil Nadu" , asc: "Veer Mobiles (Sivakasi,TN)", address:"48/5, Police Station Road, Near Pillayar Kovil Stop, Sivakasi, TamilNadu"},
+"627001": { name: "Tirunelvlei, TN", lat: 8.7139, lng: 77.7567, desc: "Tamil Nadu" , asc: "Kumar Electronics (Tirunelveli,TN)", address:"Kumar Electronics, No-113 B ,Raja Complex, Opp to PVT Theater, Thirunelveli Junction, Thirunelveli-627001, TN"},
+"620002": { name: "Trichy, TN", lat: 10.7905, lng: 78.7047, desc: "Tamil Nadu" , asc: "Gayathri Communications (Trichy, TN)", address:"No. 16, 2nd Floor, Chitra Complex, Chatram Bus Stand, Near Raghunath Hotel, Trichy, TamilNadu"},
+"632001": { name: "Vellore, TN", lat: 12.9165, lng: 79.1325, desc: "Tamil Nadu" , asc: "Clear Solution (Vellore,TN)", address:"No. 52, Ground Floor, Balram Residency, Near Raja Theatre Bus Stop, Kosapet, Thennamaram Street, Vellore, TamilNadu"},
+"500072": { name: "Hyderabad Kukatpally, TS", lat: 17.3850, lng: 78.4867, desc: "Telangana" , asc: "Jesvi Communications (Hyderabad, Telangana)", address:"Shop No.4, 1st Floor, Sai Vikram Towers, Beside Kukatpally Metro Station, Kukatpally, Hyderabad, Telangana"},
+"500060": { name: "Hyderabad Kothapet, TS", lat: 17.3700, lng: 78.5500, desc: "Telangana" },
+"500062": { name: "Hyderabad AS Rao Nagar, TS", lat: 17.4800, lng: 78.5500, desc: "Telangana" , asc: "SRIRAM LAPTOPS & MOBILES SERVICE CENTER(Hyderabad ,Telangana)", address:"Shop N0 . 3, Ranga Reddy Complex, Above SBI Bank, Beside Radhika Asian Multiplex, A.S. Rao Nagar, Secunderabad - 500062"},
+"505327": { name: "Jagtial, TS", lat: 18.7900, lng: 78.9100, desc: "Telangana" , asc: "Maruthi Mobiles (Jagtial, TL)", address:"H.No. 1-6-143/1, Dwaraka Nagar, Opp. Kranthi Bhavan, Jagtial, Karim Nagar, Telangana"},
+"505001": { name: "KARIMNAGAR, TS", lat: 18.4386, lng: 79.1288, desc: "Telangana" },
+"503001": { name: "Nizamabad, TS", lat: 18.6725, lng: 78.0941, desc: "Telangana" , asc: "Satya Electronics (Nizamabad)", address:"Hari Charan Marwadi Complex, Beside New Bus Stand, Nizamabad, Andhra Pradesh"},
+"506002": { name: "Warangal, TS", lat: 17.9689, lng: 79.5941, desc: "Telangana" , asc: "Alfa Mobile Solutions (Warangal, TL)", address:"Shop No. G-14, Ground Floor, Nirmala Mahal, Old Laxmi Theatre, JPN Road, Warangal, Telangana"},
+
+// --- WEST ZONE ---
+"490023": { name: "Bhilai, CG", lat: 21.1938, lng: 81.3509, desc: "Chhattisgarh" , asc: "Prisha Communication (Bhilai, CG)", address:"Block 8, Plot 4 Ekta market, Dakshin gangotri Supela, Bhilai, Chhattisgarh"},
+"495001": { name: "Bilaspur, CG", lat: 22.0774, lng: 82.1409, desc: "Chhattisgarh" , asc: "Babjee Communication (Bilaspur, CG)", address:"Madhya Nagri Chowk, Marwadi Line, Bilaspur, Chhattisgarh"},
+"494001": { name: "Jagdalpur, CG", lat: 19.0700, lng: 82.0300, desc: "Chhattisgarh" , asc: "Shri Ganesh Mobiles (Jagdalpur, CG)", address:"Shop No.F-13, Pandit Din Dayal Complex, Chandani Chowk, Nagar Nigam Complex, Jagdalpur, Baster, Chhattisgarh"},
+"496001": { name: "Raigarh, CG", lat: 21.8974, lng: 83.3950, desc: "Chhattisgarh" , asc: "MSP Enterprises (Raigarh,CG)", address:"Near Chawla Agency, Sewa Kunj Road, Handi Chowk, Raigarh, Chhattisgarh"},
+"492001": { name: "Raipur, CG", lat: 21.2514, lng: 81.6296, desc: "Chhattisgarh" , asc: "Shree Balaji Mobile (Raipur, CG)", address:"Shop No. 1, 2nd Floor, Mishra Bhawan, Tatparya Chowk, Raipur, Raipur, Chhattisgarh"},
+"403507": { name: "Mapusa, Goa", lat: 15.5937, lng: 73.8124, desc: "Goa" , asc: "Orion Communications (Mapusa, GA)", address:"Shop No.F5&F7, First Floor, Khalap Building, Above Canara Bank, Mapusa, Goa"},
+"403601": { name: "Margao, Goa", lat: 15.2736, lng: 73.9581, desc: "Goa" , asc: "Zoom Services (Margao, GA)", address:"Shop No. B8, B9 Malbhat Heights, Opp. Jamia Masjid Malbhat, Margaon, GOA"},
+"380001": { name: "Ahmedabad, GJ", lat: 23.0225, lng: 72.5714, desc: "Gujarat" },
+"365601": { name: "Amreli, GJ", lat: 21.6033, lng: 71.2150, desc: "Gujarat" , asc: "Madhav Sales & Service", address:"Shop No.-30, Station Road, Opp. B.P.M Cycle Store, Opera House, Amreli, Gujrat"},
+"388001": { name: "Anand, GJ", lat: 22.5645, lng: 72.9289, desc: "Gujarat" , asc: "Gandhi Sales", address:"Opp. Railway Godi, Near Gandhi State, Opp. Old Mamtadar Office, Anand, Gujrat"},
+"394601": { name: "Bardoli, GJ", lat: 21.1200, lng: 73.1100, desc: "Gujarat" , asc: "Manoj Electronics (Bardoli,Gujarat)", address:"1st Floor, D.M. Bhatt Building, Opp. Station Road, Bardoli, Gujarat"},
+"392001": { name: "Bharuch, GJ", lat: 21.7051, lng: 72.9959, desc: "Gujarat" , asc: "S.S. Communication (Bharuch, GJ)", address:"Shop No.13, Ambedkar Muni Shopping Centre, Near Hotel Plaza, Bharuch, Gujarat"},
+"364001": { name: "Bhavnagar, GJ", lat: 21.7645, lng: 72.1519, desc: "Gujarat" },
+"364710": { name: "BOTAD, GJ", lat: 22.1700, lng: 71.6700, desc: "Gujarat" , asc: "Prabhukrupa Mobile (Botad, GJ)", address:"139, Star Complex, Mastram Mandir Road, Near A/B Sunil Gas Agencies, Botad, Gujarat"},
+"382024": { name: "Gandhinagar, GJ", lat: 23.2156, lng: 72.6369, desc: "Gujarat" , asc: "Krishna Mobile Service Center (Gandhinagar, GJ)", address:"Block No.421, Sector-24, Near Chandra Photo Studio, Harsiddh Nagar,Gandhinagar, Gujarat"},
+"389001": { name: "Godhra, GJ", lat: 22.7745, lng: 73.6149, desc: "Gujarat" },
+"361008": { name: "Jamnagar, GJ", lat: 22.4707, lng: 70.0577, desc: "Gujarat" },
+"362001": { name: "Junagadh, GJ", lat: 21.5222, lng: 70.4579, desc: "Gujarat" , asc: "Gurukrupa Enterprise (Junagarh, GJ)", address:"ShopNo-24.Platinum Complex Ground Floor.Opp-Mahasagar Travels,Jayshree Road Kalwa Chowk 362001"},
+"363641": { name: "Morvi, GJ", lat: 22.8100, lng: 70.8300, desc: "Gujarat" , asc: "OM Telecom (Morbi, GJ)", address:"8, Rajdhani Complex, Opp. Mayan Hospital, Near Old Bus Stand, Morbi, Gujarat"},
+"396445": { name: "Navsari, GJ", lat: 20.9467, lng: 72.9280, desc: "Gujarat" , asc: "Om Sai Enterprises (Navsari, GJ)", address:"Above Navsari Khedut, Sahkari Mandali, Near Ridhhi Sihdhhi Appartment, Maneklal Road, Navsari, Gujarat"},
+"360575": { name: "Porbandar, GJ", lat: 21.6417, lng: 69.6093, desc: "Gujarat" , asc: "Sanjari Mobile Care(Porbandar, Gujarat)", address:"Shop No.2, Sheetal Complex, Hospital Road, Porbandar, Gujarat"},
+"360001": { name: "Rajkot Central, GJ", lat: 22.3039, lng: 70.8022, desc: "Gujarat" },
+"360007": { name: "Rajkot West, GJ", lat: 22.3000, lng: 70.7800, desc: "Gujarat" , asc: "M.M. Mobile Solution (Rajkot,GJ)", address:"Office No. 45, First Floor, Sagduru Tirthdham Complex, Near Azad Chowk, Raiya Road, Rajkot - 360007 Gujarat"},
+"382110": { name: "Sanand, GJ", lat: 22.9800, lng: 72.3800, desc: "Gujarat" },
+"394210": { name: "Surat, GJ", lat: 21.1702, lng: 72.8311, desc: "Gujarat" , asc: "Mobile Services (Surat, GJ)", address:"418, Arihant Complex, Udhana Bus Stand, Opp. Hari Nagar-1, Main Road, Udhana, Surat, Gujarat"},
+"362560": { name: "Una, GJ", lat: 20.8142, lng: 71.0402, desc: "Gujarat" , asc: "Mobile Service (Una, Gujarat)", address:"Shop No.4, 1st Floor, Ashirwad Complex, Gani Market, B/H Bus Station, Una Gir Somnath, Gujarat"},
+"396195": { name: "Vapi, GJ", lat: 20.3717, lng: 72.9082, desc: "Gujarat" , asc: "Phone Mart (Vapi, Gujarat)", address:"Girnar Khusboo Plaza Shop no 27, 1st Floor, Near Vishal Meta Mart, Gunjan Road GIDC, Vapi, Gujarat"},
+"382150": { name: "Viramgam, GJ", lat: 23.1167, lng: 72.0333, desc: "Gujarat" , asc: "Shivam Communication (Viramgam, GJ)", address:"AShop No.42, Sarvoday Shopping Centre,Mandal Raod. Viramgam"},
+"481001": { name: "Balaghat, MP", lat: 21.8128, lng: 80.1817, desc: "Madhya Pradesh" },
+"464221": { name: "BASODA, MP", lat: 23.8500, lng: 77.9300, desc: "Madhya Pradesh" , asc: "Gaytri Mobiles", address:"Naya Bazar, Sawarkar Chowk, Ganj Basoda, Madhya Pradesh"},
+"462011": { name: "Bhopal, MP", lat: 23.2599, lng: 77.4126, desc: "Madhya Pradesh" , asc: "MT-Poojya Enterprises (Bhopal, MP)", address:"Shop No.3, Joyti Cineplex, M.P. Nagar-2, One-I, Bhopal, Madhya Pradesh"},
+"471001": { name: "Chhatarpur, MP", lat: 24.9161, lng: 79.5811, desc: "Madhya Pradesh" , asc: "AKS Telecom (Chhatarpur, MP)", address:"Near MLB School, Infront of JK Studio, Chhatarpur, Madhya Pradesh"},
+"455001": { name: "Dewas, MP", lat: 22.9624, lng: 76.0508, desc: "Madhya Pradesh" , asc: "J.J. Electronics (Dewas, MP)", address:"7,MOTI BUNGLOW MAIN ROAD, NEAR DAYAL STUDIO, DEWAS(M.P.)"},
+"474001": { name: "Gwalior, MP", lat: 26.2124, lng: 78.1772, desc: "Madhya Pradesh" , asc: "Mobile Solution (Gwalior, MP)", address:"39, Rajeev Plaza, Jayendra Ganj Lashkar, Gwalior, Madhya Pradesh"},
+"461331": { name: "HARDA, MP", lat: 22.3333, lng: 77.1000, desc: "Madhya Pradesh" , asc: "Sunaniya Electronics", address:"Sunaniya Electronics, In Front of Baheti Colony Station Road Harda, Madhya Pradesh"},
+"461001": { name: "Hoshangabad, MP", lat: 22.7534, lng: 77.7275, desc: "Madhya Pradesh" , asc: "Sai Communication (Hoshangabad, MP)", address:"inesh Soni With Best Regards Sai Communication Meenakshi Chwok, First Floor ,In Front of S.B.I Bank Hoshangabad Pin461001(M.P.) Mo.9300840810,"},
+"452007": { name: "Indore, MP", lat: 22.7196, lng: 75.8577, desc: "Madhya Pradesh" , asc: "Ajay Electronics(Indore, MP)", address:"G-4, Yashwant Plaza,Opp. Railway Station, Indore, Madhya Pradesh"},
+"482001": { name: "Jabalpur, MP", lat: 23.1815, lng: 79.9864, desc: "Madhya Pradesh" },
+"483501": { name: "Katni, MP", lat: 23.8354, lng: 80.3945, desc: "Madhya Pradesh" , asc: "Choudha Mobile Repairing Center(Katni,MP)", address:"Near ICICI Bank, Infront of Ganesh Motors Building, Jabalpur Road, Bargawa, Katni, Madhya Pradesh"},
+"451001": { name: "KHARGONE, MP", lat: 21.8200, lng: 75.6100, desc: "Madhya Pradesh" , asc: "Zenith Emporium (Khargone,MP)", address:"radha vallabh market near icici bank khargone 451001"},
+"458001": { name: "Mandsaur, MP", lat: 24.0300, lng: 75.0700, desc: "Madhya Pradesh" , asc: "Gander Electronics & Telecommunication (Mandsaur)", address:"H.NO. 114/2, RAILWAY STATION ROAD, NEAR HOTEL SAGAR, MANDSAUR, MADHYA PRADESH- MANDSAUR,MP 458001"},
+"476001": { name: "Morena, MP", lat: 26.5000, lng: 78.0000, desc: "Madhya Pradesh" , asc: "Annu Mobile Center (Morena)", address:"Ganpati Plaza Market, Chhoti Bazariya, Morena, Madhya Pradesh"},
+"487001": { name: "NARSINGHPUR, MP", lat: 22.9500, lng: 79.2000, desc: "Madhya Pradesh" , asc: "G.S.Enterprises (Narsinghpur, MP)", address:"Singhpur Chouraha, Main Road, Near Ripta Pul, Narsinghpur, Madhya Pradesh"},
+"458441": { name: "Neemuch, MP", lat: 24.4700, lng: 74.8700, desc: "Madhya Pradesh" , asc: "Bali Collection Service (Neemuch, MP)", address:"Hussaina Complex, Taigor Marg, Opp. Police Thana, Neemuch, Madhya Pradesh"},
+"465683": { name: "Pachore, MP", lat: 23.7000, lng: 76.7300, desc: "Madhya Pradesh" , asc: "Jhulelal Services (Pachore, MP)", address:"Sharma Shopping Complex, Shop No. 5-6, Distt. Rajgarh, Pachore, Madhya Pradesh"},
+"461775": { name: "Pipariya, MP", lat: 22.7667, lng: 78.3500, desc: "Madhya Pradesh" , asc: "Satyam Mobile Repairing Centre (Pipariya, MP)", address:"Mangalwara Bazar, Shobhapur Road, Near Milan Hotel, Pipariya Hoshangabad, Madhya Pradesh"},
+"470002": { name: "SAGAR, MP", lat: 23.8388, lng: 78.7378, desc: "Madhya Pradesh" },
+"485001": { name: "Satna, MP", lat: 24.6000, lng: 80.8300, desc: "Madhya Pradesh" , asc: "Heera Mobile Mania (Satna, MP)", address:"Shop No.7, Laxmi Narayan Market, Beside Punjab National Bank, Rewa Road, Satna, Madhya Pradesh"},
+"480661": { name: "Seoni, MP", lat: 22.0800, lng: 79.5500, desc: "Madhya Pradesh" , asc: "Sapna Agency (Seoni, MP)", address:"Ashok Ward, Main Market, Durga Chowk, Seoni, Madhya Pradesh"},
+"456001": { name: "Ujjain, MP", lat: 23.1760, lng: 75.7885, desc: "Madhya Pradesh" , asc: "Sagar Communication (Ujjain, MP)", address:"39/2, Sunrise Tower, Kamla Nehru Marg, Freeganj, Jain Namkeen Ke Samne, Ujjain, Madhya Pradesh"},
+"464001": { name: "Vidisha, MP", lat: 23.5233, lng: 77.8133, desc: "Madhya Pradesh" , asc: "T-Techno Services (Vidisha,MP)", address:"In Front of IDBI Bank, Khari Pathak Road, Vidisha, Madhya Pradesh"},
+"486886": { name: "WAIDHAN, MP", lat: 24.0667, lng: 82.6333, desc: "Madhya Pradesh" , asc: "Neeraj Enterprises (Waidhan, MP)", address:"Shop No.119, Nagar Nigam Shopping Plaza, Ambedkar Chowk, Waidhan, Madhya Pradesh"},
+"414001": { name: "Ahmadnagar, MH", lat: 19.0948, lng: 74.7480, desc: "Maharashtra" , asc: "Telephone House (Ahmednagar, MH)", address:"G-17, Guru Ganesh Complex, Vasant Talkies Road, Maliwad, Near Chandukaka Jwellery Shop, Maliwada, Ahmednagar, Maharashtra"},
+"444001": { name: "Akola, MH", lat: 20.7002, lng: 77.0082, desc: "Maharashtra" , asc: "Arihant Mobile And Computer Sales (Akola, MH)", address:"Utsav Sankul, Near Gandhi Chowk, Gandhi Road, Akola, Maharashtra"},
+"421501": { name: "Ambernath, MH", lat: 19.1825, lng: 73.1926, desc: "Maharashtra" , asc: "SK Telecom (Ambernath, MH)", address:"Shop No.004, Nirankar Appt. Station Road, Sai Section, Opp. IDBI Bank, Ambernath, Maharashtra"},
+"444601": { name: "Amravati, MH", lat: 20.9320, lng: 77.7523, desc: "Maharashtra" , asc: "Tirupati Mobile Care", address:"Vidarbha Chembers Market, H.V.P.M. Road, Gandhi Chowk"},
+"431001": { name: "Aurangabad, MH", lat: 19.8762, lng: 75.3433, desc: "Maharashtra" , asc: "FK Enterprises (Aurangabad, MH)", address:"Shop No.06 & 07, Global Avenue, Near Bachpan School, Paithan Gate Parking, Aurangabad, Maharashtra"},
+"413102": { name: "Baramati, MH", lat: 18.1500, lng: 74.5800, desc: "Maharashtra" , asc: "Pinnacle Services (Baramati, MH)", address:"Behind Bus Stand, Beside Kate Hospital, Samarth Nagar, Baramati, Maharashtra"},
+"431122": { name: "Beed, MH", lat: 18.9892, lng: 75.7601, desc: "Maharashtra" , asc: "Asian Mobile Service", address:"Near Old S.P. Office, Bashir Gunj, Beed, Maharashtra"},
+"441904": { name: "Bhandara, MH", lat: 21.0833, lng: 79.6500, desc: "Maharashtra" , asc: "Laxmi Telecare (Bhandara,MH)", address:"Shivaji Ward , st. Road , opp to hutatma smarak , beside tumsare dairy , shastri chowk"},
+"421302": { name: "Bhiwandi, MH", lat: 19.2967, lng: 73.0483, desc: "Maharashtra" , asc: "Newxperto (Bhiwandi, MH)", address:"G-13, Krishna Complex, Agra Road, Kalyan Naka, Opp. Rameshwar Mandir, Bhiwandi, Maharashtra"},
+"442402": { name: "Chandrapur, MH", lat: 19.9514, lng: 79.2961, desc: "Maharashtra" , asc: "Raj Cyber World (Chandrapur, Maharashtra)", address:"Main Road, Gandhi Chowk, Chandrapur, Maharashtra"},
+"424001": { name: "Dhule, MH", lat: 20.9042, lng: 74.7749, desc: "Maharashtra" },
+"421201": { name: "Dombivli, MH", lat: 19.2184, lng: 73.0867, desc: "Maharashtra" , asc: "Maa Kali Enterprises (Dombivli, MH)", address:"Shop No. 27, P.P. Chamber, Shahid Bhagat Singh Road, Near Station, and Opp KDMC Office, Dombivli, Maharashtra"},
+"441614": { name: "Gondia, MH", lat: 21.4624, lng: 80.1983, desc: "Maharashtra" , asc: "P.M. Communication (Gondia, Maharashtra)", address:"Below Sagarika Hotel, Balaghat Road, Near Sagarika Hotel, Gondia, Maharashtra"},
+"425001": { name: "Jalgaon, MH", lat: 21.0077, lng: 75.5626, desc: "Maharashtra" , asc: "Hind Care (Jalgaon, MH)", address:"Shop No. 19-20, Bhim Singh Market, Near Amar Deep Hotel, Jalgaon, Maharashtra"},
+"421301": { name: "Kalyan, MH", lat: 19.2403, lng: 73.1305, desc: "Maharashtra" , asc: "Swap Enterprise (Kalyan, MH)", address:"Office no 106/107 , Krishna complex ,1st floor near sri devi hospital bhanu Nagar kalyan west-421301"},
+"444303": { name: "Khamgaon, MH", lat: 20.7100, lng: 76.5600, desc: "Maharashtra" , asc: "Datta Guru Mobile Shopee And Dursti (Khamgaon, MH)", address:"Plot No.29, Bachcharaj Plot, Railway Station Road, Near By Ashoka Guest House, Khamgaon, Maharashtra"},
+"416008": { name: "Kolhapur, MH", lat: 16.7050, lng: 74.2433, desc: "Maharashtra" },
+"413512": { name: "Latur, MH", lat: 18.4088, lng: 76.5603, desc: "Maharashtra" , asc: "Aryan Mobile Shoppe & Service Center (Latur,MH)", address:"Shop No.1,2,3 Gandhi Market, Nagar Parishad Complex, Behind Latur Bus Stand, Latur, Maharashtra"},
+"400064": { name: "Malad, Mumbai", lat: 19.1874, lng: 72.8484, desc: "Maharashtra" , asc: "Shakti Infotech (Malad, MH)", address:"Shop No. 14 The Mall Shopping Centre,2th Floor, Opp Malad Railway Station, Malad, West Mumbai, Maharashtra"},
+"423203": { name: "Malegaon, MH", lat: 20.5500, lng: 74.5300, desc: "Maharashtra" , asc: "Dyanraj Enterprises (Malegaon, MH)", address:"Shop No. 10, Kamlai Shoppping Old Agra Road, Malegaon, Distt. Nasik, Maharashtra"},
+"401107": { name: "Miraroad, MH", lat: 19.2847, lng: 72.8711, desc: "Maharashtra" , asc: "Heet Telecom (Thane, MH)", address:"B-11 Shanti Shopping Center, Mira Road Railway Station, Mira Road. 401107 MIRAROAD EAST. THANE -401107"},
+"400092": { name: "Borivali, Mumbai", lat: 19.2290, lng: 72.8573, desc: "Maharashtra" , asc: "Java Telecom (Borivali ,West)", address:"Shop No. 20, 2nd Floor Thakkar Shopping Mall Opp Railway STN, S.V. Road, Borivali (W) Mumbai, Maharashtra ,Mumbai,Maharashtra,Mumbai,Maharashtra"},
+"400014": { name: "Dadar, Mumbai", lat: 19.0178, lng: 72.8478, desc: "Maharashtra" },
+"440002": { name: "Nagpur, MH", lat: 21.1458, lng: 79.0882, desc: "Maharashtra" , asc: "Sai Shopee (Nagpur)", address:"Central Avenue Road Opposite Hotel Zam-Zam Chandrashekar Azad Square, Nagpur 440008"},
+"431602": { name: "Nanded, MH", lat: 19.1383, lng: 77.3210, desc: "Maharashtra" , asc: "Limra Mobile Services (Nanded, MH)", address:"Shop No.31, Kothari Complex, Opp. Center Point, Shivaji Nagar, Nanded, Maharashtra"},
+"422001": { name: "Nashik, MH", lat: 19.9975, lng: 73.7898, desc: "Maharashtra" , asc: "Exclusive Cellular Services (Nashik, MH)", address:"Shop No.BL-,9&10,Thakker Bazar,New CBS,Below MNS Office,Nashik"},
+"431401": { name: "Parbhani, MH", lat: 19.2667, lng: 76.7833, desc: "Maharashtra" },
+"411018": { name: "Pimpri-Chinchwad, MH", lat: 18.6298, lng: 73.7997, desc: "Maharashtra" },
+"411028": { name: "Hadapsar, Pune", lat: 18.5089, lng: 73.9259, desc: "Maharashtra" , asc: "BG Telecom (Pune, MH)", address:"Office No. L118, Ground Floor, Mega Center, Near Nobal Hospital, Hadapsar, Pune, Maharashtra"},
+"411035": { name: "Akurdi, Pune", lat: 18.6475, lng: 73.7744, desc: "Maharashtra" , asc: "Reliable Enterprises (Pune, MH)", address:"Shop No.10, A-Wing, Jai Ganesh Vision, Near Suvrnayug Sahakari Bank, Akurdi, Pune, Maharashtra"},
+"422605": { name: "Sangamner, MH", lat: 19.5700, lng: 74.2000, desc: "Maharashtra" , asc: "Alpanah Mobiles (Sangamner,MH)", address:"Shop No. 21, Saktiman Tower, Opp. Sivaji, Putla, Sangamner, Maharashtra"},
+"416416": { name: "Sangli, MH", lat: 16.8524, lng: 74.5815, desc: "Maharashtra" , asc: "Gurukrupa Mobile Service (Sangli, MH)", address:"Karmarkar Building, Flat No.2, Opp. Gadre Hospital, Near Bapatbal School, S.T. Stand Road, Sangli, Maharashtra"},
+"415001": { name: "Satara, MH", lat: 17.6805, lng: 73.9915, desc: "Maharashtra" , asc: "Shree Sadguru Enterprises (Satara, MH)", address:"Rajasi shoppvenue shop no 11/12 fist floor plot no. 22,CTS No 497A/1/25, Sadarbazar powai Naka, Opp BSNL Office, Satara, Maharashtra"},
+"412210": { name: "Shirur, MH", lat: 18.8286, lng: 74.3756, desc: "Maharashtra" , asc: "R.M. Service Care (Shirur,MH)", address:"Shivaji Soc. Near Jijamata Garden, Infront of Rayat Stadium, Behind S.T. Stand, Tah-Shirur, Shirur, Maharashtra"},
+"413001": { name: "Solapur, MH", lat: 17.6599, lng: 75.9064, desc: "Maharashtra" , asc: "Prajakta Electronics (Solapur, MH)", address:"Shop No. 7&8, Second Floor, Shubhray Tower, Opp. Shalimar Talkies, Datta Chowk, Near Kelkar Hospital, Solapur, Maharashtra"},
+"411009": { name: "Swargate, Pune", lat: 18.5018, lng: 73.8636, desc: "Maharashtra" },
+"400601": { name: "Thane, MH", lat: 19.1828, lng: 72.9612, desc: "Maharashtra" },
+"400705": { name: "Vashi, MH", lat: 19.0745, lng: 73.0011, desc: "Maharashtra" },
+"401305": { name: "Virar, MH", lat: 19.4571, lng: 72.8083, desc: "Maharashtra" , asc: "Mobile Master (Virar, MH)", address:"Shop No. 201, 2nd Floor, Padmi Bai Tower, Opp. Railway Subway, Manvel Pada Road, Virar (E), Maharashtra"},
+"441207": { name: "WADSA, MH", lat: 20.6100, lng: 79.9600, desc: "Maharashtra" , asc: "Jai Ambe Mobile House (Wadsa, MH)", address:"Behind Vikas Kapada Bazar, Gujri Area, Desaiganj, Wadsa, Maharashtra"},
+"442001": { name: "Wardha, MH", lat: 20.7453, lng: 78.6022, desc: "Maharashtra" , asc: "Nitin Enterprises (Wardha, MH)", address:"Shop No.3,1st Floor, Prem Prakash Hotel, Beside Railway Station, Wardha, Maharashtra"},
+"445001": { name: "Yavatmal, MH", lat: 20.3899, lng: 78.1307, desc: "Maharashtra" , asc: "Mobile Master's (Yavatmal, MH)", address:"Shop No.F-13, 1st Floor, Yamsanwar Complex, Apsara Talkies Road, Yavatmal, Maharashtra"}
+
+        };
+
+     let allMarkers = L.layerGroup().addTo(map);
+        Object.values(serviceDatabase).forEach(loc => {
+            L.marker([loc.lat, loc.lng], { icon: bgIcon }).addTo(allMarkers);
+        });
+
+        let activeMarker = null;
+
+        function getDistance(lat1, lon1, lat2, lon2) {
+            const R = 6371; 
+            const dLat = (lat2 - lat1) * Math.PI / 180;
+            const dLon = (lon2 - lon1) * Math.PI / 180;
+            const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+                      Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+                      Math.sin(dLon / 2) * Math.sin(dLon / 2);
+            return R * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+        }
+
+        window.searchPincode = async function() {
+            const pin = document.getElementById('pinInput').value.trim();
+            if (!/^\d{6}$/.test(pin)) {
+                alert("Please enter a valid 6-digit PIN");
+                return;
+            }
+
+            let data = serviceDatabase[pin];
+            let isNearest = false;
+
+            if (!data) {
+                isNearest = true;
+                try {
+                    // Added &countrycodes=in to ensure it ONLY looks for Indian PINs
+                    const geoRes = await fetch(`https://nominatim.openstreetmap.org/search?format=json&postalcode=${pin}&countrycodes=in`);
+                    const geoData = await geoRes.json();
+
+                    if (geoData && geoData.length > 0) {
+                        const userLat = parseFloat(geoData[0].lat);
+                        const userLng = parseFloat(geoData[0].lon);
+
+                        let minKm = Infinity;
+                        let nearest = null;
+
+                        Object.values(serviceDatabase).forEach(loc => {
+                            const km = getDistance(userLat, userLng, loc.lat, loc.lng);
+                            if (km < minKm) {
+                                minKm = km;
+                                nearest = loc;
+                            }
+                        });
+                        data = nearest;
+                    } else {
+                        // Fallback logic
+                        let minDiff = Infinity;
+                        Object.keys(serviceDatabase).forEach(key => {
+                            let diff = Math.abs(parseInt(pin) - parseInt(key));
+                            if (diff < minDiff) {
+                                minDiff = diff;
+                                data = serviceDatabase[key];
+                            }
+                        });
+                    }
+                } catch (e) { console.error("Search error:", e); }
+            }
+
+            if (data) {
+                if (activeMarker) map.removeLayer(activeMarker);
+                activeMarker = L.marker([data.lat, data.lng]).addTo(map).bindPopup(`<b>${data.name}</b>`).openPopup();
+                map.flyTo([data.lat, data.lng], 10);
+                document.getElementById('resultCard').style.display = "block";
+                document.getElementById('cityName').innerText = data.name;
+                document.getElementById('cityDetails').innerHTML = `<strong>${data.asc || "Authorized Service Center"}</strong><br>${data.address || data.desc}`;
+                document.getElementById('nearestLabel').style.display = isNearest ? "block" : "none";
+            } else {
+                alert("Could not locate any nearby service centers.");
+            }
+        };
+    }
+    document.addEventListener('DOMContentLoaded', initializeServiceLocator);
+</script>
+
+{% schema %}
+{
+  "name": "Service Locator",
+  "settings": [],
+  "presets": [{ "name": "Service Locator" }]
+}
+{% endschema %}

@@ -1,0 +1,184 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_h7hMT9": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "/* .container-sm {background-color: #d5fcd4;}",
+        " */.scheme-primary {background-color: #d5fcd4;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div>\n<img style=\"object-fit:cover;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/THANK_YOU_BANNER-01-02.jpg?v=1741338557\"/>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 5
+      }
+    },
+    "slideshow_UP7JxT": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_8bpanq": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/THANK_YOU_BANNER-01-02.jpg",
+            "image_mobile": "shopify://shop_images/MOBILE_BANNER-03_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h2",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_8bpanq"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_fpJwXN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_tgLiBj": {
+          "type": "heading",
+          "settings": {
+            "heading": "Go Green",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_tgLiBj"
+      ],
+      "custom_css": [
+        "h2 {color: black;}"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_YPNRHJ": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".share-btnn {color: white; padding: 5px 10px;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h5 style=\"margin-bottom:10px;\">Share it with your friends, family & loved ones!</h5>\n<div style=\"display:flex;justify-content:center;align-items:center;gap:10px;\">\n  <div\n    class=\"share-btnn\"\n    onclick=\"shareOnWhatsApp('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_media_thank_you-01_1.jpg?v=1741591255')\"\n  >\n    <img\n      alt=\"whatsapp\"\n      style=\"width:35px !important;height:35px !important;\"\n      src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/whatsapp_1.png?v=1741256571\"\n    >\n  </div>\n  <div\n    class=\"share-btnn\"\n    onclick=\"shareOnFacebook('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_media_thank_you-01_1.jpg?v=1741591255')\"\n  >\n    <img\n      alt=\"facebook\"\n      style=\"width:35px !important;height:35px !important;\"\n      src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/facebook_cdbe1cc7-c002-4b42-9a0d-f30224137a94.png?v=1741330991\"\n    >\n  </div>\n  <div class=\"share-btnn\">\n    <a\n      href=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_media_thank_you-01_1.jpg?v=1741591255\"\n      download\n    >\n      <img\n        alt=\"instagram\"\n        style=\"width:35px !important;height:35px !important;\"\n        src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/instagram_1.png?v=1741330991\"\n      >\n    </a>\n  </div>\n</div>\n\n<script>\n    function shareOnWhatsApp(imageUrl) {\n        let message = `Thanks for choosing refurbished from NewJaisa! 🎉\\n\\nAvail 5% off on your purchase for the next 6 months.\\n\\nShare it with your friends and family.\\n\\nHappy Shopping!`;\n        let url = `https://api.whatsapp.com/send?text=${encodeURIComponent(message)}%20👉%20${encodeURIComponent(imageUrl)}`;\n        window.open(url, '_blank');\n    }\n\n    function shareOnFacebook(imageUrl) {\n        let message = `Thanks for choosing refurbished from NewJaisa! 🎉\\n\\nAvail 5% off on your purchase for the next 6 months.\\n\\nShare it with your friends and family.\\n\\nHappy Shopping!`;\n        let url = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(imageUrl)}&quote=${encodeURIComponent(message)}`;\n        window.open(url, '_blank');\n    }\n</script>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "custom_liquid_h7hMT9",
+    "slideshow_UP7JxT",
+    "rich_text_fpJwXN",
+    "custom_liquid_YPNRHJ"
+  ]
+}

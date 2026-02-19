@@ -1,0 +1,104 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "main-blog",
+      "settings": {
+        "overlay_text": false,
+        "desktop_height": "200px",
+        "mobile_height": "100px",
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-center",
+        "show_date": true,
+        "show_author": true,
+        "show_tags": true,
+        "show_tags_filter": true,
+        "show_excerpt": true,
+        "show_comment_count": true,
+        "article_per_page": 24,
+        "grid_image_size": "square",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "banner_background_color": "#515253",
+        "text_color": "#ffffff",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "blog_posts_WmrGWT": {
+      "type": "blog-posts",
+      "blocks": {
+        "post_kQgCBV": {
+          "type": "post",
+          "settings": {
+            "article": ""
+          }
+        },
+        "post_H3D8KN": {
+          "type": "post",
+          "settings": {
+            "article": ""
+          }
+        },
+        "post_HXBE3d": {
+          "type": "post",
+          "settings": {
+            "article": ""
+          }
+        }
+      },
+      "block_order": [
+        "post_kQgCBV",
+        "post_H3D8KN",
+        "post_HXBE3d"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Featured blog",
+        "highlight_style": "underline",
+        "blog_style": "stacked",
+        "card_layout": false,
+        "top_border_radius": false,
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "description": "",
+        "heading_alignment": "text-left",
+        "btn_text": "Button text",
+        "btn_link": "",
+        "button_size": "large",
+        "button_alignment": "center",
+        "button_as_link": false,
+        "show_date": true,
+        "show_author": true,
+        "show_excerpt": true,
+        "article_image_ratio": "auto",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main",
+    "blog_posts_WmrGWT"
+  ]
+}

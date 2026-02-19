@@ -1,0 +1,129 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_xEk8LA": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_RkpFpP": {
+          "type": "heading",
+          "settings": {
+            "heading": "Black Friday Sale Policy",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_RkpFpP"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_bEfPcg": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  <p class=\"policy-content\">\n    At NewJaisa, we are excited to bring you our exclusive Sale Offer! Please read the following policy carefully to\n    take full advantage of this limited-time promotion:\n  </p>\n\n  <br>\n  <!-- <p class=\"policy-title\" style=\"text-transform:uppercase;\">Deal of the Day</p>\n  <p class=\"policy-content\"><strong>1.</strong> Get <b>Rs. 999 </b>discount on Lenovo Thinkpad X13</p>\n  <p class=\"policy-content\"><strong>2.</strong> Use Code: <b>X13NJ999</b> to avail the exclusive discount</p>\n  <p class=\"policy-content\"><strong>3.</strong> Offer valid till <b>31st May, 2025</b> only</p>\n  <br> -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Exclusive Black Friday Offer Details:</p>\n  <p class=\"policy-content\">\n    <strong>This Offer includes all the mentioned below</strong>\n  </p>\n<!--\n     <p class=\"policy-content\">\n    <strong>1. 1+1 Year Warranty</strong>\n  </p>\n--->\n<!--\n<p class=\"policy-content\">\n    <strong>2. *Flat Rs. 599 discount</strong> ( Minimum purchase value to avail this discount is <b>Rs. 18,499.</b> )\n  </p> -->\n\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>1. Free Quick Heal Total Security :</b>\n      </li>\n      <li>- Customers purchasing a laptop will receive Free Quick Heal Total Security worth <b> ₹ 1,900</b></li>\n      <li>- This offer is not applicable for desktop purchases.</li>\n    </ul>\n  </p>\n\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>2. Freebies :</b>\n      </li>\n      <li>\n        - With every purchase, you will receive a surprise gift. Gifts may include either a mouse, cooling pad, or\n        laptop bag.\n      </li>\n       <li>\n        - Complimentary gifts are offered depending on availability. \n      </li>\n    </ul>\n  </p>\n  <br>\n  <p class=\"policy-content\">\n    <ul>\n      <li>- <b>Please note:</b></li>\n      <!-- <li>\n        <b>1.</b> These offers are only applicable to students. Our team will first verify the customer's eligibility,\n        and then the offers will be applied to that customer.\n      </li> -->\n      <li>\n        <b>1.</b>\n        All the above offers <b>(Black Friday Sale)</b> can be availed at checkout by applying the code <b>‘ NJ-LB ’</b>.\n      </li>\n      <li>\n        <b>2.</b>\n        Customers cannot choose their surprise gift; it will be given based on availability and distributed on a\n        first-come, first-served basis.\n      </li>\n    </ul>\n  </p>\n  <!--\n    <p class=\"policy-content\">\n      <ul>\n        <li>\n          <b>5. Warranty Offer :</b>\n        </li>\n        <li>- All purchases will come with a 1+1 Year Warranty.(Excluding MacBook)</li>\n      </ul>\n    </p>\n  -->\n  <!-- <br> -->\n  <!--\n    <p class=\"policy-content\">\n      <ul>\n        <li>\n          <b>***These are offers are not applicable on the below models :</b>\n        </li>\n        <li>1. Dell Latitude 5410 Touch Intel i7 10th</li>\n        <li>2. Dell Latitude 5411 Intel i5 10th</li>\n        <li>3. Dell Latitude 5320 Touch Intel i5 11th</li>\n      </ul>\n    </p>\n  -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Offer Terms & Conditions</p>\n  \n  <ul>\n    <li>\n      <b>1. </b>This offer can be availed only once user and once per purchase. Any other offers listed above cannot be combined. \n    </li>\n    <li>\n      <b>2. </b>This policy does not apply to <b>Apple products, Wi-fi router and Accessories</b>. All terms, conditions, and offers <b>(Black Friday Sale)</b> mentioned in this policy exclude <b>Apple products</b>, unless specifically stated otherwise.\n    </li>\n     <li>\n      <b>3. </b>Customers are solely responsible for applying the code mentioned at checkout to avail this offer. If they fail to apply the coupon code, the company will not be responsible for fulfilling the offer.\n    </li>\n  </ul>\n<br>\n  <br>\n  <!--  -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">Changes to the Warranty Policy</p>\n  <p class=\"policy-content\"><strong>Right to Modify</strong></p>\n  <ul>\n    <li>\n      <b>1. </b>NewJaisa reserves the right to modify or update this policy at any time without prior notice. Any\n      changes will be effective immediately upon posting on our website. It is your responsibility to review this policy\n      periodically for any updates.\n    </li>\n  </ul>\n\n  <br>\n  <!--  -->\n  <!--  -->\n\n  <p class=\"policy-content\">\n    We appreciate your understanding and look forward to serving you during our Sale! Happy shopping!\n  </p>\n  <br>\n  <p class=\"policy-content\">\n    For any inquiries, please contact our customer service team at +91-9026265699 or email at support@newjaisa.com .\n  </p>\n<hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> Nov 24, 2025\n</p>\n \n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "rich_text_xEk8LA",
+    "custom_liquid_bEfPcg"
+  ]
+}

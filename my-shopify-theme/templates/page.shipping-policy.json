@@ -1,0 +1,93 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "banner_image": "shopify://shop_images/shipping.png",
+        "desktop_height": "200px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": false,
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "banner_background_color": "#ffffff",
+        "text_color": "",
+        "background_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_eddRy8": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_QVDBEm": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shipping Policy",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_QVDBEm"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_AFDNCM": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  <p class=\"policy-content\">\n    All orders are processed within 2 to 4 business days (excluding holidays) after receiving your order confirmation\n    email. You will receive another notification when your order has been shipped.\n  </p>\n  <p class=\"policy-content\">\n    <strong>For calculated shipping rates:</strong> Shipping charges for your order will be calculated and displayed at\n    checkout.\n  </p>\n  <p class=\"policy-content\">\n    If you haven’t received your order within 15 days of receiving your shipping confirmation email, please contact us\n    at the following address with your name and order number, and we will look into it for you.\n  </p>\n  <p class=\"policy-content\"><strong>Email ID : </strong>support@newjaisa.com</p>\n  <!--\n    <p class=\"policy-content\">\n    <strong>WhatsApp:</strong> <a style=\"color:#03B4D7;font-weight:bold;\" href=\"https://wa.me/918088403455\">Chat with Support Team</a>  (Mon-Sat between 10AM to 7PM)\n    </p>\n  -->\n  <p class=\"policy-content\">\n    If, for any reason, You are not completely satisfied with a purchase We invite You to review our policy on refunds\n    and returns.\n  </p>\n<hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> July 18, 2025\n</p>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_eddRy8",
+    "custom_liquid_AFDNCM"
+  ]
+}

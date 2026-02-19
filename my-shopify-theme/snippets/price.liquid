@@ -1,0 +1,101 @@
+{% liquid
+  assign price = cardProduct.price_min
+  assign compare_at_price = price | times: 3.34
+  assign price_min = cardProduct.price_min | default: 1899 | money
+  assign money_price = price | money
+%}
+{% comment %} assign compare_at_price = cardProduct.compare_at_price_min {% endcomment %}
+{% if settings.product_price and cardProduct.price_min %}
+  <div class="product-price">
+    <!-- width:100%;display:flex;justify-content:flex-end; -->
+
+    {%- if cardProduct.price_varies -%}
+      <span class="price-item actual-price price-varies">
+        <!-- {{- 'products.product.price.from_price_html' | t: price: price_min  -}} -->
+        <!-- {{- 'products.product.price.from_price_html' | t: price: price_min | slice: 5, price_min.size -}} -->
+        {% assign price_string = 'products.product.price.from_price_html' | t: price: price_min %}
+        {% assign cleaned_price = price_string
+          | slice: 5, price_string.size
+          | replace: '.00', ''
+          | replace: 'Rs.', '₹'
+        %}
+        {{ cleaned_price }}
+      </span>
+    {%- else -%}
+      <span class="price-item actual-price">{{ money_price | replace: '.00', '' | replace: 'Rs.', '₹' }}</span>
+    {%- endif -%}
+    {% unless hideComparePrice %}
+      {% if compare_at_price > price %}
+        {% comment %} {{- compare_at_price  | money | replace: '.00', '' | replace: 'Rs.', '₹' -}}{% endcomment %}
+        <span class="price-item compare-price">
+          {% assign parts = compare_at_price | money | split: '.' %}
+          {% assign price_parts = parts[1] | split: '.' %}
+          ₹{{ price_parts[0] }}
+        </span>
+      {% endif %}
+      <span class="hidden">{{ 'products.product.badges.preorder' | t }}</span>
+      <span
+        class="product-unit-price {% unless current_variant.unit_price_measurement %} hidden{% endunless %}"
+        data-unit-price
+      >
+        {{ current_variant.unit_price | money }} /
+        {% if current_variant.unit_price_measurement.reference_value != 1 -%}
+          {{- current_variant.unit_price_measurement.reference_value -}}
+        {%- endif %}
+        {{ current_variant.unit_price_measurement.reference_unit }}
+      </span>
+      {% comment %} {% if settings.show_savings and cardProduct.compare_at_price_min > cardProduct.price_min %}{% endcomment %}
+      {% if savePercentoff != false %}
+        {% if settings.show_savings and compare_at_price %}
+          {% assign offText = 'Off' %}
+          <span class="product-percent-off">
+            {% if settings.sale_label_type == 'percent-off' %}
+              {{
+                compare_at_price
+                | minus: cardProduct.price_min
+                | times: 100
+                | divided_by: compare_at_price
+                | round
+                | append: '% '
+                | append: offText
+                | replace: 'Rs. ', '₹ '
+              -}}
+            {% else %}
+              {{
+                compare_at_price
+                | minus: cardProduct.price_min
+                | times: 100
+                | divided_by: compare_at_price
+                | round
+                | append: '% '
+                | replace: 'Rs. ', '₹ '
+              -}}
+              {{ offText }}
+            {% endif %}
+          </span>
+          {% comment %}
+            {{
+                cardProduct.compare_at_price_min
+                | minus: cardProduct.price_min
+                | floor
+                | money
+                | replace: '.00', ''
+                | replace: 'Rs. ', '₹ '
+              }}
+          {% endcomment %}
+        {% endif %}
+      {% endif %}
+    {% endunless %}
+  </div>
+  <!--
+    <div style="width:100%;display:flex;justify-content:flex-end;">
+      <div style="width:fit-content;display:flex;justify-content:flex-end;align-items:center;margin-right:3px;border:1px solid #0D77B6;border-radius:20px;padding:0px 4px;margin-bottom:4px">
+        <img
+          style="height:12px !important;width:14px !important;"
+          src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logo-sign.webp?v=1729932954' }}"
+        >
+        <span style="font-size:10px;color:#0D77B6;font-weight:600;margin-bottom:0px;">Assured</span>
+      </div>
+    </div>
+  -->
+{% endif %}

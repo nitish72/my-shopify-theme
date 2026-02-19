@@ -1,0 +1,105 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "name": "t:sections.footer.name",
+  "type": "footer",
+  "sections": {
+    "footer": {
+      "type": "footer",
+      "blocks": {
+        "link_list_P4cgGq": {
+          "type": "link_list",
+          "settings": {
+            "heading": "About Us",
+            "menu": "about-footer"
+          }
+        },
+        "link_list_F4CiEQ": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Our Products",
+            "menu": "our-products"
+          }
+        },
+        "link_list_bCUtbq": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Help",
+            "menu": "help"
+          }
+        },
+        "contact_4fQEmr": {
+          "type": "contact",
+          "settings": {
+            "heading": "Contact",
+            "store_info": "<p>Reach out to us</p>",
+            "contact_no": " +91-9026265699 (Sales)",
+            "mail_id": "support@newjaisa.com (8088403455)",
+            "b2b_contact_no": "9535698866"
+          }
+        },
+        "a9017598-dfcd-4fcc-9e8d-f8a387a3c163": {
+          "type": "newsletter",
+          "settings": {
+            "enable_newsletter": true,
+            "enable_icon": true,
+            "heading": "Sign up to our newsletter",
+            "placeholder_text": "Enter email",
+            "enable_language_selector": false,
+            "enable_currency_selector": false
+          }
+        }
+      },
+      "block_order": [
+        "link_list_P4cgGq",
+        "link_list_F4CiEQ",
+        "link_list_bCUtbq",
+        "contact_4fQEmr",
+        "a9017598-dfcd-4fcc-9e8d-f8a387a3c163"
+      ],
+      "settings": {
+        "compact_view": false,
+        "footer_sticky": false,
+        "logo": "shopify://shop_images/logo-ligth_2ea4e552-0c35-4d85-9af0-67f7e4a5ad0b.svg",
+        "logo_width": 170,
+        "logo_opacity": 1,
+        "logo_size": false,
+        "enlarged_logo_carousel": false,
+        "position": "top",
+        "social_icons": true,
+        "heading": "Follow Us",
+        "enable_language_selector": false,
+        "enable_currency_selector": false,
+        "payment_enable": true,
+        "enable_follow_on_shop": true,
+        "footer_background_opacity": 50,
+        "bg_top_space_desktop": 0,
+        "bg_bottom_space_desktop": 0,
+        "bg_top_space_mobile": 0,
+        "bg_bottom_space_mobile": 0
+      }
+    },
+    "side-bar-categories": {
+      "type": "side-bar-categories",
+      "disabled": true,
+      "settings": {
+        "heading": "Categories",
+        "sibarTop_position": "right",
+        "sidebar_position_vertical": 80,
+        "color_scheme": "",
+        "enable_gradient": false
+      }
+    }
+  },
+  "order": [
+    "footer",
+    "side-bar-categories"
+  ]
+}

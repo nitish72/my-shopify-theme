@@ -1,0 +1,199 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "1726662596e0641c7a": {
+      "type": "apps",
+      "settings": {}
+    },
+    "custom_liquid_4ePWAY": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<img src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/reward-1.jpg?v=1726817453' \n}}>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-fc08afe4-47cd-4c51-8c3e-7a21b0fe7851",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "1726662611d60050a2": {
+      "type": "apps",
+      "settings": {}
+    },
+    "custom_liquid_z6WMEU": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"how-it-works-div\">\n<h1 class=\"h2\" style=\"color:#2E4270\">How Referral Program Works?</h1>\n<p style=\"font-size:16px;margin-top:1%;\">A Simple Guide to How It Works</p>\n<div class=\"hiw-content-div\">\n<div class=\"hiw\">\n<img src={{\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/refer.png?v=1726825732\"}} style=\"width:32px;height:32px;\"><br>\n<span>Refer Your Friends & Family</span>\n<p> Share your unique referral link or code with friends who are looking for top-quality refurbished laptops or desktops.\n</p>\n</div>\n<div class=\"hiw\">\n<img src={{\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/profit.png?v=1726825732\"}} style=\"width:32px;height:32px;\"><br>\n<span>Earn ₹499</span>\n<p>Once your friend makes a purchase, you will receive ₹499, and so will they! \n</p>\n</div>\n<div class=\"hiw\">\n<img src={{\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gift_3.png?v=1726825732\"}} style=\"width:32px;height:32px;\"><br>\n<span>Choose Your Reward</span>\n<p>You can convert your ₹499 into an Amazon voucher or use it toward your next NewJaisa purchase—whichever you prefer!\n</p>\n</div>\n<div class=\"hiw\">\n<img src={{\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/money.png?v=1726825732\"}} style=\"width:32px;height:32px;\"><br>\n<span>Your Friend Saves Too</span>\n<p>Your referred friend will get ₹499 off their purchase, automatically applied when they use the referral code.</p>\n</div>\n</div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 20
+      }
+    },
+    "17266626361db9bd5b": {
+      "type": "apps",
+      "settings": {}
+    },
+    "1726662654bc11bbb8": {
+      "type": "apps",
+      "settings": {}
+    },
+    "collapsible_content_d3FqjK": {
+      "type": "Collapsible-content",
+      "blocks": {
+        "text_9iFn7r": {
+          "type": "text",
+          "settings": {
+            "heading": "Who can participate in the referral program?",
+            "page_content": "",
+            "description": "<p>You must be an existing customer of NewJaisa to refer friends and earn rewards.</p>"
+          }
+        },
+        "text_jYVT4W": {
+          "type": "text",
+          "settings": {
+            "heading": "How much will I earn for each referral?",
+            "page_content": "",
+            "description": "<p>You will earn ₹499 for each friend you refer who makes a qualifying purchase.</p>"
+          }
+        },
+        "text_D3kmVk": {
+          "type": "text",
+          "settings": {
+            "heading": "Can I convert my ₹499 reward?",
+            "page_content": "",
+            "description": "<p>Yes, you can convert your ₹499 into an Amazon voucher or apply it to your next purchase at NewJaisa.</p>"
+          }
+        },
+        "text_BD3j4b": {
+          "type": "text",
+          "settings": {
+            "heading": "Can my referred friend use their ₹499 reward?",
+            "page_content": "",
+            "description": "<p>Yes, your friend can use their ₹499 on their first purchase, but they cannot convert it to an Amazon voucher.</p>"
+          }
+        },
+        "text_MTyN4M": {
+          "type": "text",
+          "settings": {
+            "heading": "When will I receive my referral reward?",
+            "page_content": "",
+            "description": "<p>The ₹499 reward will be credited to your account 14 days after your referred friend makes a successful purchase.</p>"
+          }
+        },
+        "text_cwceif": {
+          "type": "text",
+          "settings": {
+            "heading": "How do I share my referral link or code?",
+            "page_content": "",
+            "description": "<p>You can share your unique referral link or code via email, social media, or any messaging platform to refer your friends and family.</p>"
+          }
+        },
+        "text_JmWBQm": {
+          "type": "text",
+          "settings": {
+            "heading": "Is there a limit to how many friends I can refer?",
+            "page_content": "",
+            "description": "<p>There is no specified limit on the number of friends you can refer. The more you refer, the more you can earn!</p>"
+          }
+        },
+        "text_AyEiUB": {
+          "type": "text",
+          "settings": {
+            "heading": "What happens if my friend returns their purchase?",
+            "page_content": "",
+            "description": "<p>If your referred friend returns their purchase, the referral reward may be revoked.</p>"
+          }
+        },
+        "text_nVQJLW": {
+          "type": "text",
+          "settings": {
+            "heading": "Where can I find my unique referral link or code?",
+            "page_content": "",
+            "description": "<p>At the bottom left corner of the page, you can find a pop-up button. Clicking it will take you to your reward account, where you can access your unique referral link or code.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_9iFn7r",
+        "text_jYVT4W",
+        "text_D3kmVk",
+        "text_BD3j4b",
+        "text_MTyN4M",
+        "text_cwceif",
+        "text_JmWBQm",
+        "text_AyEiUB",
+        "text_nVQJLW"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "style": "vertical",
+        "heading": "Know Your Doubts",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "enable_blur_overlay": true,
+        "default_open": "none",
+        "heading_color": "#2e4270",
+        "description_color": "#000000",
+        "color_scheme": "scheme-82f08ee1-cf88-4c23-a738-5742d0569744",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 100,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "1726662596e0641c7a",
+    "custom_liquid_4ePWAY",
+    "1726662611d60050a2",
+    "custom_liquid_z6WMEU",
+    "17266626361db9bd5b",
+    "1726662654bc11bbb8",
+    "collapsible_content_d3FqjK"
+  ]
+}

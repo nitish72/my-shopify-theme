@@ -1,0 +1,249 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_pTELUQ": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_8kqD3f": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "heading": "Heading",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "Use this text to share information about your brand with your customers.",
+            "button_size": "large",
+            "btn_text": "Button text",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "Button text",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_PzNi8m": {
+          "type": "slide",
+          "settings": {
+            "subheading": "",
+            "heading": "Heading",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "Use this text to share information about your brand with your customers.",
+            "button_size": "large",
+            "btn_text": "Button text",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "Button text",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_8kqD3f",
+        "slide_PzNi8m"
+      ],
+      "disabled": true,
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_compactview",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "550px",
+        "mobile_height": "450px",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_F8XgKj": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_HHYpqt": {
+          "type": "heading",
+          "settings": {
+            "heading": "NewJaisa Offline Store in [Mysuru]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        },
+        "text_jt3pKU": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "<p>Use this description about your brand with your customers.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_HHYpqt",
+        "text_jt3pKU"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_8z3Lcp": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"outer-map-container\" style=\"display: flex; justify-content: center;\">\n  <div class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Mahaveer Electronics | Mysuru </h4>\n    </div>\n<!--   -->\n    <div class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          Shop No:#2766/1, 1st Main, <br>\n          7th Cross, Kantharaja Urs Rd,<br>\n          near Chandramouleshwara Temple, Saraswathipuram,<br>\n          Mysuru, Karnataka 570009, India\n        </span>\n      </div>\n\n      <div>\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d974.563552083194!2d76.634775!3d12.2986601!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baf7b1ed7635d85%3A0x4e20b6728fdf3985!2sNewJaisa%20-%20Mahaveer%20Electronics!5e0!3m2!1sen!2sin!4v1768484228084!5m2!1sen!2sin\"\n         width=\"100%\" \n         height=\"100%\"\n         style=\"border:0;\"\n         allowfullscreen=\"\"\n         loading=\"lazy\" \n         referrerpolicy=\"no-referrer-when-downgrade\"\n         ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "slideshow_pTELUQ",
+    "rich_text_F8XgKj",
+    "custom_liquid_8z3Lcp"
+  ]
+}

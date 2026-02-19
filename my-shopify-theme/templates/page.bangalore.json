@@ -1,0 +1,133 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        },
+        "image_i84VTp": {
+          "type": "image",
+          "settings": {
+            "heading": "Heading here",
+            "description": "",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6",
+        "image_i84VTp"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_zrbU3b": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_PGRkhC": {
+          "type": "heading",
+          "settings": {
+            "heading": "NewJaisa Offline Stores in [Bengaluru]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_PGRkhC"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_4ErnD7": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"outer-map-container\">\n   <!-- Bengaluru Karnataka -->\n  <div class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Head Office - Arekere</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n         <span style=\"text-align:left;\">\n          38/39, 2nd Main Rd,<br>\n          next to Esteem Enclave, Esteem Enclave, <br>\n          Sarvobhogam Nagar, Arekere,<br>\n          Bengaluru, Karnataka 560076, India\n        </span>\n      </div>\n\n      <div>\n         <iframe\n          src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15556.80204839119!2d77.5618048!3d12.8948246!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbf6f0085bb%3A0xcde6f666b27b2935!2sNewJaisa%20Technologies%20PVT%20LTD!5e0!3m2!1sen!2sca!4v1687265390164!5m2!1sen!2sca\"\n          width=\"100%\"\n          height=\"100%\"\n          style=\"border:0;\"\n          allowfullscreen=\"\"\n          loading=\"lazy\"\n          referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n  <!-- 1st Sara Mobiles Store Bengaluru -->\n \n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Sara Mobiles - Yelahanka</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n         <span style=\"text-align:left;\">\n          Yelahanka, next to White Gold,<br>\n           LIG 3rd Stage, KHB Colony,<br>\n          Yelahanka New Town, Bengaluru<br>\n          Bengaluru, Karnataka 560064, India\n        </span>\n      </div>\n      <div>\n<iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3886.0713336539725!2d77.5804201!3d13.0946656!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae19b86ddc1a97%3A0xd9f9370531b034b7!2sSara%20Mobiles%20-%20NewJaisa%20Store!5e0!3m2!1sen!2sin!4v1767870453694!5m2!1sen!2sin\" \n       width=\"100%\"\n       height=\"100%\"\n       style=\"border:0;\"\n       allowfullscreen=\"\" \n       loading=\"lazy\" \n       referrerpolicy=\"no-referrer-when-downgrade\">\n    </iframe>\n      </div>\n    </div>\n  </div>\n<!--2nd Sara Mobiles Store Bengaluru -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Sara Mobiles - Nagasandra</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n           SR Arcade, 4/7, <br>\n           Begur Rd, Hobli,<br>\n           Hongasandra, Nagasandra,,<br>\n           Bengaluru, Karnataka 560114, India\n        </span>\n      </div>\n\n      <div>\n       <iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d243.07155542817478!2d77.62644694490841!3d12.89840360120475!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae159c59b5855d%3A0xc762c2a2a160376d!2sSara%20Mobiles%20-%20NewJaisa%20Store!5e0!3m2!1sen!2sin!4v1769245746588!5m2!1sen!2sin\"\n        width=\"100%\" \n        height=\"100%\" \n        style=\"border:0;\" \n        allowfullscreen=\"\" \n        loading=\"lazy\" \n        referrerpolicy=\"no-referrer-when-downgrade\"\n        ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n<!--3th Sara Mobiles Store Bengaluru -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Sara Mobiles - Jayanagar</h4>\n    </div>\n<!--No 12/A, 25th Main, 41st Cross Rd, opposite Sangeeta Mobiles, Jayanagara 9th Block, Jayanagar, Bengaluru, Karnataka 560041 -->\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n        <span style=\"text-align:left;\">\n          No 12/A, 25th Main, 41st Cross Rd, opposite Sangeeta Mobiles,<br>\n          Jayanagra 9th Block, Jayanagar, <br>\n          Bengaluru, Karnataka 560041, India\n        </span>\n      </div>\n\n      <div>\n         <iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d972.205101881052!2d77.5925544!3d12.9192616!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15ee83bc095f%3A0x3bde70d85f34609f!2sNewJaisa%20Store!5e0!3m2!1sen!2sin!4v1769260804515!5m2!1sen!2sin\"\n          width=\"100%\" \n          height=\"100%\" \n          style=\"border:0;\" \n          allowfullscreen=\"\" \n          loading=\"lazy\" \n          referrerpolicy=\"no-referrer-when-downgrade\"\n          ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n<!-- 4th Sare Mobiles Store Bengaluru -->\n<!--    -->\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Sara Mobiles - Yeswanthpur</h4>\n    </div>\n\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n         <span style=\"text-align:left;\">\n          No: 4/11, 1st Cross Rd, opposite Priyadarshini Veg, 4th Phase, Gokula 1st Stage,<br>\n          Kamla Nehru. Extension, Yeswanthpur, <br>\n          Bengaluru, Karnataka 560022, India\n        </span>\n      </div>\n\n      <div>\n        <iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d242.95010822527544!2d77.55701190000006!3d13.022821900000045!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d1cad0c53b1%3A0xb2ff48fe99f2ff7b!2sSara%20Mobiles%20-%20NewJaisa%20Store!5e0!3m2!1sen!2sin!4v1769245990431!5m2!1sen!2sin\"\n         width=\"100%\" \n         height=\"100%\" \n         style=\"border:0;\" \n         allowfullscreen=\"\" \n         loading=\"lazy\" \n         referrerpolicy=\"no-referrer-when-downgrade\"\n         ></iframe>\n\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n<!-- 5th Sara Mobiles Store Bengaluru -->\n\n  <div style=\"\" class=\"map-container\">\n    <div style=\"text-align:left;\">\n      <h4>Sara Mobiles - Rajajinagar</h4>\n    </div>\n<!--    -->\n    <div style=\"\" class=\"map-container-2\">\n      <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n        <h5>Store Location</h5>\n          <span style=\"text-align:left;\">\n          183, 19th Main Rd,<br>\n          1st Block, Rajajinagar<br>\n          Rajajinagar, Bengaluru <br>\n          Bengaluru, Karnataka 560010, India\n        </span>\n      </div>\n\n      <div>\n      <iframe src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d1131.0072500400374!2d77.55025126018829!3d13.00113902520898!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3d3df91a41ef%3A0x3e5ef723f178274!2sSara%20Mobiles%20-%20NewJaisa%20Store!5e0!3m2!1sen!2sin!4v1769245847637!5m2!1sen!2sin\"\n       width=\"100%\"\n       height=\"100%\" \n       style=\"border:0;\"\n       allowfullscreen=\"\"\n       loading=\"lazy\" \n       referrerpolicy=\"no-referrer-when-downgrade\"\n       ></iframe>\n        <!--\n          <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n        -->\n      </div>\n    </div>\n  </div>\n\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "rich_text_zrbU3b",
+    "custom_liquid_4ErnD7"
+  ]
+}

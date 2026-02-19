@@ -1,0 +1,98 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "banner_image": "shopify://shop_images/urbanist.png",
+        "desktop_height": "200px",
+        "mobile_height": "100px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": false,
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "banner_background_color": "#ffffff",
+        "text_color": "",
+        "background_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_bjtHLP": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_JJC7BQ": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cancellation and Return Policy",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_JJC7BQ"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_38acx9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".policy-container {width: 90%; margin: 0 auto; text-align: left; scroll-behavior: smooth;}",
+        ".policy-title {font-size: 20px; font-weight: 700; margin-top: 2%;}",
+        ".policy-content {margin-top: 1%;}",
+        ".table-condition td {color: black !important; text-align: left !important; text-wrap: wrap;}",
+        "td {color: black !important;}",
+        "#chargesTable {display: none;}",
+        "a {color: #e50047;}",
+        "@media (max-width: 600px) {.policy-title {font-size: 14px; font-weight: 700; margin-top: 2%; }}",
+        "@media (max-width: 768px) {.table-condition td {text-wrap: nowrap; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"policy-container\">\n  <p class=\"policy-content\">\n    At NewJaisa, we are committed to ensuring your satisfaction with every purchase. If for any reason you are not\n    completely satisfied with your order, we invite you to review our returns and refunds policy outlined below.\n  </p>\n  <br>\n  <!-- Section 1 -->\n  <p class=\"policy-title\">1. Cancellation Policy</p>\n\n  <ul>\n    <li>\n      <b>a). </b>You can cancel the order before it is shipped. However the payment gateway and any other processing fees  (minimum Rs. 500) will be deducted from the refund amount.\n    </li>\n    <li>\n      <b>b). </b> Cancellation Post Dispatched: If order is cancelled post dispatch shipping charges (both ways)+\n      Gateway charges (if any) will be deducted before refund.\n    </li>\n  </ul>\n  <br>\n  <!-- Section 2 -->\n  <p class=\"policy-title\">2. Return and Warranty Policy</p>\n  <div class=\"table-main\" style=\"background-color:white;\">\n    <table class=\"order-table table-condition\" style=\"color:black !important;border-collapse:none !important;\">\n      <tr style=\"background-color:#03B4D7;color:white !important;\">\n        <th rowspan=\"2\">Asset Condition</th>\n        <th colspan=\"2\">Days Since Purchase</th>\n      </tr>\n      <tr style=\"background-color:#03B4D7;color:white !important;\">\n        <th>≤ 14 Days</th>\n        <th>> 14 Days</th>\n      </tr>\n      <tr>\n        <td>\n          Defective(As per quality criteria, <a href=\"#section3-1\"><em>see Section 3.1 Quality Criteria)</em></a>\n        </td>\n        <td class=\"sub-header\"><strong><a href=\"#section2_1\" style=\"color:#0D77B6 !important;font-weight:lighter !important;\">14 Day Return Policy Applies</a></strong></td>\n        <td class=\"sub-header\"><strong><a href=\"#section2_2\" style=\"color:#0D77B6 !important;font-weight:lighter !important;\">NewJaisa Warranty Applies</a></strong></td>\n      </tr>\n      <!--\n        <tr>\n          <td rowspan=\"2\">100% Refund Or Replacement (Customer can Choose), *Replacement Subject to availability</td>\n          <td>Repair within 30 Days Guaranteed SLA (Onsite or Offsite)</td>\n        </tr>\n      -->\n      <!--\n        <tr>\n          <td colspan=\"2\" class=\"italic\">\n            In case of any part un-availability, not repairability or other issue - NJ may choose refund at nominal\n            depreciated value. 1%/Month depreciation will be charged for the number of days assets used.\n          </td>\n        </tr>\n      -->\n      <tr>\n        <td rowspan=\"2\">Not Defective (Customer decides to return)</td>\n        <th colspan=\"2\" class=\"sub-header\"><a href=\"#section2_3\" style=\"color:#0D77B6 !important;font-weight:lighter !important;\">Buyback Program Applies</a></th>\n      </tr>\n      <!--\n        <tr>\n          <td colspan=\"3\">\n            Sale Price - Min of 10% or 3% Monthly Depreciation - Cost of customer induced defects (if any)\n            <a href=\"#section3_2\"><em>See section 3.2</em></a>\n          </td>\n        </tr>\n      -->\n    </table>\n  </div>\n\n  <br>\n\n  <!-- Section 2.1 -->\n\n  <p id=\"section2_1\" class=\"policy-title\" style=\"text-transform:uppercase;\">2.1. 14 Days Return Policy</p>\n  <p class=\"policy-content\">Eligibility Checks</p>\n  <p class=\"policy-content\">\n    You are entitled to return or replace your order within 14 days of receiving it, provided that the product meets the\n    following conditions:\n  </p>\n  <ul>\n    <li>\n      <b>a). </b>The product is damaged <a href=\"#section3-1\">(not meeting the QC norms see section 3.1),</a> defective,\n      or significantly different from its description on the product detail page*\n    </li>\n    <li><b>b). </b>The product has missing parts or accessories, or any included items</li>\n  </ul>\n  <br>\n\n  <!-- Section 2.2 -->\n  <p id=\"section2_2\" class=\"policy-title\" style=\"text-transform:uppercase;\">2.2. Warranty</p>\n  <p class=\"policy-content\">\n    NewJaisa reserves the right to change the method by which we provide service, and the eligibility of your product\n    for return or replacement may vary based on your location. Service options, replacement availability, and response\n    times may differ depending on your state or city.\n  </p>\n  <p class=\"policy-content\"><b>Warranty Information</b></p>\n  <ul>\n    <li>\n      <b>a). Covered in Warranty </b>\n    </li>\n    <li>\n      - 1 year* (based on warranty purchased at the time of order) warranty is provided for Manufacturing Defects on\n      laptops & desktops.\n    </li>\n\n    <li>- 6 months warranty on battery and adaptor</li>\n    <li>- 6 months warranty on Macbook</li>\n    <li>\n      <b>b). Not Covered in Warranty </b>\n    </li>\n    <li>- Physical damage</li>\n    <li>- Accidental & liquid damage</li>\n    <li>- <b>NOTE : </b> If purchase extended warranty it will be applicable on manufacturing defects only</li>\n  </ul>\n\n  <p class=\"policy-content\"><b>Warranty Process (timelines) </b></p>\n  <ul>\n    <li>\n      <b>1.</b> It will take up-to 30 days to resolve the issue as multiple legs are involved - Technician visit/\n      pickup/delivery and repair at our warehouse. If not resolved within the timelines, NewJaisa may choose to\n      replace/refund at a nominal depreciation value of 1% per month. This depreciation will be calculated based on the\n      number of days the asset was used.\n    </li>\n  </ul>\n  <p class=\"policy-content\">\n    <b>Details Warranty Policy -<a href=\"https://newjaisa.com/pages/warranty-policy-1\">Click here</a></b>\n  </p>\n  <br>\n  <!-- section 4 -->\n  <p id=\"section2_3\" class=\"policy-title\" style=\"text-transform:uppercase;\">2.3 Buyback Program</p>\n  <p class=\"policy-content\">\n    You can return the product anytime during the warranty period with a depreciation value of Min 12% or 5% per Month\n    minus Cost of customer induced defects/damage (if any) - <a href=\"#section3_2\" style=\"#E50047;\">(section 3.2)</a>\n  </p>\n  <br>\n  <!-- Section 2.3 -->\n  <p class=\"policy-title\"><b>2.4 Conditions for Return </b></p>\n  <p class=\"policy-content\">To ensure a smooth return process, please adhere to the following conditions:</p>\n  <p class=\"policy-content\">\n    <ul>\n      <li>\n        <b>a. </b> The product must be returned in its original condition, with all original packaging, tags, and\n        accessories intact.\n      </li>\n      <li>\n        <b>b. </b>The product must not have been damaged while in your possession, and it must be the same item that was\n        shipped to you.\n      </li>\n      <li>\n        <b>c. </b>Any device that stores personal information must have all such information removed prior to returning.\n        NewJaisa shall not be liable for any misuse or unauthorized use of such information.\n      </li>\n      <li>\n        <b>d. </b> Products that were purchased by mistake or for buyer’s remorse (e.g., incorrect model or color) may\n        be eligible for return with a deduction*\n      </li>\n      <li>\n        <b>e. </b> Ensure the product is properly packaged to prevent damage during transit. NewJaisa is not responsible\n        for any damage that occurs during shipping due to improper packaging.\n      </li>\n    </ul>\n  </p>\n  <!-- Section 2.4 -->\n  <p class=\"policy-title\"><b>2.5 Return Process </b></p>\n  <p class=\"policy-content\">\n    To initiate a return, please contact our customer support team via\n    <a href=\"https://newjaisa.com/pages/contact-us-1\" style=\"color:#E50047;\">Contact Us</a> page. If your return is\n    approved, you will receive detailed instructions on how/where to send your package.\n  </p>\n  <ul>\n    <li>\n      <b>a. </b> Do not return items without first requesting a return. Items sent back without authorization will not\n      be accepted.\n    </li>\n    <li>\n      <b>b. </b>For certain products, a technician visit may be scheduled to evaluate the condition of the item. The\n      technician’s report will determine the eligibility of the return or replacement.\n    </li>\n    <li>\n      <b>c. </b>Post validation if below quality checks fail <a href=\"#section3-1\">(section 3.1)</a>, return will be\n      accepted without any charges. However, if it passes all quality checks, applicable deductions will be applied\n    </li>\n    <li>\n      <b>d. </b>In case of replacement approved, the replacement product will be shipped out in 24-48 hrs post the\n      initial system is received at our warehouse.\n    </li>\n  </ul>\n\n  <!-- section 2.5 -->\n  <p class=\"policy-title\"><b>2.6 Non-Returnable Items</b></p>\n  <p class=\"policy-content\">Certain items may not be eligible for return, including but not limited to:</p>\n  <ul>\n    <li><b>a. </b> Products that are not in their original condition.</li>\n    <li>\n      <b>b. </b>Products damaged due to improper use or handling by the customer except for replaceable items (eg -\n      keyboard/back panel damage)\n    </li>\n    <li><b>c. </b> Items that were customized or personalized at the time of purchase or post purchase</li>\n  </ul>\n\n  <!-- Section 3 -->\n\n  <p class=\"policy-title\"><b>3. Refund Process</b></p>\n  <p class=\"policy-content\"><b>RTO - Product Not Delivered and Returned to us (Return to Origin)</b></p>\n  <ul>\n    <li>\n      <b>a. </b> Once the product reaches our warehouse within 24-48 hrs we will initiate a refund. The amount will be\n      credited back to source in 14 business days deducting the courier charges except for Non-Customer dependent\n      scenarios\n    </li>\n    <li>Ex - Non Serviceable locations, Mis-routed</li>\n    <li>\n      <b>b. </b> For COD orders, if the customer does not pick up the call at the time of delivery and the product is\n      returned to us for this reason, the partial amount paid at the time of placing the order will not be refunded.\n    </li>\n  </ul>\n  <p class=\"policy-content\"><b>Delivered to Customer - Product Returned due to defect/Non Defect </b></p>\n  <ul>\n    <li>\n      <b>a. </b> Once the returned product reaches our warehouse, it will be inspected (time taken will be 24-48hrs),\n      post the inspection refund will be initiated which will be credited to your account in 14 business days.\n    </li>\n    <li>\n      <b>b. </b> Refund will be processed back to source (from where the payment was received/original payment method),\n      if it's a COD amount it will be credited to the bank details provided.\n    </li>\n    <li><b>c. </b> You may incur additional fees on the refund processed, based on below conditions/TnC’s</li>\n  </ul>\n  <p class=\"policy-content\">\n    <b>Product Defective –</b> No additional charges will be charged except for the months used as per Return policy\n  </p>\n  <p class=\"policy-content\">\n    <b>Non Defective (as per quality Check) /Does not like –</b> A restocking fee of Min 12% or 5% per month whichever\n    is greater will be deducted. If there is any induced damage below are the charges which will be deducted\n    additionally <a href=\"#section3_2\">(section 3.2).</a>\n  </p>\n\n  <!-- Section 3.1 -->\n  <p id=\"section3-1\" class=\"policy-title\"><b>3.1 Quality Criteria </b></p>\n  <p class=\"policy-content\">\n    <a href=\"https://newjaisa.com/pages/fqc-criteria\" style=\"color:#03B4D7 !important;font-size:16px !important;\"\n      >Click to view the Final Quality Checks</a\n    >\n  </p>\n  <!-- Section 3.2 -->\n  <!-- CUSTOMER INDUCED DAMAGE CHARGES -->\n  <p id=\"section3_2\" class=\"policy-title\"><strong>3.2 Customer Induced Damage Charges</strong></p>\n  <button\n    class=\"toggle-btn\"\n    id=\"toggleButton\"\n    style=\"background-color: #03B4D7;color:white;padding:10px 15px;border:none;border-radius:8px;margin-bottom:8px;\"\n    onclick=\"toggleChargeTable()\"\n  >\n    See Charges\n  </button>\n\n  <div class=\"table-main\" id=\"chargesTable\" style=\"background-color:white;\">\n    <table class=\"order-table\" style=\"color:black !important;\">\n      <tr style=\"background-color:#03B4D7;color:white !important;\">\n        <th>Parts</th>\n        <th>Price</th>\n      </tr>\n      <tr>\n        <td>Battery</td>\n        <td>1200</td>\n      </tr>\n      <tr>\n        <td>Fan</td>\n        <td>450</td>\n      </tr>\n      <tr>\n        <td>Adaptors</td>\n        <td>400</td>\n      </tr>\n      <tr>\n        <td>Keyboard</td>\n        <td>1500</td>\n      </tr>\n      <tr>\n        <td>Touchpad</td>\n        <td>200</td>\n      </tr>\n      <tr>\n        <td>Power Cord</td>\n        <td>100</td>\n      </tr>\n      <tr>\n        <td>SMPS</td>\n        <td>750</td>\n      </tr>\n      <tr>\n        <td>SSD - 512</td>\n        <td>2500</td>\n      </tr>\n      <tr>\n        <td>SSD - 256</td>\n        <td>1800</td>\n      </tr>\n      <tr>\n        <td>Camera cable</td>\n        <td>600</td>\n      </tr>\n      <tr>\n        <td>Speaker</td>\n        <td>400</td>\n      </tr>\n      <tr>\n        <td>Wifi Dongle</td>\n        <td>100</td>\n      </tr>\n      <tr>\n        <td>Monitor Stand</td>\n        <td>750</td>\n      </tr>\n      <tr>\n        <td>VGA Cable</td>\n        <td>100</td>\n      </tr>\n      <tr>\n        <td>Mouse</td>\n        <td>100</td>\n      </tr>\n      <tr>\n        <td>BODY C TOUCHPAD (Keyboard Panel)</td>\n        <td>1500</td>\n      </tr>\n      <tr>\n        <td>Body D (Back Panel)</td>\n        <td>900</td>\n      </tr>\n      <tr>\n        <td>Camera</td>\n        <td>300</td>\n      </tr>\n      <tr>\n        <td>RAM</td>\n        <td>800</td>\n      </tr>\n      <tr>\n        <td>30 Pin DISPLAY</td>\n        <td>3000</td>\n      </tr>\n      <tr>\n        <td>40 Pin DISPLAY</td>\n        <td>4500</td>\n      </tr>\n      <tr>\n        <td>30 Pin DISPLAY CABLE</td>\n        <td>750</td>\n      </tr>\n    </table>\n  </div>\n\n  <br>\n\n  <!-- section 5 -->\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">4. Policy Changes</p>\n  <p class=\"policy-content\">\n    NewJaisa reserves the right to modify or update this returns and refunds policy at any time without prior notice.\n    Any changes will be effective immediately upon posting on our website. It is your responsibility to review this\n    policy periodically for any updates.\n  </p>\n  <br>\n  <p class=\"policy-title\" style=\"text-transform:uppercase;\">5. Company Rights</p>\n  <p class=\"policy-content\">NewJaisa reserves the right to:</p>\n  <ul>\n    <li><b>a).</b> Refuse a return if the product does not meet the above conditions.</li>\n    <li><b>b).</b> Limit the number of returns or exchanges for customers with a history of excessive returns.</li>\n    <li>\n      <b>c).</b> Determine the eligibility of a product for return, replacement, or refund at its sole discretion.\n    </li>\n  </ul>\n\n  <br>\n  <p class=\"policy-title\">Contact Us</p>\n  <p class=\"policy-content\">\n    If you have any questions about our returns and refunds policy, or if you need further assistance, please reach out\n    to us:\n  </p>\n  <p><strong>Email:</strong> support@newjaisa.com</p>\n  <!-- <p>\n    <strong>WhatsApp:</strong>\n    <a style=\"color:#03B4D7;font-weight:bold;\" href=\"https://wa.me/918088403455\">Chat With Experts</a>\n  </p> -->\n  <p class=\"policy-content\">\n    Thank you for choosing NewJaisa. Your satisfaction is our priority, and we are here to help with any issues you may\n    encounter.\n  </p>\n<hr style=\"margin-top:30px;\">\n<p style=\"font-size: 14px; color: #555; margin-bottom: 20px;margin-top:30px;\">\n  <strong>Last Updated:</strong> Nov 19, 2025\n</p>\n</div>\n<script>\n  function toggleChargeTable() {\n      var table = document.getElementById(\"chargesTable\");\n      var button = document.getElementById(\"toggleButton\");\n\n      if (table.style.display === \"none\" || table.style.display === \"\") {\n          table.style.display = \"block\";\n          button.textContent = \"Hide Charges\"; // Change button text\n      } else {\n          table.style.display = \"none\";\n          button.textContent = \"See Charges\"; // Change button text back\n      }\n  }\n</script>",
+        "text_alignment": "left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_bjtHLP",
+    "custom_liquid_38acx9"
+  ]
+}

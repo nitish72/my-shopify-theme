@@ -1,0 +1,176 @@
+<style>
+  /* MAIN OUTER CONTAINER */
+  .nj-ott-card {
+    border: 2px dashed #E91E63;
+    background: #fff5f8;
+    border-radius: 12px; /* Slightly smaller for mobile feel */
+    width: 100%;
+    max-width: 1100px;
+    margin: 10px auto;
+    overflow: hidden;
+  }
+
+  /* INDIVIDUAL ROW */
+  .nj-ott-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 15px; /* Reduced vertical padding */
+    border-bottom: 1px solid #e9d5ff;
+    transition: background 0.3s;
+    min-height: 60px; 
+  }
+
+  .nj-ott-row:last-child { border-bottom: none; }
+
+  /* SECTIONS */
+  .nj-left-sec { display: flex; align-items: center; gap: 10px; flex: 2; }
+  .nj-icon-box { font-size: 24px; flex-shrink: 0; }
+  .nj-info h4 { margin: 0; font-size: 14px; font-weight: 700; color: #353332; }
+  .nj-info p { margin: 0; font-size: 12px; color: #6b7280; }
+
+  .nj-center-sec { flex: 1; display: flex; justify-content: center; }
+  .nj-badge-fixed {
+    background: #E91E63;
+    color: white;
+    font-size: 9px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+    white-space: nowrap;
+  }
+
+  .nj-right-sec { flex: 1; display: flex; justify-content: flex-end; }
+  
+  .nj-btn {
+    background: #C2185B;
+    color: #fff !important;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    text-align: center;
+    min-width: 80px;
+  }
+  .nj-btn:hover {
+    background: #E91E63;
+  }
+
+  .nj-status-box {
+    background: #f8f9fd;
+    color: #C2185B;
+    border: 1.5px solid #E91E63;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    text-align: center;
+    min-width: 80px;
+  }
+
+  .nj-total-row { background: #f8f9fd; }
+
+  /* MOBILE-ONLY COMPACT FIX */
+  @media (max-width: 768px) {
+    .nj-ott-row {
+      flex-direction: row !important; /* Forces horizontal layout on mobile */
+      padding: 10px 10px !important;
+      gap: 5px;
+      text-align: left;
+    }
+
+    .nj-left-sec {
+      flex: 3; /* Gives text more room */
+      gap: 8px;
+    }
+
+    .nj-icon-box { font-size: 20px; }
+    
+    .nj-info h4 { font-size: 14px; }
+    .nj-info p { font-size: 12px; line-height: 1.2; }
+
+    .nj-center-sec {
+      display: none; /* Hides "Free Add-on" on mobile to save horizontal space */
+    }
+
+    .nj-right-sec {
+      flex: 1.5;
+    }
+
+    .nj-btn, .nj-status-box {
+      font-size: 12px;
+      padding: 6px 4px;
+      min-width: 75px;
+      width: 100%;
+    }
+
+    .nj-total-row .nj-info h4 {
+        font-size: 14px !important;
+    }
+  }
+</style>
+
+<div class="nj-ott-card">
+  <div class="nj-ott-row">
+    <div class="nj-left-sec">
+      <div class="nj-icon-box">🎁</div>
+      <div class="nj-info">
+        <h4>Valentine 1+1 Year Warranty</h4>
+        <p>Worth ₹3,100</p>`
+      </div>
+    </div>
+    <div class="nj-center-sec">
+      <span class="nj-badge-fixed">Free Add-on</span>
+    </div>
+    <div class="nj-right-sec">
+      <a href="https://newjaisa.com/pages/valentine-sale-policy" class="nj-btn">View Offer</a>
+    </div>
+  </div>
+
+  <div class="nj-ott-row">
+    <div class="nj-left-sec">
+      <div class="nj-icon-box">🛡️</div>
+      <div class="nj-info">
+        <h4>Quick Heal Security</h4>
+        <p>Worth ₹1,900</p>
+      </div>
+    </div>
+    <div class="nj-center-sec">
+      <span class="nj-badge-fixed">Free Add-on</span>
+    </div>
+    <div class="nj-right-sec">
+      <a href="#QuickHeal" class="nj-btn">View Offer</a>
+    </div>
+  </div>
+
+  <div class="nj-ott-row">
+    <div class="nj-left-sec">
+      <div class="nj-icon-box">🎬</div>
+      <div class="nj-info">
+        <h4>OTTplay Pack</h4>
+        <p>Worth ₹2,999</p>
+      </div>
+    </div>
+    <div class="nj-center-sec">
+      <span class="nj-badge-fixed">Free Add-on</span>
+    </div>
+    <div class="nj-right-sec">
+      <a href="https://newjaisa.com/pages/ott-play-page" class="nj-btn">View Offer</a>
+    </div>
+  </div>
+
+  <div class="nj-ott-row nj-total-row">
+    <div class="nj-left-sec">
+      <div class="nj-icon-box">💰</div>
+      <div class="nj-info">
+        <h4 style="color: #E91E63;font-size:18px;">Total: ₹8,000</h4>
+        <p>Valentine Special Benefits</p>
+      </div>
+    </div>
+    <div class="nj-center-sec"></div>
+    <div class="nj-right-sec">
+      <div class="nj-status-box">Total Savings</div>
+    </div>
+  </div>
+</div>

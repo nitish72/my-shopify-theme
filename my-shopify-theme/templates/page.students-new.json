@@ -1,0 +1,731 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_JGAzJr": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_XBhHCa": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Newj_Jaisa_Adapts_3._1200x628_HULK_1_8ee47e42-6921-4f80-8670-efd56fe11c1b.png",
+            "image_mobile": "shopify://shop_images/Newj_Jaisa_Adapts_1._1080x1080_HULK_3017a603-a221-4168-9bd7-ead8c4938f78.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_ej4FFc": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/Newj_Jaisa_Adapts_3._1200x628_THOR_1_00cadd07-712d-4d92-a991-4c29998cf1c5.png",
+            "image_mobile": "shopify://shop_images/Newj_Jaisa_Adapts_1._1080x1080_copy_7011a697-cc14-4187-ae92-b363a752afaf.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_889yL4": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Newj_Jaisa_Adapts_3._1200x628_Captain_America_1_073b313a-a60d-4f92-bf51-d0025e87c228.png",
+            "image_mobile": "shopify://shop_images/Newj_Jaisa_Adapts_4._960x1200_Captain_America_714e0ec9-2f90-4bbb-94e4-baee9b6fb9e9.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_XBhHCa",
+        "slide_ej4FFc",
+        "slide_889yL4"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": true,
+        "change_slides_speed": 3,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "550px",
+        "mobile_height": "450px",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_QkpxbU": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".offer-container {width: 95%; display: flex; justify-content: space-around; align-items: center;}",
+        ".offer-card {width: 30%; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px; height: 100px; box-shadow: 0 1px 4px #0000000a; background-color: white; border-radius: 8px;}",
+        "@media (max-width: 650px) {.offer-container {width: 95%; flex-direction: column; gap: 10px; } .offer-card {width: 80%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"uk-section s-2\" >\n  <div class=\"uk-container\" style=\"display:flex;flex-direction:column;justify:content:center;align-items:center;\">\n    <h1 class=\"uk-text-light h2 \" style=\"margin-bottom:2%;\">Save big on <span class=\"uk-text-light textBlue uk-position-relative\">High-Quality</span> Laptops at <span class=\"uk-text-bold-medium textGreen uk-position-relative\" style=\"font-weight:500;\">Student-Friendly</span> Prices</h1>\n    <div class=\"offer-container\" style=\"\">\n\n    <div class=\"offer-card uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:2px solid #f1f2f6;\"><img alt=\"save-big-on-high-quality-latops\" style=\"width:32px !important;height:32px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/shield_1.png?v=1722054621'   }} /></div>\n      <span class=\"why-title\" style=\"font-size:16px !important;padding-top:1%;\">Additional 1 year warranty</span>\n     \n    </div>\n    <div class=\"offer-card uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:2px solid #f1f2f6;\"><img alt=\"save-big-on-high-quality-latops\" style=\"width:32px !important;height:32px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/bag.png?v=1722230640'   }} /></div>\n      <span class=\"why-title\" style=\"font-size:16px !important;padding-top:1%;\">Free laptop bag</span>\n      \n    </div>\n\n\n  </div>\n</div>\n</section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "featured_content_VE4mQU": {
+      "type": "featured-content",
+      "blocks": {
+        "media_yLpDgw": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Embracing Online Learning?",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Processor - Intel Core i3 or above][Generation - 5th or above][RAM - 8GB or above]",
+            "description": "<p>Recommended Configuration</p>",
+            "image": "shopify://shop_images/online_learning.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/online-learning",
+            "button_as_link": false
+          }
+        },
+        "media_Jrt9dk": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Mastering Coding Skills ?",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Processor - Intel Core i7 or above][Generation - 8th or above][RAM - 8 GB or above]",
+            "description": "<p>Recommended Configuration</p>",
+            "image": "shopify://shop_images/coding_2.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/coding",
+            "button_as_link": false
+          }
+        },
+        "media_Hhd8j3": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Entertainment Enthusiast?",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Processor - Intel Core i3][Generation - 4th or above][RAM - 8 GB or above]",
+            "description": "<p>Recommended Configuration</p>",
+            "image": "shopify://shop_images/entertainment.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/entertainment",
+            "button_as_link": false
+          }
+        },
+        "media_TeEdMm": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Gaming Enthusiast ?",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Processor - Intel Core i7 or above][Generation - 9th or above][RAM - 8 GB or above]",
+            "description": "<p>Recommended Configuration</p>",
+            "image": "shopify://shop_images/gaming.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/best-gaming-laptops",
+            "button_as_link": false
+          }
+        },
+        "media_cxje9W": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Creating Graphics ?",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Processor - Intel Core i7 or above][Generation - 8th or above][Graphic Card - 2 GB or above]",
+            "description": "<p>Recommended Configuration</p>",
+            "image": "shopify://shop_images/graphics.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/graphics",
+            "button_as_link": false
+          }
+        }
+      },
+      "block_order": [
+        "media_yLpDgw",
+        "media_Jrt9dk",
+        "media_Hhd8j3",
+        "media_TeEdMm",
+        "media_cxje9W"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "text": "",
+        "heading": "Tech Solutions Designed for Students",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_size": "medium",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 25
+      }
+    },
+    "rich_text_UFXiRi": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_E7EafL": {
+          "type": "heading",
+          "settings": {
+            "heading": "2 Ways to <strong>Redeem</strong> the Offer",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_E7EafL"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 0
+      }
+    },
+    "image_with_text_carousel_dd4Dnm": {
+      "type": "image-with-text-carousel",
+      "blocks": {
+        "image_with_text_HpHB6N": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_62.png",
+            "image_position": "left",
+            "icon_text": "",
+            "icon": "shopify://shop_images/one.png",
+            "heading": "Fill in the form and submit your student ID",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "<p>We shall verify your student ID and our agent will reach out to you on next steps</p>",
+            "btn_text": "Redeem",
+            "btn_link": "https://docs.google.com/forms/d/e/1FAIpQLSdj3iIAe95B4_d6PQLUKXQXgwSyLqmqbMtLSfv3lsT5_iOLRg/viewform",
+            "button_as_link": false,
+            "button_size": "small",
+            "content_alignment": "center",
+            "content_position": "center",
+            "container_bg": "#ffffff",
+            "heading_color": "#353332",
+            "text_color": "#0b0e0d",
+            "highlight_color": "#000000",
+            "card_border_color": "#000000",
+            "button_bg": "#0d77b6",
+            "btn_shadow_color": "#575757",
+            "button_bg_hover": "#ffffff",
+            "link_color": "#ffffff",
+            "link_color_hover": "#0b0e0d",
+            "border_color": "#0d77b6",
+            "border_color_hover": "#000000"
+          }
+        },
+        "image_with_text_qNXTGL": {
+          "type": "image-with-text",
+          "settings": {
+            "image": "shopify://shop_images/5124556.jpg",
+            "image_position": "left",
+            "icon_text": "",
+            "icon": "shopify://shop_images/two.png",
+            "heading": "Contact Our Sales Expert",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "<p><strong>Call</strong> at +91-9026265699</p><p><strong>Email </strong>- connect@newjaisa.com</p>",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false,
+            "button_size": "medium",
+            "content_alignment": "center",
+            "content_position": "center",
+            "container_bg": "#ffffff",
+            "heading_color": "#0b0e0d",
+            "text_color": "#0b0e0d",
+            "highlight_color": "#000000",
+            "card_border_color": "#000000",
+            "button_bg": "#000000",
+            "btn_shadow_color": "#575757",
+            "button_bg_hover": "#ffffff",
+            "link_color": "#ffffff",
+            "link_color_hover": "#0b0e0d",
+            "border_color": "#000000",
+            "border_color_hover": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "image_with_text_HpHB6N",
+        "image_with_text_qNXTGL"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_fullwidth": false,
+        "enable_card_border": false,
+        "enable_image_zoom": true,
+        "carousel_type": "grid",
+        "auto_rotate": true,
+        "change_slides_speed": 3,
+        "desktop_height": "550px",
+        "desktop_width": "small",
+        "mobile_height": "350px",
+        "image_fit": "cover",
+        "enable_custom_radius": true,
+        "card_radius_desktop": 15,
+        "card_radius_mobile": 10,
+        "dots_color": "#0b0e0d",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_HgUpgR": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"ambassador\">\n<img style=\"object-fit:contain;border-radius:18px;cursor:pointer;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/CAMPUS_AMBASSADOR_PROGRAM_4.png?v=1731992582\" loading=\"lazy\">\n</div>\n<script>\n\n// CAMPUS AMBASSADOR\nvar campus_ambassador = document.querySelector(\".ambassador\");\ncampus_ambassador.addEventListener(\"click\", function () {\n  window.location.href = \"https://newjaisa.com/pages/campus-ambassador-program\";\n});\n</script>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 5
+      }
+    },
+    "collapsible_content_xNN9rw": {
+      "type": "Collapsible-content",
+      "blocks": {
+        "text_mN4kfC": {
+          "type": "text",
+          "settings": {
+            "heading": "What is a refurbished device?",
+            "page_content": "",
+            "description": "<p>A refurbished device is a pre-owned product that has been professionally restored to like-new condition and functionality. Our devices undergo rigorous testing and <strong>72 quality</strong> checks to ensure top performance.</p>"
+          }
+        },
+        "text_amYd63": {
+          "type": "text",
+          "settings": {
+            "heading": "How do I verify my student status?",
+            "page_content": "",
+            "description": "<p>You can verify your student status by filling out the google form and uploading a valid student ID, once this is done sit back and relax our sales expert will call you back</p>"
+          }
+        },
+        "text_ncyqUQ": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "heading": "How much of a discount will you  get ?",
+            "page_content": "",
+            "description": "<p>You will receive a 5% discount or a flat Rs. 599 discount, whichever is lower.</p>"
+          }
+        },
+        "text_WzphfW": {
+          "type": "text",
+          "settings": {
+            "heading": "What payment methods are accepted?",
+            "page_content": "",
+            "description": "<p>We accept all major credit cards, UPI, and bank transfers.</p>"
+          }
+        },
+        "text_8hQtXa": {
+          "type": "text",
+          "settings": {
+            "heading": "What is the return policy for student purchases?",
+            "page_content": "",
+            "description": "<p>We offer a 15-day return policy for all purchases. If you're not satisfied with your device, you can return it within 30 days for a full refund.</p>"
+          }
+        },
+        "text_mUQmEY": {
+          "type": "text",
+          "settings": {
+            "heading": "Is there a warranty on refurbished devices?",
+            "page_content": "",
+            "description": "<p>Yes, all our refurbished devices come with a<strong> 1-year </strong>warranty</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_mN4kfC",
+        "text_amYd63",
+        "text_ncyqUQ",
+        "text_WzphfW",
+        "text_8hQtXa",
+        "text_mUQmEY"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "style": "vertical",
+        "heading": "Clarify Your <strong>Doubts</strong>",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "enable_blur_overlay": true,
+        "default_open": "none",
+        "heading_color": "#000000",
+        "description_color": "#000000",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_images_GQYaTk": {
+      "type": "featured-images",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "image1": "shopify://shop_images/Add_a_subheading.png",
+        "image_size": "square",
+        "heading": "Save big on High-Quality Laptops at Student-Friendly Prices",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h3",
+        "description": "",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_size": "medium",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "tab_media_qt8yCq": {
+      "type": "tab-media",
+      "blocks": {
+        "trending_products_3ktGyc": {
+          "type": "trending-products",
+          "settings": {
+            "tab_heading": "Tab heading",
+            "product_list": [],
+            "heading": "Add heading here",
+            "heading_size": "h1",
+            "seo_heading": "h2",
+            "custom_description": "",
+            "btn_text": "Button text",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false,
+            "button_size": "large",
+            "content_alignment": "text-center",
+            "background_gradient": "linear-gradient(#ffffff, #000000)",
+            "card_background": "#ffffff",
+            "card_text": "#000000"
+          }
+        },
+        "image_with_text_9dc8PH": {
+          "type": "image-with-text",
+          "settings": {
+            "tab_heading": "Tab heading",
+            "heading": "Image with text",
+            "heading_size": "h1",
+            "seo_heading": "h2",
+            "description": "Add content here",
+            "image_position": "left",
+            "svg_icon1": "",
+            "text1": "",
+            "description1": "",
+            "svg_icon2": "",
+            "text2": "",
+            "description2": "",
+            "svg_icon3": "",
+            "text3": "",
+            "description3": "",
+            "btn_text": "Button text",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false,
+            "button_size": "large",
+            "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+            "icon_color": "#000000",
+            "icon_default_color": true
+          }
+        },
+        "media_jQWAfx": {
+          "type": "media",
+          "settings": {
+            "tab_heading": "Tab heading",
+            "heading": "Media",
+            "heading_size": "h1",
+            "seo_heading": "h2",
+            "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "autoplay": false,
+            "card_text": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "trending_products_3ktGyc",
+        "image_with_text_9dc8PH",
+        "media_jQWAfx"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "tab_height": "500px",
+        "tab_height_mobile": "300px",
+        "heading": "Media tabs",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_BLxKx4": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".category-img img {width: 5% !important;}",
+        ".categories-list {display: grid; grid-template-columns: 1fr 1fr; gap: 8px;}",
+        ".categories-list li {background: grey; border-radius: var(--cardRadius); box-shadow: 0px 0px 2px #24283538; transition: all 0.1s ease;}",
+        ".categories-block {position: relative; overflow: hidden;}",
+        ".categories-list {grid-template-columns: repeat(auto-fit, minmax(95px, 1fr)); gap: 15px;}",
+        "@media screen and (min-width: 1200px) {.categories-list {display: grid; grid-template-columns: repeat(3, 1fr); }}",
+        "@media screen and (max-width: 1440px) {}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div \n  style=\"padding-top:3%;\"\n  id=\"\"\n  class=\"categories-media-grid-item categories-media-grid-item-4\"\n  \n>\n<div\n    class=\"categories-block \"\n  >\n\n <div class=\"categories-block-inner\">\n <div class=\"section-title title \">\n<h2>5 reasons</h2>\n</div>\n<ul class=\"categories-list\">\n\n<li>\n<span class=\"category-img\">\n  <img style=\"width=20px !important;\" src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/scratched.png?v=1721282876'}}/> \n<span class=\"category-title\">Scratchless</span>              \n</span>\n</li>\n\n<li>\n<span class=\"category-img\">\n  <img style=\"width=20px !important;\" src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/scratched.png?v=1721282876'}}/> \n<span class=\"category-title\">Scratchless</span>              \n</span>\n</li>\n\n<li>\n<span class=\"category-img\">\n  <img style=\"width=20px !important;\" src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/scratched.png?v=1721282876'}}/> \n<span class=\"category-title\">Scratchless</span>              \n</span>\n</li>\n</ul>\n</div>\n</div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_izzND3": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".know-more {width: fit-content; border: none; outline: none; padding: 5px 8px; font-weight: 600; color: white; background-color: #0d77b6; border-radius: 3px; cursor: pointer;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<button class=\"know-more\"><a href=\"https://newjaisa.com/pages/get-quick-answers\" style=\"text-decoration:none;color:white\">Know More</a></button>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_JGAzJr",
+    "custom_liquid_QkpxbU",
+    "featured_content_VE4mQU",
+    "rich_text_UFXiRi",
+    "image_with_text_carousel_dd4Dnm",
+    "custom_liquid_HgUpgR",
+    "collapsible_content_xNN9rw",
+    "featured_images_GQYaTk",
+    "tab_media_qt8yCq",
+    "custom_liquid_BLxKx4",
+    "custom_liquid_izzND3"
+  ]
+}

@@ -1,0 +1,97 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb_wLDQUn": {
+      "type": "breadcrumb",
+      "name": "t:sections.breadcrumb.name",
+      "settings": {
+        "section_visibility": "always",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 5
+      }
+    },
+    "main-collection": {
+      "type": "main-collection",
+      "blocks": {
+        "product-grid": {
+          "type": "product-grid",
+          "settings": {
+            "columns_desktop": "3"
+          }
+        }
+      },
+      "block_order": [
+        "product-grid"
+      ],
+      "custom_css": [],
+      "settings": {
+        "page_layout": "sharp",
+        "overlay_content_position": "text-center",
+        "overlay_text": true,
+        "heading_size": "h2",
+        "tag": "h2",
+        "show_description": false,
+        "description_position": "on_overlay",
+        "collection_image": false,
+        "banner_height_desktop": "200px",
+        "banner_height_mobile": "200px",
+        "products_per_page": 18,
+        "grid_image_size": "square",
+        "load_type": "page_number",
+        "enable_filtering": true,
+        "open_filtering": true,
+        "open_all_filtering": false,
+        "enable_sorting": true,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "background_color": "#ffffff",
+        "text_color": "#000000",
+        "background_opacity_color": "#ffffff",
+        "background_opacity": 0,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    },
+    "1766145208f526202d": {
+      "type": "apps",
+      "blocks": {
+        "revenuehunt_recommender_quiz_v2_automatic_popup_block_yytAAX": {
+          "type": "shopify://apps/revenuehunt-recommender-quiz/blocks/v2-automatic-popup-block/672f3d48-fd3b-4227-8778-c6e58c4f8a98",
+          "settings": {
+            "popup_timeout": 2000,
+            "quiz_width": "100",
+            "quiz_height": "100",
+            "quiz_z_index": 100,
+            "popup_close_color": "#777777",
+            "quiz_exit_intent": false,
+            "quiz_id": ""
+          }
+        }
+      },
+      "block_order": [
+        "revenuehunt_recommender_quiz_v2_automatic_popup_block_yytAAX"
+      ],
+      "disabled": true,
+      "settings": {}
+    }
+  },
+  "order": [
+    "breadcrumb_wLDQUn",
+    "main-collection",
+    "1766145208f526202d"
+  ]
+}

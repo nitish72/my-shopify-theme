@@ -1,0 +1,243 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_AHTx6X": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".map-container2 {display: flex; justify-content: space-between; align-items: flex-start; width: 100%; background-color: #f1f2f6; padding: 4% 2%;}",
+        ".map-container-2-2 {display: flex; gap: 10px; background-color: white; padding: 2% 3%; border-radius: 4px;}",
+        "@media (max-width: 768px) {.map-container2 {flex-direction: column; gap: 15px; } .map-container-2-2 {flex-direction: column; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div style=\"\" class=\"map-container2\">\n  <div style=\"text-align:left;\">\n    <h4>Experience IN-STORE</h4>\n    <h6>Walk into NewJaisa Technologies</h6>\n    <p style=\"margin-top:3%;\"><strong>Support & Warranty</strong></p>\n    <a\n      style=\"display:inline-flex;align-items:center;justify-content:space-between;background-color:white;padding:2px 4px;border-radius:3px;\"\n      href=\"mailto:support@newjaisa.com\"\n      ><img\n        style=\"width:16px !important;margin-right:5px;\"\n        src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email.png?v=1732622497\"\n\n      >support@newjaisa.com</a\n    >\n    <a\n      style=\"margin-top:3px;display:flex;width:fit-content;align-items:center;justify-content:space-between;background-color:white;padding:2px 4px;border-radius:3px;\"\n      href=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Customer_Support.png?v=1732278828\"\n      ><img\n        style=\"width:16px !important;margin-right:5px;\"\n        src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/chat.png?v=1732623109\"\n\n      >Scan for Quick Chat</a\n    >\n\n    For support or any questions: <a href=\"tel:+91-8088403455\">+91-8088403455</a>,\n    <a href=\"tel:079-69514111\">079-69514111</a> <p style=\"color:#0D77B6;\"><strong>(From Mon-Sat 10:00 AM - 7:00 PM)</strong></p>\n\n    <p style=\"margin-top:3%;\"><strong>Sales</strong></p>\n\n    <a\n      style=\"display:inline-flex;align-items:center;justify-content:space-between;background-color:white;padding:2px 4px;border-radius:3px;\"\n      href=\"mailto:connect@newjaisa.com\"\n      ><img\n        style=\"width:16px !important;margin-right:5px;\"\n        src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email.png?v=1732622497\"\n\n      >connect@newjaisa.com</a\n    >\n    <a\n      style=\"margin-top:3px;display:flex;width:fit-content;align-items:center;justify-content:space-between;background-color:white;padding:2px 4px;border-radius:3px;\"\n      href=\"https://wa.me/9190262 65699\"\n      ><img\n        style=\"width:16px !important;margin-right:5px;\"\n        src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/chat.png?v=1732623109\"\n\n      >Whatsapp</a\n    >\n    For sales related queries:<a href=\"tel:+91-9026265699\"> +91-9026265699 </a> <p style=\"color:#0D77B6;\"><strong>(From Mon-Sun 10:00 AM - 7:00 PM)</strong></p>\n\n    <!-- <p style=\"margin-top:3%;font-size:14px;color:#0D77B6;\">\n      <strong>For support or any questions, feel free to reach out to us anytime from <span style=\"color:#0D77B6;\">10:00 AM to 7:00 PM</span></strong>.\n    </p> -->\n  </div>\n\n  <div style=\"\" class=\"map-container-2-2\">\n    <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n      <h5>Store Location</h5>\n      <span style=\"text-align:left;\">\n        38/39, 2nd Main Rd,<br>\n        next to Esteem Enclave, Esteem Enclave, <br>\n        Sarvobhogam Nagar, Arekere,<br>\n        Bengaluru, Karnataka 560076, India\n      </span>\n      <h5 style=\"margin-top:8px;\">Manufacturing Unit</h5>\n      <span style=\"text-align:left;\">\n        Plot No. DP-127, 2nd Main,<br>\n        Jigani Industrial Estate, Jigani 1st Stage, <br>\n        Jigani, Anekal Taluk,<br>\n        Bengaluru, Karnataka 560105, India\n      </span>\n    </div>\n\n    <div>\n      <iframe\n        src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15556.80204839119!2d77.5618048!3d12.8948246!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbf6f0085bb%3A0xcde6f666b27b2935!2sNewJaisa%20Technologies%20PVT%20LTD!5e0!3m2!1sen!2sca!4v1687265390164!5m2!1sen!2sca\"\n        width=\"100%\"\n        height=\"100%\"\n        style=\"border:0;\"\n        allowfullscreen=\"\"\n        loading=\"lazy\"\n        referrerpolicy=\"no-referrer-when-downgrade\"\n      ></iframe>\n      <!--\n        <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n      -->\n    </div>\n  </div>\n</div>\n<script>\n  function openImageModal(event, imageUrl) {\n    event.preventDefault();\n    const modal = document.getElementById('imageModal');\n    const modalImage = document.getElementById('modalImage');\n    modalImage.src = imageUrl;\n    modal.style.display = 'flex';\n  }\n\n  function closeImageModal() {\n    const modal = document.getElementById('imageModal');\n    modal.style.display = 'none';\n  }\n</script>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 20
+      }
+    },
+    "contact-form": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Reach out [anytime]",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "For general inquiries or questions regarding any purchase or requirement, please leave your contact information below and we will get back to you as soon as possible.",
+        "content_alignment": "text-left",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_nGaJgY": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gaRQN6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reach out [anytime]",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_Wa7QBC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For general inquiries or questions regarding any purchase or requirement, please leave your contact information below and we will get back to you as soon as possible.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gaRQN6",
+        "text_Wa7QBC"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_iCaWWt": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-sm\">\n    {% if section.settings.heading != blank or section.settings.description != blank %}\n      <div class=\"section-title {{ section.settings.content_alignment}}\">\n        {% if section.settings.heading != blank %}\n          {%- capture highlightPrefix -%}\n            <span class=\"line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}\">\n          {%- endcapture -%}\n          {%- capture highlightSuffix -%}\n            {% if section.settings.highlight_style != 'background' %}\n              {% render 'marker', marker: section.settings.highlight_style %}\n            {% endif %}\n          </span>\n          {%- endcapture -%}\n          <{{ section.settings.seo_heading }} class=\"{{ section.settings.heading_size }} section-heading\">\n            {{ section.settings.heading | replace:\"[\", highlightPrefix | replace:\"]\",highlightSuffix }}\n          </{{ section.settings.seo_heading }}>\n        {% endif %}\n        {% if section.settings.description != blank %}\n          <p class=\"section-description rte\">\n            {{ section.settings.description }}\n          </p>\n        {% endif %}\n      </div>\n    {% endif %}\n\n    <form id=\"ContactForm\" class=\"get-in-touch-form\" method=\"POST\">\n      <div class=\"row\">\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactName\">{{ 'templates.contact.form.name' | t }}</label>\n            <input type=\"text\" name=\"name\" id=\"ContactName\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.name' | t }}\" required>\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactEmail\">{{ 'templates.contact.form.email' | t }}</label>\n            <input type=\"email\" name=\"email\" id=\"ContactEmail\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.email' | t }}\" required>\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactPhone\">{{ 'templates.contact.form.phone' | t }}</label>\n            <input type=\"number\" name=\"phone\" id=\"ContactPhone\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.phone' | t }}\" required>\n          </div>\n        </div>\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactMessage\">{{ 'templates.contact.form.comment' | t }}</label>\n            <textarea name=\"message\" id=\"ContactMessage\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.comment' | t }}\" required></textarea>\n          </div>\n          <button type=\"submit\" class=\"button btn-block medium-btn post-btn\">{{ 'templates.contact.form.send' | t }}</button>\n        </div>\n      </div>\n    </form>\n\n    <div id=\"formMessage\"></div>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "tertiary",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 30
+      }
+    },
+    "rich_text_qVVUX4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_UU4XA3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Get in Touch with NewJaisa",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UU4XA3"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_EbJjmR": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".address-div {display: flex; text-align: left; justify-content: space-between; align-items: center; padding: 10px 10px; width: 100%;}",
+        ".add-outer {width: 70%; margin: 0 auto;}",
+        "@media (max-width: 1024px) {.add-outer {width: 90% !important; margin: 0 auto; }}",
+        "@media (max-width: 768px) {.address-div {flex-direction: column; justify-content: flex-start; align-items: flex-start; } .add-1 {width: 90% !important; } .add-outer {width: 90% !important; margin: 0 auto; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div\n  class=\"container add-outer\"\n  style=\"background-color:#f8f9fd;display:flex;flex-direction:column;padding:30px 30px;border-radius:8px;\"\n>\n  <div style=\"\" class=\"address-div\">\n    <div\n      class=\"add-1\"\n      style=\"display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:48%;\"\n    >\n      <h5>Store Location</h5>\n      <span style=\"text-align:left;\">\n        NewJaisa Technologies Ltd,<br>\n        38/39, 2nd Main Rd,<br>\n        next to Esteem Enclave, Esteem Enclave, <br>\n        Sarvobhogam Nagar, Arekere,<br>\n        Bengaluru, Karnataka 560076, India\n      </span>\n    </div>\n    <div\n      class=\"add-1\"\n      style=\"display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;width:48%;\"\n    >\n      <h5 style=\"margin-top:8px;\">Manufacturing Unit</h5>\n      <span style=\"text-align:left;\">\n        NewJaisa Technologies Ltd,<br>\n        Plot No. DP-127, 2nd Main Road,<br>\n        Dr.Ambedkar Industrial Area, 1st Stage,<br>\n        Jigani, Anekal Taluk,<br>\n        Bengaluru, Karnataka 560105, India\n      </span>\n    </div>\n  </div>\n\n  <div style=\"padding:10px 20px;\">\n    <iframe\n      src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15556.80204839119!2d77.5618048!3d12.8948246!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbf6f0085bb%3A0xcde6f666b27b2935!2sNewJaisa%20Technologies%20PVT%20LTD!5e0!3m2!1sen!2sca!4v1687265390164!5m2!1sen!2sca\"\n      width=\"100%\"\n      height=\"100%\"\n      style=\"border:0;\"\n      allowfullscreen=\"\"\n      loading=\"lazy\"\n      referrerpolicy=\"no-referrer-when-downgrade\"\n    ></iframe>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 20
+      }
+    },
+    "rich_text_VQ4Xeq": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_ANPUtx": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reach Out to Our Team",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_ANPUtx"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_BUMUMt": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".team-div {display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; width: 90%; margin: 0 auto;}",
+        ".team {border-radius: 8px; min-height: 100px; padding: 20px 20px; background-color: #f8f9fd; display: flex; justify-content: flex-start; align-items: flex-start; gap: 5px;}",
+        ".team-cust {justify-content: space-between;}",
+        "@media (max-width: 1024px) {.team-div {width: 95%; } p, a {font-size: 14px !important; }}",
+        "@media (max-width: 768px) {.team-cust {grid-column: span 1; } .team-div {grid-template-columns: repeat(1, 1fr); width: 100%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"container team-div\">\n  <div class=\"team team-cust\">\n    <div class=\"teamText\" style=\"text-align:left;\">\n      <!--\n        <span style=\"color:#E50047;background-color:#ffe9e9;padding:0 3px;letter-spacing:1.2;\">Quick Response</span>\n      -->\n      <h4>Customer Suppport</h4>\n\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"email\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email_2.png?v=1741077981\"\n\n        ><a style=\"font-size:16px;\" href=\"mailto:support@newjaisa.com\">support@newjaisa.com</a>\n        <p style=\"font-weight:bold;font-style:14px;\">(Priority Channel: Response within 24 hrs)</p>\n        <!-- <a style=\"font-size:16px;\" href=\"mailto:escalation@newjaisa.com \">escalation@newjaisa.com </a> -->\n      </p>\n      <!--\n        <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;\">\n          <img\n            style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n            alt=\"phone\"\n            src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone-call.png?v=1741077981\"\n\n          ><a style=\"font-size:16px;\" href=\"tel:+91-8088403455\"> +91-8088403455</a>,&nbsp;\n          <a href=\"tel:079-69514111\">079-69514111</a>\n          <p style=\"font-weight:bold;font-style:14px;\">(Low Priority: Subject to availability )</p>\n        </p>\n      -->\n\n      <!--\n        <p\n          onclick=\"window.location.href='https://wa.me/918088403455'\"\n          style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;\"\n        >\n          <img\n            style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n            alt=\"whatsapp\"\n            src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/whatsapp.png?v=1741077981\"\n\n          ><a style=\"font-size:16px; color:#007bff; text-decoration:none; cursor:pointer;\"\n            >Chat with Experts (WhatsApp)</a\n          >\n        </p>\n      -->\n         <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"phone\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone-call.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"tel:+91-8088403455\">+91-8088403455</a>\n      </p>\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;flex-wrap:wrap;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"clock\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/clock.png?v=1741254152\"\n\n        ><a style=\"font-size:16px;\">10 AM - 7 PM (Mon - Sat)</a>\n      </p>\n    </div>\n    <!--\n      <div style=\"cursor:pointer;display:flex;flex-direction:column;justify-content:center;align-items:center;\">\n        <img\n          onclick=\"window.location.href='https://wa.me/+91-8088403455'\"\n          style=\"width:60px !important;height:60px !important;\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Customer_Support.webp?v=1741073124\"\n        >\n        <span style=\"font-size:10px !important;\">Scan for WhatsApp</span>\n        <span style=\"font-size:12px !important;color:#E50047;background-color:#ffe9e9;padding:0 1px;letter-spacing:1.1;\"\n          >Quick Response</span\n        >\n      </div>\n    -->\n  </div>\n  <!--\n    <div class=\"team\">\n      <div class=\"teamText\" style=\"text-align:left;\">\n        <h4>For Escalation</h4>\n\n        <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n          <img\n            style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n            alt=\"email\"\n            src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email_2.png?v=1741077981\"\n          >\n          <a style=\"font-size:16px;\" href=\"mailto:escalation@newjaisa.com\">escalation@newjaisa.com</a>\n        </p>\n      </div>\n    </div>\n  -->\n  <div class=\"team\">\n    <div class=\"teamText\" style=\"text-align:left;\">\n      <h4>Sales</h4>\n\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"email\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email_2.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"mailto:connect@newjaisa.com\">connect@newjaisa.com</a>\n      </p>\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"phone\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone-call.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"tel:+91-9026265699\">+91-9026265699</a>\n      </p>\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"phone\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone-call.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"tel:+91-07969540832\">+91-07969540832</a>\n      </p>\n    </div>\n  </div>\n  <div class=\"team\">\n    <div class=\"teamText\" style=\"text-align:left;\">\n      <h4>Bulk Orders</h4>\n\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"email\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/email_2.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"mailto:business@newjaisa.com\">business@newjaisa.com</a>\n      </p>\n      <p style=\"font-size:16px;margin-top:8px;display:flex;justify-content:flex-start;align-items:center;\">\n        <img\n          style=\"width:18px !important;height:18px !important;margin-right:5px;\"\n          alt=\"phone\"\n          src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone-call.png?v=1741077981\"\n        >\n        <a style=\"font-size:16px;\" href=\"tel:+91-9035009233\"> +91-9035009233</a>\n      </p>\n    </div>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "custom_liquid_AHTx6X",
+    "contact-form",
+    "rich_text_nGaJgY",
+    "custom_liquid_iCaWWt",
+    "rich_text_qVVUX4",
+    "custom_liquid_EbJjmR",
+    "rich_text_VQ4Xeq",
+    "custom_liquid_BUMUMt"
+  ]
+}

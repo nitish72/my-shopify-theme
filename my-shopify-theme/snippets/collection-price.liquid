@@ -1,0 +1,76 @@
+{% liquid
+  assign lowest_available_variant = nil
+
+  for variant in cardProduct.variants
+    if variant.available
+      if lowest_available_variant == nil or variant.price < lowest_available_variant.price
+        assign lowest_available_variant = variant
+      endif
+    endif
+  endfor
+
+  if lowest_available_variant
+    assign price = lowest_available_variant.price
+ 
+  else
+    assign price = cardProduct.price_min
+  endif
+
+  assign compare_at_price = price | times: 3.34
+  assign price_min = price | default: 1899 | money
+  assign money_price = price | money
+%}
+
+
+{% if settings.product_price and price %}
+  <div class="product-price">
+
+    {%- if cardProduct.price_varies -%}
+      <span class="price-item actual-price price-varies">
+        {% assign price_string = 'products.product.price.from_price_html' | t: price: price_min %}
+        {% assign cleaned_price = price_string
+          | slice: 5, price_string.size
+          | replace: '.00', ''
+          | replace: 'Rs.', '₹'
+        %}
+        {{ cleaned_price }}
+      </span>
+    {%- else -%}
+      <span class="price-item actual-price">
+        {{ money_price | replace: '.00', '' | replace: 'Rs.', '₹' }}
+      </span>
+    {%- endif -%}
+
+    {% unless hideComparePrice %}
+      {% if compare_at_price > price %}
+        {%- comment -%}
+        Compare price intentionally hidden
+        {%- endcomment -%}
+      {% endif %}
+
+      <span class="hidden">
+        {{ 'products.product.badges.preorder' | t }}
+      </span>
+
+      <span
+        class="product-unit-price {% unless current_variant.unit_price_measurement %}hidden{% endunless %}"
+        data-unit-price
+      >
+        {{ current_variant.unit_price | money }} /
+        {% if current_variant.unit_price_measurement.reference_value != 1 %}
+          {{ current_variant.unit_price_measurement.reference_value }}
+        {% endif %}
+        {{ current_variant.unit_price_measurement.reference_unit }}
+      </span>
+
+      {% if savePercentoff != false %}
+        {% if settings.show_savings and compare_at_price %}
+          {%- comment -%}
+          Savings logic preserved but hidden
+          {%- endcomment -%}
+        {% endif %}
+      {% endif %}
+    {% endunless %}
+
+  </div>
+{% endif %}

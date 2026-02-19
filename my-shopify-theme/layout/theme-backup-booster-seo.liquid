@@ -1,0 +1,1122 @@
+{% comment %}
+  <!doctype html>
+  <html class="no-js" lang="{{ request.locale.iso_code }}" color-mode="light">
+    <head>
+      <meta charset="utf-8">
+      <meta name="color-scheme" content="dark light">
+      <meta http-equiv="X-UA-Compatible" content="IE=edge">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      <meta name="theme-color" content="">
+      <meta name="robots" content="index,follow">
+      {% render 'meta-tags' %}
+      <link rel="canonical" href="{{ canonical_url }}">
+      <link rel="preconnect" href="https://cdn.shopify.com" crossorigin>
+      {%- if settings.favicon != blank -%}
+        <link
+          rel="icon"
+          type="image/png"
+          href="{{ settings.favicon | image_url: width: 32, height: 32 }}"
+        >
+      {%- endif -%}
+
+      {%- unless settings.header_font.system? and settings.body_font.system? -%}
+        <!-- <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin> -->
+        <link
+          rel="preload"
+          as="font"
+          hreflang="en"
+          href="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Urbanist-VariableFont_wght.woff?v=1721214287"
+          type="font/woff2"
+          crossorigin
+        >
+      {%- endunless -%}
+      <title>
+        {{ page_title }}
+        {%- if current_tags %}
+          &ndash; tagged "{{ current_tags | join: ', ' }}"
+        {%- endif -%}
+        {%- if current_page != 1 %}
+          &ndash; Page {{ current_page -}}
+        {%- endif -%}
+        {%- unless page_title contains shop.name %}
+          &ndash; {{ shop.name -}}
+        {%- endunless -%}
+      </title>
+
+      {% if page_description %}
+        <meta name="description" content="{{ page_description | escape }}">
+      {% endif %}
+
+      {{ content_for_header }}
+
+      {% render 'style-variables' %}
+      {% render 'theme-variables' %}
+      {%- unless settings.type_body_font.system? -%}
+        <!--
+          <link
+            rel="preload"
+            as="font"
+            href="{{ settings.type_body_font | font_url }}"
+            type="font/woff2"
+            crossorigin
+          >
+        -->
+        <link
+          rel="preload"
+          as="font"
+          href="{{ settings.type_header_font | font_url }}"
+          type="font/woff2"
+          crossorigin
+        >
+      {%- endunless -%}
+      {%- unless settings.type_header_font.system? -%}
+        <link
+          rel="preload"
+          as="font"
+          href="{{ settings.type_header_font | font_url }}"
+          type="font/woff2"
+          crossorigin
+        >
+      {%- endunless -%}
+      <style>
+        @font-face { font-family: 'Urbanist'; src:
+        url(https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Urbanist-VariableFont_wght.woff?v=1721214287)
+        format('woff2'); }
+      </style>
+      <script>
+        document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+        if (Shopify.designMode) {
+          document.documentElement.classList.add('shopify-design-mode');
+        }
+      </script>
+      {% render 'editorify' %}
+      <script
+        src="https://sdk.breeze.in/kavach/17.0.2/index.js"
+        type="module"
+        id="breeze-login-script"
+        data-header="NewJaisa"
+        data-privacy="/policies/privacy-policy"
+        data-tnc="/policies/terms-of-service"
+        data-marketing-consent-text="Opt in for important updates on WhatsApp"
+        data-logo="https://newjaisa.com/cdn/shop/files/logo.png?v=1685340950"
+        data-shop-id="01J8J5YD5HX1GS32X3X2ARSY5Q"
+        data-subHeader="Sign In"
+        async
+      ></script>
+      <script
+        type="module"
+        src="https://sdk.breeze.in/electron/198.0.0/index.js"
+        id="breeze-script-tag"
+        data-environment="release"
+        data-platform="shopify"
+        data-enable-external-trackers="true"
+        data-enable-snap-tracker="true"
+        data-enable-ga="true"
+        data-enable-fbp="true"
+        data-emit-tracker-events="true"
+        data-ga4-measurement-id="G-X381V1JVPL"
+        data-ga-version="new"
+        data-merchantid="newjaisa"
+        ghost-mode="false"
+        async
+      ></script>
+      <script>
+        window.addEventListener("breeze-signed-in", (event) => {
+          let eventData = event.detail;
+          let phoneNumber = "91" + eventData.data.phoneNumber;
+          console.log("logging >> ", phoneNumber);
+          smartech('identify', phoneNumber );
+          smartech('dispatch', 'mobile_added', {
+          'mobile': phoneNumber
+          });
+        });
+      </script>
+      <script src="{{ 'breeze-google-ads.js' | asset_url }}" defer="defer"></script>
+      <script>
+        (function () {
+          function getUidAndSid(cookieName) {
+            var cookieName = cookieName || '_sp_';
+            var matcher = new RegExp(cookieName + 'id\\.[a-f0-9]+=([^;]+);?');
+            var match = document.cookie.match(matcher);
+            if (match && match[1]) {
+              var split = match[1].split('.');
+              return {
+                domain_userid: split[0],
+                domain_sessionidx: split[2],
+                domain_sessionid: split[5],
+              };
+            } else {
+              return false;
+            }
+          }
+
+          // Extract values from Snowplow cookie
+          var uidAndSidData = getUidAndSid();
+
+          // Populate cartAttributesData with the extracted values if available
+          window.cartAttributesData = uidAndSidData
+            ? {
+                domain_userid: uidAndSidData.domain_userid || null,
+                domain_sessionid: uidAndSidData.domain_sessionid || null,
+              }
+            : {};
+        })();
+      </script>
+      <script>
+        function clickBreezeButton_productPage(page) {
+          console.log("button clicked >><< 123 123");
+          let productQuantityInput = document.getElementsByClassName("quantity-input product-quantity")[0];
+          let currentProductQuantity = productQuantityInput ? parseInt(productQuantityInput.value, 10) : 0;
+          if (currentProductQuantity <= 4) {
+            let button = document
+              .getElementsByClassName("breeze_button")[0]
+              ?.getElementsByTagName("breeze-button")[0];
+            if (button) {
+              const breezeButtonElement = button.shadowRoot.querySelector("button");
+              breezeButtonElement.click();
+            } else {
+              console.error("Breeze button not found.");
+            }
+          } else {
+            showError("You cannot add more than 4 items of this product.", page);
+          }
+        }
+
+        function clickBreezeButton(place) {
+          console.log("button clicked >><<");
+          let totalItemsInCart = 0;
+          fetch("/cart.js", {
+            method: "GET",
+            headers: {
+              "Content-Type": "application/json",
+            },
+          })
+            .then((response) => {
+              if (!response.ok) {
+                throw new Error("Failed to fetch cart data");
+              }
+              return response.json();
+            })
+            .then((cart) => {
+              cart.items.forEach((item) => {
+                totalItemsInCart += item.quantity;
+              });
+              let productQuantityInput = document.getElementsByClassName("quantity-input product-quantity")[0];
+              let currentProductQuantity = (productQuantityInput && place !== "cart_drawer") ? parseInt(productQuantityInput.value, 10) : 0;
+              console.log("totalItemsInCart >><<", totalItemsInCart, cart);
+              if (totalItemsInCart <= 4) {
+                let button = document
+                  .getElementsByClassName("breeze_button")[0]
+                  ?.getElementsByTagName("breeze-button")[0];
+                if(place === "cart_drawer") {
+                  button = document.getElementsByClassName("cart_drawer-form_breezeButton")[0]?.getElementsByTagName("breeze-button")[0];
+                }
+                const breezeButtonElement = button.shadowRoot.querySelector("button");
+                breezeButtonElement.click();
+              } else {
+                showError("You cannot add more than 4 items to the cart.", place);
+              }
+            })
+            .catch((error) => {
+              console.error("Error fetching cart data:", error);
+            });
+        }
+
+        function showError(message, place) {
+          let breezeButtons;
+          if (place === "cart_drawer") {
+            const cartButtonContainer = document.querySelector(".cart-btn-container");
+            breezeButtons = cartButtonContainer ? [cartButtonContainer] : [];
+          } else {
+            breezeButtons = Array.from(document.getElementsByClassName("breeze_button"));
+          }
+
+          if (breezeButtons.length === 0) {
+            return;
+          }
+
+          for (let button of breezeButtons) {
+            let errorMessage = button.nextElementSibling;
+            if (!errorMessage || errorMessage.id !== "cart-error-message") {
+              errorMessage = document.createElement("div");
+              errorMessage.id = "cart-error-message";
+              errorMessage.style.color = "red";
+              errorMessage.style.marginTop = "10px";
+              errorMessage.style.transition = "opacity 0.5s ease";
+              errorMessage.textContent = message;
+              button.insertAdjacentElement("afterend", errorMessage);
+
+              // Add timeout to remove the message
+              setTimeout(() => {
+                errorMessage.style.opacity = "0"; // Smooth fade-out
+                setTimeout(() => {
+                  errorMessage.remove(); // Remove element after fade-out
+                }, 500); // Match the transition duration
+              }, 3000);
+            } else {
+              errorMessage.textContent = message;
+            }
+          }
+        }
+      </script>
+
+      <!-- payu -->
+      <script defer src="https://jssdk.payu.in/widget/affordability-widget.min.js"></script>
+
+      <!-- Meta Pixel Code -->
+      <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', '584790013572003');
+        fbq('track', 'PageView');
+      </script>
+      <noscript
+        ><img
+          height="1"
+          width="1"
+          style="display:none"
+          src="https://www.facebook.com/tr?id=584790013572003&ev=PageView&noscript=1"
+      ></noscript>
+      <!-- End Meta Pixel Code -->
+
+      <!-- Google Tag Manager Code -->
+
+      <!-- Google tag (gtag.js) -->
+      <script async src="https://www.googletagmanager.com/gtag/js?id=G-X381V1JVPL"></script>
+
+      <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config','G-X381V1JVPL',{ 'groups': 'GA4'});
+      </script>
+
+      <!-- Google Tag Manager -->
+      <script>
+        (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+        new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+        j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+        'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+        })(window,document,'script','dataLayer','GTM-PL4GVD58');
+      </script>
+
+      <!-- End Google Tag Manager -->
+
+      <!-- Google Tag Manager Code End -->
+      <!--
+        Event snippet for Purchase ANS conversion page
+        In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button.
+      -->
+      <script>
+        function gtag_report_conversion(url) {
+          var callback = function () {
+            if (typeof(url) != 'undefined') {
+              window.location = url;
+            }
+          };
+          gtag('event', 'conversion', {
+              'send_to': 'AW-10849848868/9yxDCIerrNYYEKSczrUo',
+              'value': 1.0,
+              'currency': 'INR',
+              'transaction_id': '',
+              'event_callback': callback
+          });
+          return false;
+        }
+      </script>
+      <!--
+        Event snippet for Submit lead form conversion page
+        In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button.
+      -->
+      <script>
+        function gtag_report_conversion(url) {
+          var callback = function () {
+            if (typeof(url) != 'undefined') {
+              window.location = url;
+            }
+          };
+          gtag('event', 'conversion', {
+              'send_to': 'AW-10849848868/lpiJCLe3qNMYEKSczrUo',
+              'event_callback': callback
+          });
+          return false;
+        }
+      </script>
+
+      <!-- Microsoft Clarity Starts -->
+      <script type="text/javascript">
+        (function(c,l,a,r,i,t,y){
+            c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+            t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+            y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+        })(window, document, "clarity", "script", "qo3bpfhh03");
+      </script>
+      <script>
+        window.dataLayer = window.dataLayer || [];
+      </script>
+    </head>
+    <body class="btn-hover-effect-{{ settings.button_hover_effect }}">
+      <a
+        class="unstyled-link skip-to-content-link button focus-inside{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+        href="#MainContent"
+      >
+        {{ 'accessibility.skip_to_text' | t }}
+      </a>
+      <div class="body-wrapper">
+        {% sections 'header-group' %}
+        {% if settings.enable_dl_mode_toggle %}
+          <script>
+            if (localStorage.darkMode == 'true') {
+              document.querySelector('html').setAttribute('color-mode', 'dark');
+              const dlTogglecheckboxes = document.querySelectorAll('[data-dark-toggle]');
+              Array.from(dlTogglecheckboxes).forEach(function(checkbox){
+                checkbox.checked = true;
+              })
+            }
+          </script>
+        {% endif %}
+
+        <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+          {{ content_for_layout }}
+        </main>
+        {% liquid
+          sections 'footer-group'
+          section 'age-verification'
+          section 'newsletter-offer-popup'
+          if settings.quickview
+            section 'product-quick-view'
+          endif
+          section 'compare-products-content'
+          section 'information-drawer'
+          if template != 'cart'
+            render 'cart-drawer'
+          endif
+          render 'scroll-top'
+        %}
+        {% unless settings.atc_alert == 'none' %}
+          <audio id="cartAlert">
+            {% assign tuneURL = settings.atc_alert | append: '.mp3' | asset_url %}
+            <source src="{{ tuneURL }}" type="audio/mpeg">
+          </audio>
+        {% endunless %}
+      </div>
+      {% if template == 'cart' and settings.enable_confetti_effect %}
+        <div class="confetti-container-wrapper">
+          <div class="confetti-container"></div>
+        </div>
+      {% endif %}
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          AOS.init({
+            easing: 'ease',
+            once: true,
+            duration: 1000,
+            offset: 60
+          });
+          setTimeout(function () {
+            if (AOS) {
+              AOS.refresh();
+            }
+          }, 1000);
+          new universalParallax().init({
+            speed:10
+          });
+        })
+      </script>
+
+      <!-- Google tags -->
+
+      <!-- Google Tag Manager (noscript) -->
+      <noscript defer
+        ><iframe
+          src="https://www.googletagmanager.com/ns.html?id=GTM-PL4GVD58"
+          height="0"
+          width="0"
+          style="display:none;visibility:hidden"
+        ></iframe
+      ></noscript>
+
+      <!-- End Google Tag Manager (noscript) -->
+
+      <!-- Google tags end -->
+
+      <!-- +++++++++++++++++++POPIN STARTS+++++++++++++++++++++++ -->
+
+      <script defer>
+        let popIn = document.createElement('script')
+        popIn.setAttribute('src', 'https://widget01.popin.to/js/widget.js')
+        document.body.appendChild(popIn)
+        popIn.onload = () => {
+          popInWidgetInit({
+            token: "11700",
+            mode: 'hidden'
+            });
+        }
+      </script>
+
+      <!-- +++++++++++++++++++POPIN ENDS+++++++++++++++++++++++ -->
+
+      <!-- Popin Button -->
+      <div class="popin-floating-container">
+        <div class="popin-floating-navigation" id="popin-floating-navigation">
+          <a class="popin-floating-action" target="_blank" href="https://newjaisa.com/pages/contact-us-1">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              width="16"
+              height="16"
+              class="size-6"
+            >
+              <path fill-rule="evenodd" d="M1.5 4.5a3 3 0 0 1 3-3h1.372c.86 0 1.61.586 1.819 1.42l1.105 4.423a1.875 1.875 0 0 1-.694 1.955l-1.293.97c-.135.101-.164.249-.126.352a11.285 11.285 0 0 0 6.697 6.697c.103.038.25.009.352-.126l.97-1.293a1.875 1.875 0 0 1 1.955-.694l4.423 1.105c.834.209 1.42.959 1.42 1.82V19.5a3 3 0 0 1-3 3h-2.25C8.552 22.5 1.5 15.448 1.5 6.75V4.5Z" clip-rule="evenodd" />
+            </svg>
+
+            &nbsp;Contact Us
+          </a>
+          <a class="popin-floating-action" target="_blank" href="https://wa.me/919026265699?text=Hi">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path d="M0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4.414a1 1 0 0 0-.707.293L.854 15.146A.5.5 0 0 1 0 14.793zm3.5 1a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h9a.5.5 0 0 0 0-1zm0 2.5a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1z"></path>
+            </svg>
+            &nbsp;Chat With Us
+          </a>
+          <button class="popin-floating-action" onclick="Popin('open')">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+              <path fill-rule="evenodd" d="M0 5a2 2 0 0 1 2-2h7.5a2 2 0 0 1 1.983 1.738l3.11-1.382A1 1 0 0 1 16 4.269v7.462a1 1 0 0 1-1.406.913l-3.111-1.382A2 2 0 0 1 9.5 13H2a2 2 0 0 1-2-2z"/>
+            </svg>
+            &nbsp;Live Demo
+          </button>
+          <button
+            class="popin-floating-action"
+            onclick="window.location.href='https://newjaisa.com/pages/store-newjaisa'"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              class="size-6"
+            >
+              <path d="M5.223 2.25c-.497 0-.974.198-1.325.55l-1.3 1.298A3.75 3.75 0 0 0 7.5 9.75c.627.47 1.406.75 2.25.75.844 0 1.624-.28 2.25-.75.626.47 1.406.75 2.25.75.844 0 1.623-.28 2.25-.75a3.75 3.75 0 0 0 4.902-5.652l-1.3-1.299a1.875 1.875 0 0 0-1.325-.549H5.223Z" /> <path fill-rule="evenodd" d="M3 20.25v-8.755c1.42.674 3.08.673 4.5 0A5.234 5.234 0 0 0 9.75 12c.804 0 1.568-.182 2.25-.506a5.234 5.234 0 0 0 2.25.506c.804 0 1.567-.182 2.25-.506 1.42.674 3.08.675 4.5.001v8.755h.75a.75.75 0 0 1 0 1.5H2.25a.75.75 0 0 1 0-1.5H3Zm3-6a.75.75 0 0 1 .75-.75h3a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-.75.75h-3a.75.75 0 0 1-.75-.75v-3Zm8.25-.75a.75.75 0 0 0-.75.75v5.25c0 .414.336.75.75.75h3a.75.75 0 0 0 .75-.75v-5.25a.75.75 0 0 0-.75-.75h-3Z" clip-rule="evenodd" />
+            </svg>
+            &nbsp;Store Locator
+          </button>
+          <!--
+            <button
+              class="popin-floating-action"
+              onclick="window.location.href='https://newjaisa.com/#loloyal-home'"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                class="size-6"
+              >
+                <path d="M9.375 3a1.875 1.875 0 0 0 0 3.75h1.875v4.5H3.375A1.875 1.875 0 0 1 1.5 9.375v-.75c0-1.036.84-1.875 1.875-1.875h3.193A3.375 3.375 0 0 1 12 2.753a3.375 3.375 0 0 1 5.432 3.997h3.943c1.035 0 1.875.84 1.875 1.875v.75c0 1.036-.84 1.875-1.875 1.875H12.75v-4.5h1.875a1.875 1.875 0 1 0-1.875-1.875V6.75h-1.5V4.875C11.25 3.839 10.41 3 9.375 3ZM11.25 12.75H3v6.75a2.25 2.25 0 0 0 2.25 2.25h6v-9ZM12.75 12.75v9h6.75a2.25 2.25 0 0 0 2.25-2.25v-6.75h-9Z" />
+              </svg>
+
+              &nbsp;Refer & Earn
+            </button>
+          -->
+        </div>
+        <button class="popin-floating-button" id="popin-floating-button">
+          <span>
+            <img
+              class="flip-image"
+              style="width:36px !important;height:36px !important;"
+              src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/video-chat.png?v=1732697803"
+            >
+          </span>
+        </button>
+      </div>
+      <!--
+        <script>
+          document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById('popin-floating-button').addEventListener("click", ()=>{
+              document.getElementById('popin-floating-navigation').classList.toggle("show");
+            });
+          });
+        </script>
+      -->
+      <script>
+        document.addEventListener("DOMContentLoaded", function () {
+          const nav = document.getElementById('popin-floating-navigation');
+          const button = document.getElementById('popin-floating-button');
+
+          // Show the navigation initially
+          nav.classList.add("show");
+
+          // Hide the navigation after 5 seconds
+          setTimeout(() => {
+            nav.classList.remove("show");
+          }, 5000);
+
+          // Toggle on button click
+          button.addEventListener("click", () => {
+            nav.classList.toggle("show");
+          });
+        });
+      </script>
+      <!-- Popin Button Ends -->
+
+      <!-- +++++++++++++++++++AMAZON PRICE STARTS+++++++++++++++++++++++ -->
+      <script>
+         function formatIndianCurrency3(amount) {
+              let num = amount.toString();
+              let lastThree = num.substring(num.length - 3);
+              let otherNumbers = num.substring(0, num.length - 3);
+
+              if (otherNumbers !== '') {
+                  lastThree = ',' + lastThree;
+              }
+
+              // Adding commas to the rest of the string
+              otherNumbers = otherNumbers.replace(/\B(?=(\d{2})+(?!\d))/g, ",");
+
+              return otherNumbers + lastThree;
+        }
+              // Function to update the content in the target div
+              function updateQuickViewAmazonPrice() {
+                     // Get the element matching the selector
+                     var element = document.querySelector('.side-drawer-content .quickview-drawer-content .product-price .price-item');
+                     element.style.border="1px solid black";
+                     if (element) {
+                          // Get the text content of the element
+                          var content = element.textContent;
+                          var numericString = content.replace("Rs. ", "").replace(",", "");
+
+                          // Convert the numeric string to a number
+                          var originalAmount = parseFloat(numericString);
+
+                          // Calculate 2.5% of the original amount
+                          var percentageToAdd = originalAmount * 0.025;
+
+                          // Calculate the new amount after adding 2.5%
+                          var newAmount = Math.round(originalAmount + percentageToAdd);
+                          var formattedAmount = formatIndianCurrency3(newAmount);
+                          var targetDiv = document.querySelector('.quick-amazon-price');
+
+                          if (targetDiv) {
+                               // Update the innerHTML of the target div with the content
+                               targetDiv.innerHTML ="₹ "+ formattedAmount;
+                          }
+                    }
+                 }
+
+        // Function to create and configure the MutationObserver
+        function setupObserver3() {
+                // Select the element to observe
+                var targetNode = document.querySelector('.side-drawer-content .quickview-drawer-content .product-price .price-item');
+
+                if (!targetNode) return;
+                      // Callback function to execute when mutations are observed
+                      var observerCallback = function(mutationsList, observer) {
+                      for (var mutation of mutationsList) {
+                          if (mutation.type === 'childList' || mutation.type === 'characterData') {
+                          // Update content when mutation detected
+                          updateQuickViewAmazonPrice();
+                          break; // Assuming you only need to update once per mutation
+                          }
+                      }
+                    };
+
+                 // Create an observer instance
+                 var observer = new MutationObserver(observerCallback);
+
+                 // Configuration of the observer
+                 var config = { subtree: true, childList: true, characterData: true };
+
+                 // Start observing the target node for configured mutations
+                 observer.observe(targetNode, config);
+
+                 // Initial update
+                  updateQuickViewAmazonPrice();
+              }
+
+                // Run setupObserver function when DOM content is loaded
+                 document.addEventListener('DOMContentLoaded', function() {
+                      setupObserver3();
+                 });
+      </script>
+      <!-- +++++++++++++++++++AMAZON PRICE ENDS+++++++++++++++++++++++ -->
+
+      <script>
+  let slideIndex = 0;
+  function showSlides() {
+      const slides = document.querySelectorAll('.inside-slide');
+      const totalSlides = slides.length;
+      if (slideIndex >= totalSlides) slideIndex = 0;
+      if (slideIndex < 0) slideIndex = totalSlides - 1;
+
+      const slideWidth = slides[0].offsetWidth;
+      document.querySelector('.inside-slides').style.transform = `translateX(${-slideWidth * slideIndex}px)`;
+  }
+
+  function moveSlide(n) {
+      slideIndex += n;
+      showSlides();
+  }
+
+  document.querySelector('.in-prev').addEventListener('click', () => moveSlide(-1));
+  document.querySelector('.in-next').addEventListener('click', () => moveSlide(1));
+
+  // Automatic slide every 3 seconds
+  setInterval(() => moveSlide(1), 3000);
+
+  showSlides(); // Initial call to show the first slide
+      </script>
+
+      <!-- OFFER BANNER JS -->
+      <script>
+          document.addEventListener('DOMContentLoaded', function() {
+          const timerElement = document.querySelector('.countdown-timer-2'); // Ensure this matches your HTML
+          const launchDateStr = timerElement.getAttribute('data-launch-date');
+          const launchDate = new Date(launchDateStr);
+
+          if (isNaN(launchDate.getTime())) {
+            console.error('Invalid launch date:', launchDateStr);
+            return;
+          }
+
+          function updateCountdown() {
+            const now = new Date();
+            const twoDaysBeforeLaunch = new Date(launchDate.getTime() - 2 * 24 * 60 * 60 * 1000);
+
+            if (now >= twoDaysBeforeLaunch) {
+              // Calculate the time remaining
+              const timeDifference = launchDate - now;
+              if (timeDifference <= 0) {
+                // Countdown has ended
+                timerElement.querySelector('.days').textContent = '00';
+                timerElement.querySelector('.hours').textContent = '00';
+                timerElement.querySelector('.minutes').textContent = '00';
+                timerElement.querySelector('.seconds').textContent = '00';
+                return;
+              }
+
+              const days = Math.floor(timeDifference / (1000 * 60 * 60 * 24));
+              const hours = Math.floor((timeDifference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+              const minutes = Math.floor((timeDifference % (1000 * 60 * 60)) / (1000 * 60));
+              const seconds = Math.floor((timeDifference % (1000 * 60)) / 1000);
+
+              timerElement.querySelector('.days').textContent = String(days).padStart(2, '0');
+              timerElement.querySelector('.hours').textContent = String(hours).padStart(2, '0');
+              timerElement.querySelector('.minutes').textContent = String(minutes).padStart(2, '0');
+              timerElement.querySelector('.seconds').textContent = String(seconds).padStart(2, '0');
+            } else {
+              // Countdown not yet started
+              timerElement.querySelector('.days').textContent = '00';
+              timerElement.querySelector('.hours').textContent = '00';
+              timerElement.querySelector('.minutes').textContent = '00';
+              timerElement.querySelector('.seconds').textContent = '00';
+            }
+          }
+
+          // Update countdown every second
+          setInterval(updateCountdown, 1000);
+        });
+      </script>
+
+      <!-- Begin Shopify–payment-cart JavaScript -->
+      <script type="text/javascript">
+        var mid = '4270';
+      </script>
+      <script src="https://checkout-merchant.snapmint.com/js/v1/4270" defer></script>
+      <script src="{{ 'investor-relation.js' | asset_url }}" defer></script>
+      <script src="{{ 'empower-page.js' | asset_url }}" defer></script>
+      <script src="{{ 'common-queries.js' | asset_url }}" defer></script>
+      <script src="{{ 'amazon-price-sticky.js' | asset_url }}" defer></script>
+      <script src="{{ 'amazon-price-block.js' | asset_url }}" defer></script>
+      <script src="{{ 'BB.js' | asset_url }}" defer></script>
+      <!-- <script src="{{ 'NJCare.js' | asset_url }}" defer></script> -->
+      <!-- End Shopify-payment JavaScript -->
+
+      <!-- =======CONTACT PAGE FORM ======== -->
+      <script>
+      document.getElementById('ContactForm').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbylZZGL_aFIs93FlNwX1l5tHbNdzMi6a-1IEra7mHXRPKlhpFDGYq4ocN6lx7N-ok0P/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessage').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessage').innerHTML = `
+          <div class="form-message error">
+            <div class="form-message-title">There was an error with the form submission. Please try again.</div>
+          </div>
+
+        `;
+      });
+    });
+      </script>
+
+      <!-- =======B2B PAGE FORM ======== -->
+      <script>
+      document.getElementById('ContactFormB2B').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formDataB2B = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbz3MU-UcUKkub5tsobzX47LxSHZv5-HBShamAu9lhhmo_viETuli6ytmtmMHBEN7POThQ/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formDataB2B
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageB2B').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageB2B').innerHTML = `
+          <div class="form-message success">
+            <div class="form-message-title">Thankyou. We will get back to you.</div>
+          </div>
+
+        `;
+      });
+    });
+      </script>
+
+      <!-- =======ACCOUNT PAGE GST FORM ======== -->
+      <script>
+    document.getElementById('ContactFormGST').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbyXRQrAukTMAuntAanzQUKdLHuYIJUAbijirj1vedE-aLuz2MsADdDYFbzuMfiEgCrR/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageGST').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageGST').innerHTML = `
+           <div class="form-message success">
+            <div class="form-message-title">Thankyou. We will get back to you.</div>
+          </div>
+
+        `;
+      });
+    });
+      </script>
+      <!-- =======SME PAGE  FORM ======== -->
+      <script>
+    document.getElementById('ContactFormSME').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbzmq5OIfvWZeI0MVEGeB_XXe8XV9cuzDl_TYpxvgFngyHF9U6vlEE3DbqXQdLf1gGJU1w/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageSME').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageSME').innerHTML = `
+           <div class="form-message success">
+            <div class="form-message-title">Thankyou. We will get back to you.</div>
+          </div>
+
+        `;
+      });
+    });
+      </script>
+      <!-- =======INSTITUTE PAGE  FORM ======== -->
+      <script>
+    document.getElementById('ContactFormInstitute').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbyOZlN8DnBPedhg7vteItoxE1-o2_15nMmkxUhlGIUPKfe0gEIQWg7GKbCGh_8x1hKGCw/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageInstitute').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageInstitute').innerHTML = `
+           <div class="form-message success">
+            <div class="form-message-title">Thankyou. We will get back to you.</div>
+          </div>
+
+        `;
+      });
+    });
+      </script>
+      <!-- =======BUSINESS PAGE  FORM ======== -->
+      <script>
+    document.getElementById('ContactFormBusiness').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbw_JSHB9zsn1xQFpWiKM76kIgvRWnKVEowdQTLOm5ZPMEqMYIrmeSQx8iLVkpW9deAEQw/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageBusi').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageBusi').innerHTML = `
+         <div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>
+
+        `;
+      });
+    });
+      </script>
+      <!-- =======CAMPUS AMBASSADOR PROGRAM======== -->
+      <script>
+    document.getElementById('ContactFormAmbassador').addEventListener('submit', function(event) {
+      event.preventDefault();
+
+      var formData = new FormData(this);
+      var url = 'https://script.google.com/macros/s/AKfycbzTJONLuF0vwixi97lE0o0E3dMbDiFD6pCw8LnntNsWEXXFP1yPyvJXSO_CwIN_dJwo/exec';
+
+      fetch(url, {
+        method: 'POST',
+        body: formData
+      })
+      .then(response => response.text())
+      .then(data => {
+        // document.getElementById('formMessage').innerHTML = data;
+        document.getElementById('formMessageBusi').innerHTML = `<div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>`;
+      })
+      .catch(error => {
+        document.getElementById('formMessageBusi').innerHTML = `
+         <div class="form-message success" role="status" tabindex="-1" autofocus>
+          <p class="form-message-title" tabindex="-1">
+           Thankyou. We will get back to you.
+          </p>
+        </div>
+
+        `;
+      });
+    });
+      </script>
+
+      <!-- PINCH ZOOM AFFECT ON MOBILE -->
+      <script>
+  // Select all image containers
+  const imageContainers = document.querySelectorAll('.product-media-popup-slider-item-img');
+
+  imageContainers.forEach((imageContainer) => {
+    const image = imageContainer.querySelector('img');
+
+    let scale = 1;
+    let startDistance = 0;
+    let startScale = 1;
+
+    function getDistance(touches) {
+      const [touch1, touch2] = touches;
+      const dx = touch2.pageX - touch1.pageX;
+      const dy = touch2.pageY - touch1.pageY;
+      return Math.sqrt(dx * dx + dy * dy);
+    }
+
+    imageContainer.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 2) {
+        startDistance = getDistance(e.touches);
+        startScale = scale;
+      }
+    });
+
+    imageContainer.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 2) {
+        e.preventDefault(); // Prevent default scrolling
+
+        const currentDistance = getDistance(e.touches);
+        scale = startScale * (currentDistance / startDistance);
+
+        // Clamp scale to a sensible range
+        scale = Math.max(1, Math.min(scale, 3));
+
+        image.style.transform = `scale(${scale})`;
+      }
+    });
+
+    imageContainer.addEventListener('touchend', (e) => {
+      if (e.touches.length < 2) {
+        startDistance = 0;
+      }
+    });
+  });
+      </script>
+      <!-- ZOOM FEATURE -->
+      <script>
+          document.addEventListener("DOMContentLoaded", function () {
+          const imageContainers2 = document.querySelectorAll('.product-media-popup-slider-item-img');
+
+          imageContainers2.forEach(function (container) {
+            const image = container.querySelector('img');
+
+            image.addEventListener("click", function () {
+              if (this.classList.contains("zoomed")) {
+                // If already zoomed, reset to normal
+                this.classList.remove("zoomed");
+                this.style.transform = "scale(1)";
+                this.style.cursor = "zoom-in";
+                this.parentElement.style.overflow = "hidden";
+              } else {
+                // Zoom the image
+                this.classList.add("zoomed");
+                this.style.transform = "scale(2)"; // Adjust scale as needed
+                this.style.cursor = "grab";
+                this.parentElement.style.overflow = "auto";
+              }
+            });
+
+            // Enable dragging to scroll when zoomed
+            let isDragging = false;
+            let startX, startY, scrollLeft, scrollTop;
+
+            image.addEventListener("mousedown", function (e) {
+              if (!this.classList.contains("zoomed")) return; // Only allow dragging when zoomed
+
+              isDragging = true;
+              startX = e.pageX - this.offsetLeft;
+              startY = e.pageY - this.offsetTop;
+              scrollLeft = this.parentElement.scrollLeft;
+              scrollTop = this.parentElement.scrollTop;
+              this.style.cursor = "grabbing";
+            });
+
+            image.addEventListener("mouseleave", function () {
+              isDragging = false;
+              this.style.cursor = "grab";
+            });
+
+            image.addEventListener("mouseup", function () {
+              isDragging = false;
+              this.style.cursor = "grab";
+            });
+
+            image.addEventListener("mousemove", function (e) {
+              if (!isDragging) return;
+              e.preventDefault();
+              let x = e.pageX - this.offsetLeft;
+              let y = e.pageY - this.offsetTop;
+              let walkX = (x - startX) * 1.5;
+              let walkY = (y - startY) * 1.5;
+              this.parentElement.scrollLeft = scrollLeft - walkX;
+              this.parentElement.scrollTop = scrollTop - walkY;
+            });
+          });
+        });
+      </script>
+      <script>
+          function validateAndCalculate() {
+              let purchaseDate = document.getElementById("purchaseDate").value;
+              let systemPrice = document.getElementById("systemPrice").value;
+              let deviceType = document.getElementById("deviceType").value;
+
+              if (!purchaseDate || !systemPrice || !deviceType) {
+                  alert("Please fill in all required fields before calculating.");
+                  return;
+              }
+
+              calculateBuyback();
+    }
+          function calculateBuyback() {
+              let purchaseDate = new Date(document.getElementById("purchaseDate").value);
+              let systemPrice = parseFloat(document.getElementById("systemPrice").value);
+              let deviceType = document.getElementById("deviceType").value;
+              let today = new Date();
+              let daysElapsed = Math.floor((today - purchaseDate) / (1000 * 60 * 60 * 24));
+              let buybackPercentage = 0;
+              let deductions = 0;
+
+              if (daysElapsed <= 365) {
+                  buybackPercentage = Math.max(50, 100 - (daysElapsed * 0.14));
+              } else if (daysElapsed <= 730) {
+                  buybackPercentage = Math.max(20, 30 - ((daysElapsed - 365) * (10 / 365)));
+              } else if (daysElapsed <= 1095) {
+                  buybackPercentage = Math.max(0, 20 - ((daysElapsed - 730) * (20 / 365)));
+              } else {
+                  buybackPercentage = 0;
+              }
+
+              if (deviceType === "laptop") {
+                  deductions = 1500 + 3000 + 1500 + 700; // Total fixed charges for laptop
+              } else if (deviceType === "desktop") {
+                  deductions = 1000 + 2500 + 2500 + 500; // Total fixed charges for desktop
+              }
+
+              let buybackPrice = (systemPrice * (buybackPercentage / 100)) - deductions;
+              if (buybackPrice < 0) buybackPrice = 0;
+
+              document.getElementById("result").innerHTML = `<span><span style="color:#0D77B6;">Total Days:</span> ${daysElapsed}, <span style="color:#0D77B6;">Buyback Price:</span> ₹${buybackPrice.toFixed(2)}</span>`;
+          }
+      </script>
+      <breeze-login-module></breeze-login-module>
+    </body>
+  </html>
+{% endcomment %}

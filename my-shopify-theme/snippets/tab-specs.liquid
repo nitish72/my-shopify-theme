@@ -1,0 +1,936 @@
+<!-- Tabs Component HTML -->
+<div class="product-tabs-wrapper">
+    <div class="tabs-container">
+        <div class="tabs-wrapper-with-arrows">
+            <button class="tab-arrow tab-arrow-left" id="leftArrow" onclick="navigateLeft()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+            
+            <div class="tabs-scroll-wrapper">
+                <div class="tabs" id="tabsContainer">
+                    <button class="tab visible active" onclick="switchTab(event, 'performance')" data-tab="performance">Performance</button>
+                    <button class="tab visible" onclick="switchTab(event, 'connectivity')" data-tab="connectivity">Connectivity</button>
+                    <button class="tab visible" onclick="switchTab(event, 'build')" data-tab="build">Display</button>
+                    <button class="tab" onclick="switchTab(event, 'software')" data-tab="software">Software</button>
+                    <button class="tab" onclick="switchTab(event, 'battery')" data-tab="battery">More Info</button>
+                </div>
+            </div>
+
+            <button class="tab-arrow tab-arrow-right" id="rightArrow" onclick="navigateRight()">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="tab-content-wrapper" id="tabContentWrapper">
+            <div id="performance" class="tab-content active">
+
+            {% if product.metafields.custom.laptop_ram_type
+              and product.metafields.custom.laptop_ram_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">RAM Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.laptop_ram_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.ram_speed
+              and product.metafields.custom.ram_speed.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">RAM Frequency</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.ram_speed.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.ram_capacity
+              and product.metafields.custom.ram_capacity.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">RAM Size</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.ram_capacity.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.ram_slots
+              and product.metafields.custom.ram_slots.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">RAM Slots</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.ram_slots.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.storage_capacity
+              and product.metafields.custom.storage_capacity.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Storage Capacity</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.storage_capacity.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.storage_length
+              and product.metafields.custom.storage_length.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Storage Length</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.storage_length.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.storage_interface
+              and product.metafields.custom.storage_interface.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Storage Interface</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.storage_interface.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.storage_type
+              and product.metafields.custom.storage_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Storage Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.storage_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.processor_type
+              and product.metafields.custom.processor_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Processor Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.processor_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.gpu_type
+              and product.metafields.custom.gpu_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">GPU Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.gpu_type.value }}
+                </div>
+              </div>
+            {% endif %}
+            </div>
+
+            <div id="connectivity" class="tab-content">
+            {% if product.metafields.custom.bt_type
+              and product.metafields.custom.bt_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Bluetooth Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.bt_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.adapter_pin_type
+              and product.metafields.custom.adapter_pin_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Adapter Pin Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.adapter_pin_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.hdmi
+              and product.metafields.custom.hdmi.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">HDMI</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.hdmi.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.wifi_type
+              and product.metafields.custom.wifi_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Wi-Fi Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.wifi_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.audio_type
+              and product.metafields.custom.audio_type.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Audio Type</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.audio_type.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.sd_card_slot
+              and product.metafields.custom.sd_card_slot.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">SD Card Slot</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.sd_card_slot.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.audio_jack
+              and product.metafields.custom.audio_jack.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Audio Jack</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.audio_jack.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.thunderbolt_type_c
+              and product.metafields.custom.thunderbolt_type_c.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Thunderbolt Type-C</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.thunderbolt_type_c.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.type_c
+              and product.metafields.custom.type_c.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">Type-C</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.type_c.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.vga
+              and product.metafields.custom.vga.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">VGA</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.vga.value }}
+                </div>
+              </div>
+            {% endif %}
+
+            {% if product.metafields.custom.usb
+              and product.metafields.custom.usb.value != blank %}
+              <div class="spec-row">
+                <div class="spec-label">USB</div>
+                <div class="spec-value">
+                  {{ product.metafields.custom.usb.value }}
+                </div>
+              </div>
+            {% endif %}
+            </div>
+
+            <div id="build" class="tab-content">
+              {% if product.metafields.custom.display_size
+                and product.metafields.custom.display_size.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Display Size</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.display_size.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.display_tech
+                and product.metafields.custom.display_tech.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Display Tech</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.display_tech.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.display_bracket
+                and product.metafields.custom.display_bracket.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Display Bracket</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.display_bracket.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.display_pin_location
+                and product.metafields.custom.display_pin_location.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Display Pin Location</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.display_pin_location.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.thickness
+                and product.metafields.custom.thickness.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Thickness</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.thickness.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.resolution
+                and product.metafields.custom.resolution.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Resolution</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.resolution.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.display_pin_type
+                and product.metafields.custom.display_pin_type.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Display Pin Type</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.display_pin_type.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+            </div>
+
+            <div id="software" class="tab-content">
+              {% if product.metafields.custom.os
+                and product.metafields.custom.os.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Operating System</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.os.value }}
+                  </div>
+                </div>
+              {% endif %}
+
+              {% if product.metafields.custom.windows_type
+                and product.metafields.custom.windows_type.value != blank %}
+                <div class="spec-row">
+                  <div class="spec-label">Windows Type</div>
+                  <div class="spec-value">
+                    {{ product.metafields.custom.windows_type.value }}
+                  </div>
+                </div>
+              {% endif %}
+              <div class="spec-row">
+                  <div class="spec-label">BIOS</div>
+                  <div class="spec-value">UEFI Secure Boot</div>
+              </div>   
+            </div>
+
+            <div id="battery" class="tab-content">
+                {% if product.metafields.custom.brand and product.metafields.custom.brand.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Brand</div>
+                    <div class="spec-value">{{ product.metafields.custom.brand.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.model and product.metafields.custom.model.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Model</div>
+                    <div class="spec-value">{{ product.metafields.custom.model.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.wattage_capacity and product.metafields.custom.wattage_capacity.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Wattage Capacity</div>
+                    <div class="spec-value">{{ product.metafields.custom.wattage_capacity.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.upper_button and product.metafields.custom.upper_button.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Upper Button</div>
+                    <div class="spec-value">{{ product.metafields.custom.upper_button.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.touchpad_button and product.metafields.custom.touchpad_button.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Touchpad Button</div>
+                    <div class="spec-value">{{ product.metafields.custom.touchpad_button.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.dvd and product.metafields.custom.dvd.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">DVD</div>
+                    <div class="spec-value">{{ product.metafields.custom.dvd.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.cmos and product.metafields.custom.cmos.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">CMOS</div>
+                    <div class="spec-value">{{ product.metafields.custom.cmos.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.keyboard_backlight and product.metafields.custom.keyboard_backlight.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Keyboard Backlight</div>
+                    <div class="spec-value">{{ product.metafields.custom.keyboard_backlight.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.mesh and product.metafields.custom.mesh.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Mesh</div>
+                    <div class="spec-value">{{ product.metafields.custom.mesh.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.l_r_bracket_status and product.metafields.custom.l_r_bracket_status.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">L R Bracket Status</div>
+                    <div class="spec-value">{{ product.metafields.custom.l_r_bracket_status.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.trackball_status and product.metafields.custom.trackball_status.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Trackball Status</div>
+                    <div class="spec-value">{{ product.metafields.custom.trackball_status.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.chassis_type_s and product.metafields.custom.chassis_type_s.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Chassis Type S</div>
+                    <div class="spec-value">{{ product.metafields.custom.chassis_type_s.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.privacy_type and product.metafields.custom.privacy_type.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Privacy Type</div>
+                    <div class="spec-value">{{ product.metafields.custom.privacy_type.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.sensor and product.metafields.custom.sensor.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Sensor</div>
+                    <div class="spec-value">{{ product.metafields.custom.sensor.value }}</div>
+                  </div>
+                {% endif %}
+
+                {% if product.metafields.custom.security_type and product.metafields.custom.security_type.value != blank %}
+                  <div class="spec-row">
+                    <div class="spec-label">Security Type</div>
+                    <div class="spec-value">{{ product.metafields.custom.security_type.value }}</div>
+                  </div>
+                {% endif %}
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+(function() {
+    const allTabs = ['performance', 'connectivity', 'build', 'software', 'battery'];
+    let startIndex = 0;
+    const maxVisible = 3;
+    let currentActiveTabIndex = 0;
+
+    // Touch/Swipe variables
+    let touchStartX = 0;
+    let touchEndX = 0;
+    const swipeThreshold = 50;
+
+    function updateArrowColors() {
+        const leftArrow = document.getElementById('leftArrow');
+        const rightArrow = document.getElementById('rightArrow');
+        
+        // Check which tabs are currently visible
+        const visibleTabs = allTabs.slice(startIndex, startIndex + maxVisible);
+        
+        // Performance is visible if it's in the visible tabs array
+        const isPerformanceVisible = visibleTabs.includes('performance');
+        
+        // More Info is visible if it's in the visible tabs array
+        const isMoreInfoVisible = visibleTabs.includes('battery');
+        
+        if (isPerformanceVisible && isMoreInfoVisible) {
+            // Both ends visible (shouldn't happen with maxVisible=3)
+            leftArrow.style.display = 'none';
+            rightArrow.style.display = 'none';
+        } else if (isMoreInfoVisible) {
+            // At the end (More Info visible) - show only LEFT arrow
+            leftArrow.style.display = 'flex';
+            rightArrow.style.display = 'none';
+            leftArrow.classList.add('active');
+            leftArrow.classList.remove('inactive');
+        } else if (isPerformanceVisible) {
+            // At the start (Performance visible) - show only RIGHT arrow
+            leftArrow.style.display = 'none';
+            rightArrow.style.display = 'flex';
+            rightArrow.classList.add('active');
+            rightArrow.classList.remove('inactive');
+        } else {
+            // In the middle (neither Performance nor More Info visible)
+            // This shouldn't happen often, but keep showing right arrow as default
+            leftArrow.style.display = 'none';
+            rightArrow.style.display = 'flex';
+            rightArrow.classList.add('active');
+            rightArrow.classList.remove('inactive');
+        }
+    }
+
+    function updateVisibleTabs() {
+        const tabs = document.querySelectorAll('.tab');
+        const visibleTabs = allTabs.slice(startIndex, startIndex + maxVisible);
+        
+        tabs.forEach(tab => {
+            const tabName = tab.getAttribute('data-tab');
+            if (visibleTabs.includes(tabName)) {
+                tab.classList.add('visible');
+            } else {
+                tab.classList.remove('visible');
+            }
+        });
+        
+        updateArrowColors();
+    }
+
+    function activateTab(tabName) {
+        const tabContents = document.querySelectorAll('.tab-content');
+        tabContents.forEach(content => {
+            content.classList.remove('active');
+        });
+
+        const tabs = document.querySelectorAll('.tab');
+        tabs.forEach(tab => {
+            tab.classList.remove('active');
+        });
+
+        document.getElementById(tabName).classList.add('active');
+        
+        const activeTabButton = document.querySelector(`[data-tab="${tabName}"]`);
+        if (activeTabButton) {
+            activeTabButton.classList.add('active');
+        }
+
+        currentActiveTabIndex = allTabs.indexOf(tabName);
+    }
+
+    window.navigateLeft = function() {
+        // Move to previous tab (one step back)
+        if (currentActiveTabIndex > 0) {
+            const prevTabName = allTabs[currentActiveTabIndex - 1];
+            
+            // Adjust window to show the previous tab
+            const prevTabIndex = currentActiveTabIndex - 1;
+            if (prevTabIndex < startIndex) {
+                // Need to slide window left
+                startIndex = Math.max(0, prevTabIndex);
+            }
+            
+            updateVisibleTabs();
+            activateTab(prevTabName);
+        }
+    }
+
+    window.navigateRight = function() {
+        // Move to next tab (one step forward)
+        if (currentActiveTabIndex < allTabs.length - 1) {
+            const nextTabName = allTabs[currentActiveTabIndex + 1];
+            
+            // Adjust window to show the next tab
+            const nextTabIndex = currentActiveTabIndex + 1;
+            if (nextTabIndex >= startIndex + maxVisible) {
+                // Need to slide window right
+                startIndex = Math.min(allTabs.length - maxVisible, nextTabIndex - maxVisible + 1);
+            }
+            
+            updateVisibleTabs();
+            activateTab(nextTabName);
+        }
+    }
+
+    window.switchTab = function(event, tabName) {
+        const clickedIndex = allTabs.indexOf(tabName);
+        const currentVisibleTabs = allTabs.slice(startIndex, startIndex + maxVisible);
+        const positionInWindow = currentVisibleTabs.indexOf(tabName);
+
+        // If trying to activate a tab that's not currently visible, adjust the window
+        if (!currentVisibleTabs.includes(tabName)) {
+            // Calculate the best startIndex to show the clicked tab
+            if (clickedIndex < startIndex) {
+                // Tab is to the left of current window
+                startIndex = clickedIndex;
+            } else {
+                // Tab is to the right of current window - show it as the last visible tab
+                startIndex = Math.max(0, clickedIndex - maxVisible + 1);
+            }
+        } else {
+            // Tab is already visible, use normal sliding logic
+            if (positionInWindow === maxVisible - 1 && clickedIndex < allTabs.length - 1) {
+                startIndex++;
+            }
+            else if (positionInWindow === 0 && startIndex > 0) {
+                startIndex--;
+            }
+        }
+
+        updateVisibleTabs();
+        activateTab(tabName);
+    }
+
+    function handleSwipeRight() {
+        if (currentActiveTabIndex > 0) {
+            const prevTabName = allTabs[currentActiveTabIndex - 1];
+            
+            if (currentActiveTabIndex - 1 < startIndex) {
+                startIndex = Math.max(0, startIndex - 1);
+            }
+            
+            updateVisibleTabs();
+            activateTab(prevTabName);
+        }
+    }
+
+    function handleSwipeLeft() {
+        if (currentActiveTabIndex < allTabs.length - 1) {
+            const nextTabName = allTabs[currentActiveTabIndex + 1];
+            
+            if (currentActiveTabIndex + 1 >= startIndex + maxVisible) {
+                startIndex = Math.min(allTabs.length - maxVisible, startIndex + 1);
+            }
+            
+            updateVisibleTabs();
+            activateTab(nextTabName);
+        }
+    }
+
+    const contentWrapper = document.getElementById('tabContentWrapper');
+    
+    contentWrapper.addEventListener('touchstart', function(e) {
+        touchStartX = e.changedTouches[0].screenX;
+    }, false);
+
+    contentWrapper.addEventListener('touchend', function(e) {
+        touchEndX = e.changedTouches[0].screenX;
+        handleSwipe();
+    }, false);
+
+    let isDragging = false;
+    let dragStartX = 0;
+
+    contentWrapper.addEventListener('mousedown', function(e) {
+        isDragging = true;
+        dragStartX = e.screenX;
+    });
+
+    contentWrapper.addEventListener('mouseup', function(e) {
+        if (isDragging) {
+            isDragging = false;
+            const dragEndX = e.screenX;
+            const dragDiff = dragEndX - dragStartX;
+            
+            if (Math.abs(dragDiff) > swipeThreshold) {
+                if (dragDiff > 0) {
+                    handleSwipeRight();
+                } else {
+                    handleSwipeLeft();
+                }
+            }
+        }
+    });
+
+    contentWrapper.addEventListener('mouseleave', function() {
+        isDragging = false;
+    });
+
+    function handleSwipe() {
+        const swipeDistance = touchEndX - touchStartX;
+        
+        if (Math.abs(swipeDistance) > swipeThreshold) {
+            if (swipeDistance > 0) {
+                handleSwipeRight();
+            } else {
+                handleSwipeLeft();
+            }
+        }
+    }
+
+    updateVisibleTabs();
+})();
+
+document.addEventListener("DOMContentLoaded", function () {
+  if (window.innerWidth > 768) return;
+
+  const target = document.querySelector(".product-tabs-wrapper");
+  if (!target) return;
+
+  let hasShaken = false;
+
+  const observer = new IntersectionObserver(
+    function (entries) {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !hasShaken) {
+          target.classList.add("shake");
+          hasShaken = true;
+
+          setTimeout(() => {
+            target.classList.remove("shake");
+          }, 1200);
+        }
+      });
+    },
+    { threshold: 0.4 }
+  );
+
+  observer.observe(target);
+});
+</script>
+<style>
+/* ============================= */
+/* HIDE PRODUCT TABS ON DESKTOP */
+/* ============================= */
+.product-tabs-wrapper {
+    display: none;
+}
+
+@keyframes mobileShake {
+  0% { transform: translateX(0); }
+  10% { transform: translateX(-6px); }
+  20% { transform: translateX(6px); }
+  30% { transform: translateX(-6px); }
+  40% { transform: translateX(6px); }
+  50% { transform: translateX(-4px); }
+  60% { transform: translateX(4px); }
+  70% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+  90% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+/* ============================= */
+/* SHOW PRODUCT TABS ON MOBILE */
+/* ============================= */
+@media screen and (max-width: 768px) {
+    .product-tabs-wrapper.shake {
+        animation: mobileShake 1.1s ease-in-out;
+    }
+    .product-tabs-wrapper {
+        display: block;
+    }
+}
+
+/* Section spacing */
+#shopify-section-{{ section.id }}{
+  --padding-top: {{ section.settings.top_space_desktop}}px;
+  --padding-bottom: {{ section.settings.bottom_space_desktop}}px;
+}
+
+@media only screen and (max-width:767px) {
+  #shopify-section-{{ section.id }}{
+    --padding-top: {{ section.settings.top_space_mobile }}px !important;
+    --padding-bottom: {{ section.settings.bottom_space_mobile}}px !important;
+  }
+}
+
+/* ============================= */
+/* PRODUCT TABS COMPONENT STYLES */
+/* ============================= */
+
+.product-tabs-wrapper * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.product-tabs-wrapper {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+.tabs-container {
+    max-width: 100%;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tabs-wrapper-with-arrows {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    border-bottom: 2px solid #e0e0e0;
+    background: white;
+    position: relative;
+}
+
+.tab-arrow {
+    flex-shrink: 0;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: none;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    position: relative;
+    z-index: 10;
+}
+
+.tab-arrow-left {
+    margin-left: 8px;
+}
+
+.tab-arrow-right {
+    margin-right: 8px;
+}
+
+.tab-arrow.active {
+    background: #ff5722;
+    color: white;
+}
+
+.tab-arrow.inactive {
+    background: white;
+    color: #ff5722;
+}
+
+.tab-arrow:active {
+    transform: scale(0.95);
+}
+
+.tabs-scroll-wrapper {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.tabs {
+    display: flex;
+    background: white;
+    overflow: visible;
+    position: relative;
+}
+
+.tab {
+    flex-shrink: 0;
+    min-width: 110px;
+    padding: 15px 12px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    background: white;
+    border: none;
+    cursor: pointer;
+    position: relative;
+    white-space: nowrap;
+    transition: color 0.3s;
+    display: none;
+}
+
+.tab.visible {
+    display: block;
+}
+
+.tab.active {
+    color: #ff5722;
+    font-weight: 600;
+}
+
+.tab.active::after {
+    content: '';
+    position: absolute;
+    bottom: -2px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #ff5722;
+}
+
+.tab-content-wrapper {
+    position: relative;
+    touch-action: pan-y;
+    user-select: none;
+    cursor: grab;
+}
+
+.tab-content-wrapper:active {
+    cursor: grabbing;
+}
+
+.tab-content {
+    display: none !important;
+    padding: 0px 17px;
+    background: white;
+}
+
+.tab-content.active {
+    display: block !important;
+    animation: fadeIn 0.3s;
+}
+
+@keyframes fadeIn {
+    from { 
+        opacity: 0; 
+        transform: translateY(10px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.spec-row:last-child {
+    border-bottom: none;
+}
+
+.spec-label {
+    color: #666;
+    font-size: 14px;
+    flex: 1;
+    text-align: left;
+}
+
+.spec-value {
+    color: #333;
+    font-size: 14px;
+    font-weight: 500;
+    flex: 1;
+    text-align: left;
+}
+</style>

@@ -1,0 +1,431 @@
+{{ 'account.css' | asset_url | stylesheet_tag }}
+<div
+  class="scheme-{{ section.settings.color_scheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding"
+  style="background-color:#F8F9FD;"
+>
+  <div class="container-sm" style="width:95%;">
+    <div class="account-header" style="display:flex;flex-direction:column;align-items:center;justify-content:center;">
+      <!-- bread crumb -->
+      <div style="display:flex;gap:10px;justify-content:center;align-items:center;">
+        <a href="{{ routes.root_url }}" title="{{ shop.name }}" class="unstyled-link breadcrumb-link">
+          {{ 'general.home' | t }}
+        </a>
+        <span>/</span>
+        <a href="https://newjaisa.com/account" class="breadcrumb-link breadcrumb-text">Account</a>
+        <span>/</span>
+        <span class="breadcrumb-link breadcrumb-text">Order</span>
+      </div>
+
+      <!-- <span>Hello</span> -->
+      <h1 class="h2" style="margin-top:20px;color:#0D77B6;">My Order</h1>
+    </div>
+    <div class="row" style="background-color:white;padding:20px;border-radius:8px;">
+      <div class="col-lg-3 col-md-3">
+        {% render 'account-sidebar' %}
+      </div>
+      <div class="col-lg-9 col-md-9">
+        <div class="account-content order-details">
+          <div class="order-header">
+            <div class="order-header-detail">
+              <h3 class="order-header-heading">{{ 'Order Summary' }}</h3>
+              <h6 class="h6 order-detail-heading">{{ 'customer.order.title' | t: name: order.name }}</h6>
+              {%- assign order_date = order.created_at | time_tag: format: 'date_at_time' -%}
+              <p class="order-detail-desc">({{ 'customer.order.date_html' | t: date: order_date }})</p>
+              {%- if order.cancelled -%}
+                {%- assign cancelled_at = order.cancelled_at | time_tag: format: 'date_at_time' -%}
+                <p>{{ 'customer.order.cancelled_html' | t: date: cancelled_at }}</p>
+                <p>{{ 'customer.order.cancelled_reason' | t: reason: order.cancel_reason_label }}</p>
+              {%- endif -%}
+            </div>
+          </div>
+          <div class="product-history-box order-table">
+            {% for line_item in order.line_items %}
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <div class="order-product-info-wrapper" style="margin-bottom:10px;">
+                  {% if line_item.image != blank %}
+                    <a href="{{ line_item.product.url }}" class="small-product-img">
+                      <div
+                        class="media"
+                        style="--imageRatio:{{ 1 | divided_by: line_item.image.aspect_ratio | times: 100 }}%"
+                      >
+                        <img
+                          src="{{ line_item.image | image_url: width: 100 }}"
+                          width="100"
+                          height="auto"
+                          alt="{{ line_item.title | strip_html }}"
+                          loading="lazy"
+                        >
+                      </div>
+                    </a>
+                  {% endif %}
+                  <div class="order-product-detail">
+                    <a href="{{ line_item.product.url }}" class="product-title {{ settings.font_type }}-font">
+                      {{- line_item.title | strip_html -}}
+                    </a>
+                    {%- unless line_item.product.has_only_default_variant -%}
+                      <p class="product-variant-title text-small">{{ line_item.variant.title }}</p>
+                      <p class="product-variant-title text-small">
+                        <span class="text-small">Quantity : </span>{{ line_item.quantity }}
+                      </p>
+                    {%- endunless -%}
+                    {%- if line_item.selling_plan_allocation != null -%}
+                      <p class="product-variant-title text-small">
+                        {{ line_item.selling_plan_allocation.selling_plan.name }}
+                      </p>
+                    {%- endif -%}
+                    {%- if line_item.line_level_discount_allocations != blank -%}
+                      <div class="order-discount">
+                        {%- for discount_allocation in line_item.line_level_discount_allocations -%}
+                          <p>
+                            {{- discount_allocation.discount_application.title }} (<span
+                              >-{{ discount_allocation.amount | money -}}</span
+                            >)
+                          </p>
+                        {%- endfor -%}
+                      </div>
+                    {%- endif -%}
+                  </div>
+                </div>
+
+                <div
+                  class="product-price"
+                  style="display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-end;margin-right:0px;"
+                >
+                  {%- if line_item.original_price != line_item.final_price -%}
+                    <span style="color:black !important;font-size:12px !important;margin-right:0px;" class="hidden">
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- 'products.product.price.regular_price' | t -}}
+                    </span>
+                    <span
+                      style="color:black !important;font-size:12px !important;margin-right:0px;"
+                      class="price-item actual-price "
+                    >
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- line_item.final_price | money -}}
+                    </span>
+                    <span style="color:black !important;font-size:12px !important;margin-right:0px;" class="hidden">
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- 'products.product.price.sale_price' | t -}}
+                    </span>
+                    <span
+                      style="color:black !important;font-size:12px !important;margin-right:0px;"
+                      class="compare-price"
+                    >
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- line_item.original_price | money -}}
+                    </span>
+                  {%- else -%}
+                    <span style="color:black !important;font-size:12px !important;margin-right:0px;" class="hidden">
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- 'products.product.price.regular_price' | t -}}
+                    </span>
+                    <span
+                      style="color:black !important;font-size:12px !important;margin-right:0px;"
+                      class="price-item actual-price"
+                    >
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- line_item.original_price | money -}}
+                    </span>
+                  {%- endif -%}
+                  {%- if line_item.variant.available and line_item.unit_price_measurement -%}
+                    {%- capture unit_price_separator -%}
+                                 /
+                              {%- endcapture -%}
+                    {%- capture unit_price_base_unit -%}
+                                {%- if line_item.unit_price_measurement.reference_value != 1 -%}
+                                  {{- line_item.unit_price_measurement.reference_value -}}
+                                {%- endif -%}
+                                {{ line_item.unit_price_measurement.reference_unit }}
+                              {%- endcapture -%}
+                    <span
+                      style="color:black !important;font-size:12px !important;margin-right:0px;"
+                      class="product-unit-price"
+                      data-unit-price
+                    >
+                      {{ line_item.quantity }}&nbsp;x&nbsp;
+                      {{- line_item.unit_price | money }}
+                      {{ unit_price_separator }}
+                      {{- unit_price_base_unit -}}
+                    </span>
+                  {%- endif -%}
+                  <!--  -->
+                  {%- if line_item.original_line_price != line_item.final_line_price -%}
+                    <span style="color:black !important;font-size:12px !important;" class="hidden">
+                      {{- 'products.product.price.regular_price' | t -}}
+                    </span>
+                    <span style="color:black !important;font-size:12px !important;" class="price-item actual-price">
+                      {{- line_item.original_line_price | money -}}
+                    </span>
+                    <span style="color:black !important;font-size:12px !important;" class="hidden">
+                      {{- 'products.product.price.sale_price' | t -}}
+                    </span>
+                    <span style="color:black !important;font-size:12px !important;" class="compare-price">
+                      {{- line_item.final_line_price | money -}}
+                    </span>
+                  {%- else -%}
+                    <span style="color:black !important;font-size:12px !important;" class="price-item actual-price">
+                      {{- line_item.original_line_price | money -}}
+                    </span>
+                  {%- endif -%}
+                </div>
+              </div>
+            {% endfor %}
+            <hr style="color:#353332;margin-top:25px;">
+            <div class="order-total-prize-wrapper">
+              <div class="account-price-total-box">
+                <p class="order-subtotal-text">{{ 'customer.order.subtotal' | t }}</p>
+                <p style="color:black !important;">{{ order.line_items_subtotal_price | money }}</p>
+              </div>
+              {%- for discount_application in order.cart_level_discount_applications -%}
+                <div class="account-price-total-box">
+                  <p class="order-discount-text">
+                    {{ 'customer.order.discount' | t }}
+                    <span style="color:black !important;"
+                      >(
+                      {{- discount_application.title -}}
+                      )</span
+                    >
+                  </p>
+                  <p>-{{ discount_application.total_allocated_amount | money }}</p>
+                </div>
+              {% endfor %}
+              {%- for shipping_method in order.shipping_methods -%}
+                <div class="account-price-total-box">
+                  <p class="order-shipping-text">
+                    {{ 'customer.order.shipping' | t }}
+                    <span id="chheck-n">({{ shipping_method.title }})</span>
+                    <!-- <span>({{ checkout.shipping_line.title }})</span> -->
+                    <!-- <span>({{ checkout.shipping_line.price | money }})</span> -->
+                  </p>
+                  <p>{{ shipping_method.price | money }}</p>
+                </div>
+              {% endfor %}
+              {%- for tax_line in order.tax_lines -%}
+                <div class="account-price-total-box">
+                  <p class="order-tax-text">
+                    {{ 'customer.order.tax' | t }}
+                    <span
+                      >({{ tax_line.title }}
+                      {{ tax_line.rate | times: 100 }}%)</span
+                    >
+                  </p>
+                  <p>{{ order.tax_price | money }}</p>
+                </div>
+              {% endfor %}
+              {%- if order.total_duties -%}
+                <div class="account-price-total-box">
+                  <p class="order-duties-text">
+                    {{ 'customer.order.total_duties' | t }}
+                  </p>
+                  <p>{{ order.total_duties | money }}</p>
+                </div>
+              {%- endif -%}
+              {%- if order.total_refunded_amount > 0 -%}
+                <div class="account-price-total-box">
+                  <p class="order-duties-text">
+                    {{ 'customer.order.total_refunded' | t }}
+                  </p>
+                  <p>-{{ order.total_refunded_amount | money_with_currency }}</p>
+                </div>
+              {%- endif -%}
+              <div class="account-price-total-box">
+                <p>{{ 'customer.order.total' | t }} :</p>
+                <h6>{{ order.total_net_amount | money }}</h6>
+              </div>
+            </div>
+            <div class="order-footer-box">
+              <a
+                class="button med-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+                href="{{ routes.account_url }}"
+              >
+                <span>{{ 'general.back_to_order' | t }}</span>
+              </a>
+            </div>
+            <!-- GCR Opt-in Module Code -->
+            <!--
+              <script src="https://apis.google.com/js/platform.js?onload=renderOptIn" async defer></script>
+              <script>
+                window.renderOptIn = function() {
+                  window.gapi.load('surveyoptin', function() {
+                    window.gapi.surveyoptin.render({
+
+
+                      "merchant_id": "543966696",
+                      "order_id": "{{ order.id }}",
+                      "email": "{{ order.email }}",
+                      "delivery_country": "{{ order.shipping_address.country_code }}",
+                      "estimated_delivery_date": "{{ order.created_at | date: '%Y-%m-%d' }}",
+
+                      "opt_in_style": "CENTER_DIALOG"
+                    });
+                  });
+                }
+              </script>
+            -->
+
+            <!-- End GCR Opt-in Module Code -->
+          </div>
+          <div class="adderess-wrapper">
+            <div class="address-box">
+              <div class="address-box-inner" style="background-color:#F8F9FD;">
+                <div class="address-box-content">
+                  <h6 class="address-title h6">{{ 'customer.order.shipping_address' | t }}</h6>
+                  <div class="address-text">
+                    <p>{{ order.shipping_address | format_address }}</p>
+                  </div>
+                </div>
+                <div class="payment-status-box text-small">
+                  <p class="payment-status-text" style="background-color:#0D77B6;">
+                    {{ 'customer.order.payment_status' | t }}: <span>{{ order.financial_status_label }}</span>
+                  </p>
+                </div>
+              </div>
+              <div class="address-box-inner" style="background-color:#F8F9FD;">
+                <div class="address-box-content">
+                  <h6 class="address-title h6">{{ 'customer.order.billing_address' | t }}</h6>
+                  <div class="address-text">
+                    <p>{{ order.billing_address | format_address }}</p>
+                  </div>
+                </div>
+                <div class="payment-status-box text-small">
+                  <p class="payment-status-text" style="background-color:#0D77B6;">
+                    {{ 'customer.order.fulfillment_status' | t }}:
+                    <span class="unfulfilled-text"> {{ order.fulfillment_status_label }}</span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<style>
+  #shopify-section-{{ section.id }}{
+       --padding-top: {{ section.settings.top_space_desktop}}px;
+       --padding-bottom: {{ section.settings.bottom_space_desktop}}px;
+     }
+     @media only screen and (max-width:767px) {
+       #shopify-section-{{ section.id }}{
+         --padding-top: {{ section.settings.top_space_mobile }}px !important;
+         --padding-bottom: {{ section.settings.bottom_space_mobile }}px !important;
+       }
+     }
+</style>
+
+<style>
+  .order-table th{
+    background-color: #d4edda!important;
+  }
+</style>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const dashboard = document.getElementById("dashboard-section");
+    const orders = document.getElementById("orders-section");
+    const links = document.querySelectorAll(".accLink");
+
+    const currentPath = window.location.pathname;
+
+    const shouldRedirect =
+      currentPath === "{{ routes.account_url }}" ||
+      currentPath.includes("/orders/");
+
+    document.getElementById("dashboard-btn").addEventListener("click", function () {
+      if (shouldRedirect) {
+        window.location.href = "{{ routes.account_url }}";
+        return;
+      }
+      dashboard.style.display = "block";
+      orders.style.display = "none";
+      setActive(this);
+    });
+
+    document.getElementById("orders-btn").addEventListener("click", function () {
+      if (shouldRedirect) {
+        window.location.href = "{{ routes.account_url }}";
+        return;
+      }
+      dashboard.style.display = "none";
+      orders.style.display = "block";
+      setActive(this);
+    });
+
+    function setActive(activeEl) {
+      links.forEach((link) => link.classList.remove("active"));
+      activeEl.classList.add("active");
+    }
+
+    // Show dashboard by default (only if not redirected)
+    if (!shouldRedirect) {
+      dashboard.style.display = "block";
+      orders.style.display = "none";
+    }
+  });
+</script>
+
+{% schema %}
+{
+  "name": "t:sections.order.name",
+  "class": "main-order-section",
+  "tag": "section",
+  "settings": [
+    {
+      "type": "header",
+      "content": "t:global.general_labels.colors"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "default": "primary",
+      "label": "t:global.color_scheme.label"
+    },
+    {
+      "type": "checkbox",
+      "id": "enable_gradient",
+      "label": "t:global.general_labels.gradient",
+      "default": false
+    },
+    {
+      "type": "header",
+      "content": "t:global.section_padding.label"
+    },
+    {
+      "type": "range",
+      "id": "top_space_desktop",
+      "label": "t:global.section_padding.options.top_space_desktop.label",
+      "default": 70,
+      "min": 0,
+      "max": 150,
+      "step": 5
+    },
+    {
+      "type": "range",
+      "id": "bottom_space_desktop",
+      "label": "t:global.section_padding.options.bottom_space_desktop.label",
+      "default": 70,
+      "min": 0,
+      "max": 150,
+      "step": 5
+    },
+    {
+      "type": "range",
+      "id": "top_space_mobile",
+      "label": "t:global.section_padding.options.top_space_mobile.label",
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    },
+    {
+      "type": "range",
+      "id": "bottom_space_mobile",
+      "label": "t:global.section_padding.options.bottom_space_mobile.label",
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 5
+    }
+  ]
+}
+{% endschema %}

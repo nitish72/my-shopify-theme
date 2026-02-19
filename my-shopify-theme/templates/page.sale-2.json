@@ -1,0 +1,790 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_EDnmm4": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_VNzdLz": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/finalized_website_banners_web_mob-02-01.jpg",
+            "image_mobile": "shopify://shop_images/finalized_website_banners_web_mob-02-02_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_VNzdLz"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "products_collage_Qybmct": {
+      "type": "products-collage",
+      "disabled": true,
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_7.png?v=1740482177\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "hide_mob_icons": false,
+        "product_list": [
+          "lenovo-thinkpad-laptop-e40-intel-i3-4th-gen-14-hd-win-10-pro-refurbished",
+          "lenovo-thinkpad-laptop-x260-intel-i5-6th-gen-12-5-hd-win-10-pro-refurbished"
+        ],
+        "heading": "Laptops That  Won't  Empty Your Wallet",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "btn_text": "Button label",
+        "btn_link": "",
+        "button_as_link": false,
+        "button_size": "large",
+        "button_alignment": "center",
+        "main_image": "shopify://shop_images/1_00038c70-aa19-4e70-b54e-659fc8f5ca81.jpg",
+        "text_alignment": "text-left",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "collection_carousel_YLQK9M": {
+      "type": "collection-carousel",
+      "blocks": {
+        "collection_effJJh": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-refurbished-laptops-online-in-india",
+            "image": "shopify://shop_images/2_ddad669a-6750-4eb8-88e6-1d05838ef5ce.svg",
+            "collection_heading": "Laptops",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_hNMEq3": {
+          "type": "collection",
+          "settings": {
+            "collection": "buy-high-quality-refurbished-desktops",
+            "image": "shopify://shop_images/lenovo-desktops-8-gb-256-gb-ssd-free-1-year-lenovo-s510-desktop-computer-tower-pc-intel-i3-6th-gen-win-10-pro-refurbished-36865436942518.png",
+            "collection_heading": "Desktops",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_jkt3qn": {
+          "type": "collection",
+          "settings": {
+            "collection": "mini-pc",
+            "image": "shopify://shop_images/hp-desktops-8-gb-256-gb-ssd-free-1-year-refurbished-hp-t520-high-performance-mini-pc-amd-gx-212jc-windows-10-pro-ms-office-35783842594998.jpg",
+            "collection_heading": "Mini PCs",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_bRwaGc": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-chromebooks",
+            "image": "shopify://shop_images/1_e7a1d65b-a9f1-4ca5-923c-55f7140d910b.jpg",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_cWD8EB": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-all-in-one-desktops-set",
+            "collection_heading": "All in One Set",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_kPEabc": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessories",
+            "image": "shopify://shop_images/MOUSE.png",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_effJJh",
+        "collection_hNMEq3",
+        "collection_jkt3qn",
+        "collection_bRwaGc",
+        "collection_cWD8EB",
+        "collection_kPEabc"
+      ],
+      "custom_css": [
+        ".scheme-scheme-37dee81f-ba80-4606-b23c-0c2a4d339b8d {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}",
+        "h1,a {color: black;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "carousel_type": "grid",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "Shop by Amazing Collection",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-center",
+        "enable_border": true,
+        "shape": "rounded",
+        "customshapes": "shape8",
+        "image_fit": "cover",
+        "image_style": "adapt",
+        "title_on_hover": false,
+        "product_count": false,
+        "color_scheme": "scheme-37dee81f-ba80-4606-b23c-0c2a4d339b8d",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 55,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_LG9WjH": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_UdnF8f": {
+          "type": "heading",
+          "settings": {
+            "heading": "Shop by Budget",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_UdnF8f"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_6xqRQn": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".container {display: grid; grid-template-columns: repeat(6, 1fr);}",
+        ".box:hover {transform: scale(1.05); transition: transform 0.3s ease, background-color 0.3s ease; cursor: pointer;}",
+        "@media (max-width: 992px) {.container {grid-template-columns: repeat(3, 1fr); }}",
+        "@media (max-width: 300px) {.container {grid-template-columns: repeat(2, 1fr); }}",
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"container\" style=\" gap: 16px; padding: 20px;\">\n\n   <a href=\"https://newjaisa.com/collections/under-9-999\n\" style=\"text-decoration: none;\"> <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Under ₹9,999</div> </a>\n<a href=\"https://newjaisa.com/collections/under-14-999\n\" style=\"text-decoration: none;\">\n    <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Under ₹14,999</div>\n</a>\n<a href=\"https://newjaisa.com/collections/under-19-999\n\" style=\"text-decoration: none;\">\n    <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Under ₹19,999</div></a>\n   <a href=\"https://newjaisa.com/collections/under-24-999\n\" style=\"text-decoration: none;\"> <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Under ₹24,999</div> </a>\n<a href=\"https://newjaisa.com/collections/under-29-999\n\" style=\"text-decoration: none;\">\n    <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Under  ₹29,999</div>\n</a>\n<a href=\"https://newjaisa.com/collections/more-than-30000\n\" style=\"text-decoration: none;\">\n    <div class=\"box\" style=\" background-color: #EB7555; color:white; padding: 20px; text-align: center; border-radius: 8px; font-weight: bold; box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);\">Above ₹30000</div>\n  </div>\n</a>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    },
+    "media_gallery_niWx4U": {
+      "type": "media-gallery",
+      "blocks": {
+        "card_YN34P6": {
+          "type": "card",
+          "settings": {
+            "heading": "Heading",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "Add short description here",
+            "btn_text": "Button label",
+            "btn_link": "",
+            "button_as_link": false,
+            "heading_color": "#ffffff",
+            "text_color": "#ffffff",
+            "background_color": "#000000"
+          }
+        },
+        "card_pDmY9h": {
+          "type": "card",
+          "settings": {
+            "heading": "Heading",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "description": "Add short description here",
+            "btn_text": "Button label",
+            "btn_link": "",
+            "button_as_link": false,
+            "heading_color": "#ffffff",
+            "text_color": "#ffffff",
+            "background_color": "#000000"
+          }
+        }
+      },
+      "block_order": [
+        "card_YN34P6",
+        "card_pDmY9h"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Media gallery",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "image_size": "landscape",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "enable_overlay": true,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_Am7TNr": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_XddHJ3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our Best Sellers",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_XddHJ3"
+      ],
+      "custom_css": [
+        ".scheme-scheme-37dee81f-ba80-4606-b23c-0c2a4d339b8d {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}",
+        "h1,a {color: black;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-37dee81f-ba80-4606-b23c-0c2a4d339b8d",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "featured_products_3UKNtY": {
+      "type": "featured-products",
+      "blocks": {
+        "title_tnKKKc": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_EYMaBh": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_eQNmBz": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_Vnh6Cc": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_h68TCU": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_tnKKKc",
+        "price_EYMaBh",
+        "variant_picker_eQNmBz",
+        "quantity_selector_Vnh6Cc",
+        "buttons_h68TCU"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_box_shadow": false,
+        "product_list": [
+          "lenovo-thinkpad-laptop-x13-intel-i5-10th-gen-13-3-hd-win-11-pro-refurbished"
+        ],
+        "product_image_size": "auto",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-center",
+        "slider_thumbnail": "only-arrow",
+        "crown_badge": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_products_3EdpE7": {
+      "type": "featured-products",
+      "blocks": {
+        "title_9HPy6F": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_gXCXAg": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_KqEEXV": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_rARHAC": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_mAnmNM": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_9HPy6F",
+        "price_gXCXAg",
+        "variant_picker_KqEEXV",
+        "quantity_selector_rARHAC",
+        "buttons_mAnmNM"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_box_shadow": false,
+        "product_list": [
+          "dell-latitude-laptop-5410-intel-i7-10th-gen-14-hd-touchscreen-win-11-pro-refurbished"
+        ],
+        "product_image_size": "auto",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-left",
+        "slider_thumbnail": "only-arrow",
+        "crown_badge": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_products_pfPJ8B": {
+      "type": "featured-products",
+      "blocks": {
+        "title_VmNE9W": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_fpaiaY": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_nWYUpN": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_3X36q6": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_fax8Gy": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_VmNE9W",
+        "price_fpaiaY",
+        "variant_picker_nWYUpN",
+        "quantity_selector_3X36q6",
+        "buttons_fax8Gy"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_box_shadow": false,
+        "product_list": [
+          "hp-probook-laptop-645-g4-amd-ryzen-5-pro-14-hd-win-10-pro-refurbished"
+        ],
+        "product_image_size": "auto",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-center",
+        "slider_thumbnail": "only-arrow",
+        "crown_badge": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_products_UVCABG": {
+      "type": "featured-products",
+      "blocks": {
+        "title_YyFrAX": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_KiJnrf": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_BtT6hy": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_dPGLGr": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_d4fYye": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_YyFrAX",
+        "price_KiJnrf",
+        "variant_picker_BtT6hy",
+        "quantity_selector_dPGLGr",
+        "buttons_d4fYye"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_box_shadow": false,
+        "product_list": [
+          "macbook-pro-2019-touchbar-four-thunderbolt-3-ports-16-retina-display-intel-i7-4gb-graphics-card-refurbished"
+        ],
+        "product_image_size": "auto",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-left",
+        "slider_thumbnail": "only-arrow",
+        "crown_badge": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_products_nYRNJt": {
+      "type": "featured-products",
+      "blocks": {
+        "title_MgHUVR": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_JwrW8A": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_mMxhhy": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_fVhYG7": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_t3nhVN": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_MgHUVR",
+        "price_JwrW8A",
+        "variant_picker_mMxhhy",
+        "quantity_selector_fVhYG7",
+        "buttons_t3nhVN"
+      ],
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/backgroun_1-01_1.jpg?v=1747142848\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_box_shadow": false,
+        "product_list": [
+          "hp-chromebox-mini-pc-intel-i7-4th-gen-window-10-pro-refurbished"
+        ],
+        "product_image_size": "auto",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "heading_alignment": "text-left",
+        "slider_thumbnail": "only-arrow",
+        "crown_badge": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "slideshow_EDnmm4",
+    "products_collage_Qybmct",
+    "collection_carousel_YLQK9M",
+    "rich_text_LG9WjH",
+    "custom_liquid_6xqRQn",
+    "media_gallery_niWx4U",
+    "rich_text_Am7TNr",
+    "featured_products_3UKNtY",
+    "featured_products_3EdpE7",
+    "featured_products_pfPJ8B",
+    "featured_products_UVCABG",
+    "featured_products_nYRNJt"
+  ]
+}

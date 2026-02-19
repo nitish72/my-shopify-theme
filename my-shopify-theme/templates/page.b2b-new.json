@@ -1,0 +1,769 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_wJHxcP": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_JUJbGy": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "image_desktop": "shopify://shop_images/b2b_page_banner-01_bf4f4c6b-ef5b-4bbb-a144-0afe035bb6ea.jpg",
+            "image_mobile": "shopify://shop_images/b2b_page_banner-03-03_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_dkH77w": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/b2b_capex.png",
+            "image_mobile": "shopify://shop_images/Untitled_design_2_ff2a8293-706b-4705-b8b9-4d2a9a19e216.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "small",
+            "btn_text": "",
+            "btn_link": "",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_JUJbGy",
+        "slide_dkH77w"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_wYHMz9": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".why-out-container {display: grid; grid-template-columns: repeat(6, 1fr); justify-content: center; align-items: start; gap: 2%;}",
+        ".why-title {font-size: 14px; font-weight: bold;}",
+        "@media (max-width: 500px) {.why-out-container {grid-template-columns: repeat(3, 1fr); gap: 2%; }}",
+        "@media (max-width: 400px) {.why-out-container {grid-template-columns: repeat(2, 1fr); gap: 3%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"uk-section s-2\" >\n  <div class=\"uk-container\">\n    <!-- <h2 style=\"margin-bottom:4%;\" class=\"uk-text-light \">Why <span class=\"uk-text-bold textBlue uk-position-relative\">NewJaisa</span> ?</h2> -->\n    <div class=\" why-out-container\">\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/images.png?v=1744718547'   }} /></div>\n      <span class=\"why-title\">NSE Listed Company</span>\n    </div>\n    <div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/delivery-truck.png?v=1744712570'   }} /></div>\n      <span class=\"why-title\">20k + Pincodes Delivered</span>\n      \n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/new-product.png?v=1744718523'  }} /></div>\n      <span class=\"why-title\">2 Lakhs Products Sold</span>\n    \n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/graduated.png?v=1744712570'  }} /></div>\n      <span class=\"why-title\">IIT/IIM Alumini Company</span>\n     \n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/am_2.png?v=1744712570'  }} /></div>\n      <span class=\"why-title\">4.4⭐</span>\n         <span class=\"why-title\">Amazon Ratings</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:40px;width:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/google_51a8280b-bd18-47f4-8a41-8603d1b25bfb.png?v=1744712570' }}/></div>\n      <span class=\"why-title\">4.4⭐ </span>\n   <span class=\"why-title\">Google Ratings</span>\n\n    </div>\n  </div>\n</div>\n</section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 15,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 15
+      }
+    },
+    "custom_liquid_mf3i8z": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".bulks p {font-size: 20px;}",
+        ".contact-links {font-size: 18px;}",
+        ".btns {display: inline-block; background: #0d77b6; padding: 10px 40px; font-size: 14px; transition: background 0.3s ease, transform 0.2s ease;}",
+        ".btns:hover {background: #03b4d7; transform: translateY(-2px);}",
+        "@media (max-width: 600px) {.bulks h2 {font-size: 22px; } .bulks p, .contact-links {font-size: 14px; } .btns {padding: 12px 30px; font-size: 14px; } .contact-links {display: flex; flex-direction: column; gap: 10px; align-items: center; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"bulks\" style=\"text-align: center; padding: 20px 20px; border-radius: 10px; margin: 40px auto;  background: linear-gradient(to right, #03b4d7, #0d77b6);\">\n    <h2  class=\"h3\" style=\"margin-bottom: 12px; color: white;\">Bulk buying refurbished tech? Big savings, zero stress!</h2>\n    <p style=\"color: #e6f7fa; margin-bottom: 15px; color: #e6f7fa;\">Connect with Our B2B Experts</p>\n    \n    <div class=\"contact-links\" style=\"color: #fff; margin-bottom: 15px;\">\n      <a href=\"tel:+919535698866\" title=\"Call us\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n         <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 22px; height: 22px;\" loading=\"lazy\" > 9535698866\n      </a>\n      <a href=\"mailto:business@newjaisa.com\" title=\"Email us\" style=\"display: inline-flex; color: #ece6e6; text-decoration: none; margin: 0 5px; gap: 5px; align-items: center;\">  <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gmail.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\">\n        business@newjaisa.com\n      </a>\n      <a href=\"https://wa.me/919035009233\" target=\"_blank\" title=\"Chat on WhatsApp\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_51baa62f-a985-48d0-91ac-0532b461225b.png?v=1750067154\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\" >WhatsApp Us\n      </a>\n    </div>\n\n    <a href=\"#getquote\" class=\"btns\" style=\"color: white; text-decoration: none;\n box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);\n      border-radius: 50px;\">Get Quote</a>\n  </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_rdH67j": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div id=\"getquote\" class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-sm\">\n    <section class=\"form-section\" style=\" margin: 0px auto; padding: 30px; background: linear-gradient(to right, #03b4d7,#0d77b6); border-radius: 20px;\">\n    <form id=\"ContactFormB2BLeads\" class=\"get-in-touch-form\" method=\"POST\">\n      <div class=\"row\">\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactName\">{{ 'templates.contact.form.name' | t }}</label>\n            <input\n              type=\"text\"\n              name=\"organizationName\"\n              id=\"ContactName\"\n              class=\"form-control\"\n              placeholder=\"{{ 'templates.contact.form.name' | t }}\"\n              required\n            >\n          </div>\n\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactEmail\">{{ 'templates.contact.form.email' | t }}</label>\n            <input\n              type=\"email\"\n              name=\"email\"\n              id=\"ContactEmail\"\n              class=\"form-control\"\n              placeholder=\"{{ 'templates.contact.form.email' | t }}\"\n              required\n            >\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactPhone\">{{ 'templates.contact.form.phone' | t }}</label>\n            <input\n              type=\"number\"\n              name=\"phone\"\n              id=\"ContactPhone\"\n              class=\"form-control\"\n              placeholder=\"{{ 'templates.contact.form.phone' | t }}\"\n              required\n            >\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"organizationType\">{{ 'templates.contact.form.name' | t }}</label>\n            <input\n              type=\"text\"\n              name=\"organizationType\"\n              id=\"organizationType\"\n              class=\"form-control\"\n              placeholder=\"Organization Type e.g SME,NGO etc\"\n              required\n            >\n          </div>\n        </div>\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"location\">{{ 'Location' | t }}</label>\n            <input\n              type=\"text\"\n              name=\"location\"\n              id=\"location\"\n              class=\"form-control\"\n              placeholder=\"{{ 'Number of Units' }}\"\n              required\n            >\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactMessage\">{{ 'templates.contact.form.comment' | t }}</label>\n            <textarea\n              name=\"message\"\n              id=\"ContactMessage\"\n              class=\"form-control\"\n              placeholder=\"{{ 'templates.contact.form.comment' | t }}\"\n              required\n            ></textarea>\n          </div>\n          <button type=\"submit\" class=\"B2BLeadBtn button btn-block medium-btn post-btn\" style=\"background-color:#0DD688 !important;\">\n            {{ 'templates.contact.form.send' | t }}\n          </button>\n        </div>\n      </div>\n    </form>\n </section>\n    <div id=\"formMessageB2B2\"></div>\n    <div id=\"formLoaderB2B\" style=\"display: none;\">\n      <div class=\"spinnerB2B\"></div>\n      <!-- Or use your own custom loader -->\n    </div>\n  </div>\n</div>\n\n<style>\nbutton:hover {\n      background: #0DD688 !important;\n    }\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 20
+      }
+    },
+    "rich_text_F7Ed4C": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_BWU4Fr": {
+          "type": "heading",
+          "settings": {
+            "heading": "Find Your [Perfect] Match",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_BWU4Fr"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_Hj8Tfy": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".card-container {display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;}",
+        ".card {display: flex; justify-content: center; align-items: center; flex-direction: column; cursor: pointer;}",
+        ".card:hover {transform: translateY(-5px);}",
+        ".image-wrapper {overflow: hidden; display: flex; justify-content: center; align-items: center;}",
+        ".image-wrapper img {width: 70%; height: auto; transition: transform 0.4s ease; display: block;}",
+        ".card:hover .image-wrapper img {transform: scale(1.1);}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"card-container\">\n        <div onclick=\"window.location.href='https://newjaisa.com/collections/laptops'\" class=\"card\" style=\" background-color: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  overflow: hidden;  width: 280px; transition: transform 0.3s ease;\">\n        <div class=\"image-wrapper\">\n            <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_500_x_500_px_6_1d538829-bbda-46b7-83b7-cd33f5dda641.png?v=1745069634\" alt=\"Image 1\" loading=\"lazy\">\n        </div>\n        <p style=\"padding: 15px; text-align: center;font-size: 16px;font-weight: bold; color: #333;\">Laptop</p>\n        </div>\n        <div onclick=\"window.location.href='https://newjaisa.com/collections/refurbished-desktops'\" class=\"card\" style=\" background-color: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  overflow: hidden;  width: 280px; transition: transform 0.3s ease;\">\n        <div class=\"image-wrapper\">\n            <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_500_x_500_px_5_df860087-59f3-4963-a3f0-46b3b79150b4.png?v=1745069633\" alt=\"Image 2\" loading=\"lazy\">\n        </div>\n        <p style=\"padding: 15px;text-align: center; font-size: 16px; font-weight: bold; color: #333;\">Desktop</p>\n        </div>\n        <div onclick=\"window.location.href='https://newjaisa.com/collections/all-in-one-desktops-set'\" class=\"card\" style=\" background-color: white; border-radius: 12px; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);  overflow: hidden;  width: 280px; transition: transform 0.3s ease;\">\n        <div class=\"image-wrapper\">\n            <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_500_x_500_px_4_417a30e8-60e9-4f3f-837b-7635d8c2836e.png?v=1745069633\" alt=\"Image 3\" loading=\"lazy\">\n        </div>\n        <p style=\"padding: 15px; text-align: center; font-size: 16px; font-weight: bold; color: #333;\">AIO</p>\n        </div>\n    </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 25,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 10
+      }
+    },
+    "rich_text_qjJ7YX": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_YCTmFX": {
+          "type": "heading",
+          "settings": {
+            "heading": "[Struggling] with these issues ?",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_YCTmFX"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_7wNddY": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".card-section {display: grid; grid-template-columns: repeat(1, 1fr); /* Mobile 2 columns */ gap: 20px;}",
+        "@media (min-width: 768px) {.card-section {grid-template-columns: repeat(4, 1fr); /* Desktop 4 columns */ }}",
+        ".card {background: white; border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); overflow: hidden; transition: transform 0.3s;}",
+        ".card img {width: 100%; height: auto; display: block;}",
+        ".card-content {padding: 15px;}",
+        ".card h2 {font-size: 16px; margin-bottom: 10px;}",
+        ".card p {font-size: 14px; color: #555;}",
+        ".card:hover {transform: scale(1.03);}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"card-section\" >\n    <div class=\"card\"  >\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/problems_B2B-01.jpg?v=1744021919\" alt=\"Image 1\" loading=\"lazy\">\n      <div class=\"card-content\">\n        <h2 class=\"h3\" style=\"text-align: left;\">High upfront IT expenses, straining budgets</h2>\n        <p style=\"text-align: left;\">We offer refurbished laptops from ₹15,000 with lease, rental, and flexible payment options for better cashflow.</p>\n      </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/problems_B2B-02.jpg?v=1744021918\" alt=\"Image 2\" loading=\"lazy\">\n      <div class=\"card-content\">\n        <h2 class=\"h3\" style=\"text-align: left;\">High Maintainance, Downtime and Breakge</h2>\n        <p style=\"text-align: left;\">We offer a 1-year warranty (extendable), 70+ point quality checks, & priority B2B support with remote & on-site assistance.</p>\n      </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/problems_B2B-03.jpg?v=1744021919\" alt=\"Image 3\" loading=\"lazy\">\n      <div class=\"card-content\">\n        <h2 class=\"h3\" style=\"text-align: left;\">Is Your IT Ready for the Evolving Workforce?</h2>\n        <p style=\"text-align: left;\">We provides a 1-year warranty (extendable), 70+ quality checks, and priority B2B support with remote and on-site service.</p>\n      </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/problems_B2B-04.jpg?v=1744021919\" alt=\"Image 4\" loading=\"lazy\">\n      <div class=\"card-content\">\n        <h2 class=\"h3\" style=\"text-align: left;\"> Managing Distributed Teams Across Locations?</h2>\n        <p style=\"text-align: left;\">Pan-India plug-and-play device delivery with remote onboarding and quick replacements.</p>\n      </div>\n    </div>\n  </section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 35,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 35,
+        "bottom_space_mobile": 20
+      }
+    },
+    "rich_text_JPpLGR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_NDJXEK": {
+          "type": "heading",
+          "settings": {
+            "heading": "[NewJaisa] Refurbished Devices Smart Cost Savings",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_NDJXEK"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_b3gzJL": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "table {border-collapse: collapse; margin-top: 20px; border-radius: 8px; background-color: white; box-shadow: 0 1px 8px #00000021; border: 7px solid #ffffff;}",
+        "th,td {border: 1px solid #e4e8f7; padding: 10px; text-align: left !important; color: black !important; word-wrap: break-word; white-space: normal;}",
+        "th {background-color: #16b4d8; text-align: center !important;}",
+        "tr:nth-child(even) {background-color: #f8f9fd;}",
+        "@media (min-width: 768px) {table {width: 100%; }}",
+        "@media (max-width: 768px) {th, td {white-space: nowrap; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<table>\n            <thead>\n                <th style=\"color: white !important;\">Category</th>\n                <th style=\"color: white !important;\">Brand New Device</th>\n                <th style=\"color: white !important;\">NewJaisa Refurbished Laptop</th>\n                <th style=\"color: white !important;\">NewJaisa Advantage</th>\n            </thead>\n       \n            <tr>\n                <td style=\"font-weight: bold;\">Initial Cost</td>\n                <td>₹60,000 – ₹65,000</td>\n                <td style=\"font-weight: bold;\">Starting from ₹15,000</td>\n                <td>Up to 77% savings</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Extended Warranty</td>\n                <td>₹3,000 – ₹5,000 for 2 extra years</td>\n                <td><span style=\"font-weight: bold;\">1-year warranty included</span>(extendable up to 3 years starting from ₹1,500)</td>\n                <td>Up to 70% savings</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Support & Maintenance</td>\n                <td>Basic brand support</td>\n                <td><span style=\"font-weight: bold;\">Comprehensive B2B support</span> (remote + on-site assistance included)</td>\n                <td> <span style=\"font-weight: bold;\"> Priority B2B support </span>  with on-site assistance</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Performance</td>\n                <td>Consumer-grade (Home Series)\n                    Common models: HP Pavilion, Dell Inspiron </td>\n                <td><span style=\"font-weight: bold;\">Commercial-grade (Enterprise Series)</span>\n                    Models like ThinkPad, Latitude, EliteBook — built for durability, longer life, and high workloads</td>\n                <td>Superior hardware, lower cost</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Quality Assurance</td>\n                <td>Factory tested</td>\n                <td> <span style=\"font-weight: bold;\">70+ point quality check </span>with professional refurbishment</td>\n                <td>Equal or better reliability</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Sustainability</td>\n                <td>Not applicable</td>\n                <td><span style=\"font-weight: bold;\">Eco-friendly</span> – Reduces e-waste & supports circular economy</td>\n                <td>CSR & ESG-friendly choice</td>\n            </tr>\n            <tr>\n                <td style=\"font-weight: bold;\">Total 3-Year TCO (Total Cost of Ownership)</td>\n                <td>₹68,000 – ₹72,000</td>\n                <td>₹16,500 (₹15,000 + ₹1,500 extended warranty)</td>\n                <td style=\"font-weight: bold;\">Up to 70%+ overall savings</td>\n            </tr>\n        </table>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 10
+      }
+    },
+    "rich_text_G9RpK6": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_FDy38z": {
+          "type": "heading",
+          "settings": {
+            "heading": "[Serving] Diverse Sectors, [Delivering] Maximum Savings",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_FDy38z"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_RhhM6d": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".card-section {display: grid; grid-template-columns: repeat(1, 1fr); /* Mobile 2 columns */ gap: 20px;}",
+        "@media (min-width: 768px) {.card-section {grid-template-columns: repeat(4, 1fr); /* Desktop 4 columns */ }}",
+        ".card {box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); overflow: hidden; transition: transform 0.3s;}",
+        ".card img {width: 100%; height: auto; display: block;}",
+        ".card h2 {font-size: 16px; margin-bottom: 10px;}",
+        ".card p {font-size: 14px; color: #555;}",
+        ".card:hover {transform: scale(1.03);}",
+        ".card-content a {text-align: left !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"card-section\" >\n    <div class=\"card\" style=\" background: white;\n  border-radius: 10px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/solution_B2B-01.jpg?v=1744276396\" alt=\"Image 1\" loading=\"lazy\">\n      <div class=\"card-content\" style=\"padding: 15px;text-align:left !important;\">\n        <h2 class=\"h3\" style=\"text-align: left;\">For Small Businesses</h2>\n        <p style=\"text-align: left;\">100+ businesses trust NewJaisa to cut IT costs by up to 65% with high-quality refurbished devices—maximizing savings without compromising performance.</p>\n        <a href=\"https://newjaisa.com/blogs/case-study/cost-effective-it-solutions-for-sme-growth\" style=\"text-decoration: underline;color:#0D77B6; text-align: left;\">Learn More &#8594;</a>\n    </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;  background: white;\n  border-radius: 10px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/solution_B2B-02.jpg?v=1744276397\" alt=\"Image 2\" loading=\"lazy\">\n      <div class=\"card-content\" style=\"padding: 15px;text-align:left !important;\">\n        <h2 class=\"h3\" style=\"text-align: left;\">For NGOs</h2>\n        <p style=\"text-align: left;\">20+ NGOs have reduced their IT expenses by up to 65% with NewJaisa, allowing them to direct more funds toward their mission while ensuring reliable tech.</p>\n        <a href=\"https://newjaisa.com/blogs/case-study/budget-friendly-it-infrastructure-for-large-scale-ngos\" style=\"text-decoration: underline;color:#0D77B6; text-align: left;\">Learn More &#8594;</a>\n    </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;  background: white;\n  border-radius: 10px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/solution_B2B-03.jpg?v=1744276396\" alt=\"Image 3\" loading=\"lazy\">\n      <div class=\"card-content\" style=\"padding: 15px;text-align:left !important;\">\n        <h2 class=\"h3\" style=\"text-align: left;\">For Enterprises (Rental & OpEx Model)</h2>\n        <p style=\"text-align: left;\">Enterprises optimize cash flow with NewJaisa’s rental solutions—transforming CapEx into OpEx while accessing top-tier IT infrastructure at lower costs.</p>\n        <a href=\"https://newjaisa.com/blogs/case-study/reducing-it-costs-for-enterprises-how-refurbished-laptops-drive-efficiency\" style=\"text-decoration: underline;color:#0D77B6; text-align: left;\">Learn More &#8594;</a>\n    </div>\n    </div>\n    \n    <div class=\"card\" style=\"margin-left: 5px;  background: white;\n  border-radius: 10px;\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/solution_B2B-04.jpg?v=1744276396\" alt=\"Image 4\" loading=\"lazy\">\n      <div class=\"card-content\" style=\"padding: 15px; text-align:left !important;\">\n        <h2 class=\"h3\" style=\"text-align: left;\">For Schools & Colleges</h2>\n        <p style=\"text-align: left;\">100+ schools and colleges have upgraded their classrooms affordably with NewJaisa, reducing IT costs by up to 65% while enhancing digital learning.</p>\n        <a href=\" https://newjaisa.com/blogs/case-study/optimizing-it-for-exam-centers-affordable-and-scalable-solutions\" style=\"text-decoration: underline;color:#0D77B6; text-align: left !important;\">Learn More &#8594;</a>\n    </div>\n    </div>\n  </section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "logo_list_EktV9M": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_fFXkrh": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_27.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_J8mhtQ": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_28_98e25b9b-e035-4994-8f5f-13cec1760ac2.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_FNLwzm": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_29.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_g9zAf7": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_30.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_aQcrgd": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/Untitled_design_31.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_JXtNNd": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/DY-Patil_1_32170538-ecea-448b-986c-442caa5c2082.jpg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_4WqHNC": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/MIT_353e2333-ee64-4e14-87ea-84054ce0ff08.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_fFXkrh",
+        "logo_J8mhtQ",
+        "logo_FNLwzm",
+        "logo_g9zAf7",
+        "logo_aQcrgd",
+        "logo_JXtNNd",
+        "logo_4WqHNC"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "column_spacing": 10,
+        "grid_alignment": "left",
+        "swipe_mobile": true,
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "Our [Customers]",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "testimonials_Yh4wn3": {
+      "type": "testimonials",
+      "blocks": {
+        "quote_aQLfxH": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "image": "shopify://shop_images/Untitled_design_27.png",
+            "author": "<strong>eMudhra</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "Partnering with Newjaisa was a game-changer for us. The refurbished laptops not only delivered exceptional performance but also helped us align with our sustainability objectives. This collaboration is a testament to how businesses can achieve operational excellence while contributing to a greener planet."
+          }
+        },
+        "quote_kQMMqY": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "image": "shopify://shop_images/Untitled_design_29.png",
+            "author": "<strong>Team Rooman Technologies</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "We are extremely satisfied with Newjaisa’s performance on this project. Delivering 100 desktops in just 2 days was nothing short of remarkable. The quality of the machines, coupled with their <strong>proactive support and speedy issue resolution</strong>, ensured a smooth deployment. This enabled us to fulfill our promise to the school and strengthen our commitment to digital education."
+          }
+        },
+        "quote_87xUGC": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "image": "shopify://shop_images/Logo_For_B2B_with_size-01.jpg",
+            "author": "<strong>Global Academy of Technology (GAT)</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "Our partnership with Newjaisa has been instrumental in upgrading our computing infrastructure without overshooting our budget. Newjaisa’s custom approach and commitment to sustainability align perfectly with our vision. What stood out was their <strong>speedy issue resolution and responsive support team</strong>, which gave us complete confidence in the deployment and ongoing usage."
+          }
+        },
+        "quote_cLzJVT": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "image": "shopify://shop_images/Untitled_design_30.png",
+            "author": "<strong>Operations Team, Teach For India</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "Newjaisa truly understood our requirements and delivered exactly what we needed — high-quality laptops at a price that fit our budget. The <strong>quick deployment and their responsive support</strong> allowed us to scale our operations seamlessly. We’re glad to have partnered with Newjaisa on this project that directly supports our mission of educational equity."
+          }
+        },
+        "quote_nK9YRj": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "image": "shopify://shop_images/Untitled_design_31.png",
+            "author": "<strong>Operations Team, Warpdrive Tech Works</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "Newjaisa’s solution was a game-changer for us. By switching from renting to purchasing refurbished laptops, we cut down our IT costs by 65%. Their quick deployment and excellent support enabled us to efficiently manage our remote team across India without downtime. The quality of the laptops exceeded our expectations, and we’re glad to have found a reliable technology partner."
+          }
+        },
+        "quote_qTmhcF": {
+          "type": "quote",
+          "settings": {
+            "author_title": "",
+            "author": "<strong>Operations Team, Etalent</strong>",
+            "country_name": "",
+            "show_rating": true,
+            "rating": 5,
+            "message": "Newjaisa delivered exactly what we needed – a <strong>reliable, cost-effective IT solution</strong> with outstanding support. Their <strong>500 desktop fullsets</strong> were pre-tested, ready-to-use, and perfectly suited for our exam center operations. Their timely delivery and comprehensive support allowed us to <strong>set up on schedule without any technical hiccups</strong>. We’re extremely satisfied with their service and would gladly partner with them for future projects."
+          }
+        }
+      },
+      "block_order": [
+        "quote_aQLfxH",
+        "quote_kQMMqY",
+        "quote_87xUGC",
+        "quote_cLzJVT",
+        "quote_nK9YRj",
+        "quote_qTmhcF"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "testimonial_style": "image-with-text-carousal",
+        "enable_card_border": false,
+        "enable_card_shadow": false,
+        "enlargen_slide": false,
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "enlargen_message_font_size": "h6",
+        "image_position": "left",
+        "heading": "What Our [Customers] says",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "heading_alignment": "text-center",
+        "testimonial_text_alignment": "center",
+        "font_type": "body-font",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 20
+      }
+    },
+    "custom_liquid_Xap64B": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".bulks p {font-size: 20px;}",
+        ".contact-links {font-size: 16px;}",
+        ".btns {display: inline-block; background: #0d77b6; padding: 10px 40px; font-size: 14px; transition: background 0.3s ease, transform 0.2s ease;}",
+        ".btns:hover {background: #03b4d7; transform: translateY(-2px);}",
+        "@media (max-width: 600px) {.bulks h2 {font-size: 22px; } .bulks p, .contact-links {font-size: 14px; } .btns {padding: 12px 30px; font-size: 14px; } .contact-links {display: flex; flex-direction: column; gap: 10px; align-items: center; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<!-- 🔷 Call-to-Action Banner -->\n<div class=\"bulk-banners\" style=\"text-align: center; padding: 15px 20px; border-radius: 10px; background: linear-gradient(to right, #03b4d7, #0d77b6);\">\n  <h2 class=\"h3\" style=\"margin-bottom: 20px; color:white;\">\n    Bulk buying refurbished tech? Big savings, zero stress!\n  </h2>\n\n<div class=\"contact-links\" style=\"color: #fff; margin-bottom: 15px;\">\n      <a href=\"tel:+919535698866\" title=\"Call us\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n         <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 22px; height: 22px;\"> 9535698866\n      </a>\n      <a href=\"mailto:business@newjaisa.com\" title=\"Email us\" style=\"display: inline-flex; color: #ece6e6; text-decoration: none; margin: 0 5px; gap: 5px; align-items: center;\">  <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gmail.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\">\n        business@newjaisa.com\n      </a>\n      <a href=\"https://wa.me/919035009233\" target=\"_blank\" title=\"Chat on WhatsApp\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_51baa62f-a985-48d0-91ac-0532b461225b.png?v=1750067154\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\">WhatsApp Us\n      </a>\n    </div>\n\n <a href=\"#googleCalendar\" class=\"buttons\" style=\"border-radius: 50px; color: white; text-decoration: none; background: #0d77b6; padding: 10px 25px; cursor: pointer;\">\n  Schedule a Call\n</a>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 35,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 25
+      }
+    },
+    "rich_text_E6xMM4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_LrF7cz": {
+          "type": "heading",
+          "settings": {
+            "heading": "[Reach] Out to Us",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_LrF7cz"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_9bfL93": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".call-widget {position: fixed; bottom: 15px; left: 15px; z-index: 999;}",
+        ".call-widget input[type=\"checkbox\"] {display: none;}",
+        ".call-btn {display: flex; align-items: center; justify-content: center; cursor: pointer;}",
+        ".call-btn svg {width: 28px; height: 28px; fill: white;}",
+        ".call-info {position: absolute; display: none; white-space: nowrap;}",
+        ".call-widget input[type=\"checkbox\"]:checked ~ .call-info {display: block;}",
+        ".call-info a {display: flex; align-items: center; text-decoration: none; color: black; margin: 10px 0;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<!DOCTYPE html>\n<html>\n<head>\n  <link href=\"https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.css\" rel=\"stylesheet\">\n  <script src=\"https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/main.min.js\"></script>\n  <script src=\"https://cdn.jsdelivr.net/npm/fullcalendar@6.1.8/locales-all.min.js\"></script>\n  <script src=\"https://apis.google.com/js/api.js\"></script>\n  <style>\n    #event-details {\n      margin-top: 20px;\n      padding: 10px;\n      background: #f1f1f1;\n    }\n\n  .calendly-badge-widget {\n    display: none !important;\n  }\n  </style>\n</head>\n<body>\n<!-- Calendly inline widget begin -->\n<div class=\"calendly-inline-widget\" data-url=\"https://calendly.com/solutions-newjaisa\" style=\"min-width:320px;height:700px;\"></div>\n<script type=\"text/javascript\" src=\"https://assets.calendly.com/assets/external/widget.js\" async></script>\n<!-- Calendly inline widget end -->\n<script>\n  const calendarId = 'YOUR_CALENDAR_ID'; // e.g., randomstring@group.calendar.google.com\n  const apiKey = 'YOUR_GOOGLE_API_KEY';\n\n  document.addEventListener('DOMContentLoaded', function () {\n    const calendarEl = document.getElementById('calendar');\n\n    const calendar = new FullCalendar.Calendar(calendarEl, {\n      initialView: 'dayGridMonth',\n      selectable: true,\n      dateClick: function (info) {\n        const clickedDate = info.dateStr;\n\n        // Fetch events for selected day\n        fetch(`https://www.googleapis.com/calendar/v3/calendars/${calendarId}/events?key=${apiKey}&timeMin=${clickedDate}T00:00:00Z&timeMax=${clickedDate}T23:59:59Z&singleEvents=true&orderBy=startTime`)\n          .then(response => response.json())\n          .then(data => {\n            const eventDetailsEl = document.getElementById('event-details');\n            eventDetailsEl.innerHTML = `<h3>Available Slots on ${clickedDate}</h3>`;\n\n            if (data.items.length === 0) {\n              eventDetailsEl.innerHTML += \"<p>No time slots available.</p>\";\n            } else {\n              data.items.forEach(event => {\n                const startTime = new Date(event.start.dateTime).toLocaleTimeString();\n                eventDetailsEl.innerHTML += `<p>⏰ ${startTime} - ${event.summary || 'Untitled Event'}</p>`;\n              });\n            }\n          });\n      }\n    });\n\n    calendar.render();\n  });\n</script>\n\n</body>\n</html>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 15
+      }
+    },
+    "custom_liquid_dhTiGY": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".call-widget {position: fixed; bottom: 15px; left: 15px; z-index: 999;}",
+        ".call-widget input[type=\"checkbox\"] {display: none;}",
+        ".call-btn {display: flex; align-items: center; justify-content: center; cursor: pointer;}",
+        ".call-btn svg {width: 28px; height: 28px; fill: white;}",
+        ".call-info {position: absolute; display: none; white-space: nowrap;}",
+        ".call-widget input[type=\"checkbox\"]:checked ~ .call-info {display: block;}",
+        ".call-info a {display: flex; align-items: center; text-decoration: none; color: black; margin: 10px 0;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<!-- Google Calendar Appointment Scheduling begin -->\n<div id=\"googleCalendar\">\n<iframe src=\"https://calendar.google.com/calendar/appointments/schedules/AcZssZ0peulkzgcTmLMUiAyNfxChQq0zBTKmESAY5zCXHvKlPJ-loSn-8JCfIw5o5MI5JDL42Xy1oK0i?gv=true\" style=\"border: 0\" width=\"100%\" height=\"600\" frameborder=\"0\"></iframe>\n<!-- end Google Calendar Appointment Scheduling -->\n</div>\n\n\n<!--B2B Widget-->\n<div class=\"call-widget\">\n  <!-- Toggle input -->\n  <input type=\"checkbox\" id=\"toggle-call\" />\n  \n  <!-- Contact Info -->\n  <div class=\"call-info\" style=\"background: white; color: #03B4D7; font-weight: 600; padding: 5px 25px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1);  bottom: 75px;\n      left: 0;\">\n    <!-- Phone -->\n    <a href=\"tel:9535698866\">\n       <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/call.png?v=1750386216\" style=\"height:24px; width:24px; margin: 0 10px;\">\n      9535698866\n    </a>\n\n    <!-- Email -->\n    <a href=\"mailto:business@newjaisa.com\" >\n    <img src=https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gmail.png?v=1750067153\" style=\"height:20px; width:18px; margin: 0 10px;\">      business@newjaisa.com\n    </a>\n\n    <!-- WhatsApp -->\n    <a href=\"https://wa.me/919035009233\" target=\"_blank\">\n       <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_51baa62f-a985-48d0-91ac-0532b461225b.png?v=1750067154\" style=\"height:22px; width:22px; margin: 0 10px;\">\n      WhatsApp Chat\n    </a>\n  </div>\n\n  <!-- Toggle Button -->\n  <label class=\"call-btn\" for=\"toggle-call\" style=\" background-color: #0DD688; width: 60px; height: 60px; border-radius: 50%; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);\">\n     <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/customer-service_1.png?v=1750670202\" style=\"height:40px; width:40px; margin: 0 10px;\">\n  </label>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_wJHxcP",
+    "custom_liquid_wYHMz9",
+    "custom_liquid_mf3i8z",
+    "custom_liquid_rdH67j",
+    "rich_text_F7Ed4C",
+    "custom_liquid_Hj8Tfy",
+    "rich_text_qjJ7YX",
+    "custom_liquid_7wNddY",
+    "rich_text_JPpLGR",
+    "custom_liquid_b3gzJL",
+    "rich_text_G9RpK6",
+    "custom_liquid_RhhM6d",
+    "logo_list_EktV9M",
+    "testimonials_Yh4wn3",
+    "custom_liquid_Xap64B",
+    "rich_text_E6xMM4",
+    "custom_liquid_9bfL93",
+    "custom_liquid_dhTiGY"
+  ]
+}

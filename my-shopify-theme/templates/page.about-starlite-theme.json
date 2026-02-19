@@ -1,0 +1,676 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_cXMgcV": {
+      "type": "images-banner",
+      "blocks": {
+        "image_K4Hi3i": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive Tech with Refurbished Laptops",
+            "description": "<strong>Join our journey, innovation adopts!</strong>",
+            "image": "shopify://shop_images/aboutHeroBG.webp",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0
+          }
+        }
+      },
+      "block_order": [
+        "image_K4Hi3i"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#353332",
+        "heading_hover_color": "#353332",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "blinking_icons_gUYW3x": {
+      "type": "blinking-icons",
+      "blocks": {
+        "heading_JQVxeJ": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Let’s Establish Refurbished as the New Standard.</strong>",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_tFc8rV": {
+          "type": "text",
+          "settings": {
+            "text": "Let’s transition to technology that’s both kinder to the planet and gentler on our wallets."
+          }
+        }
+      },
+      "block_order": [
+        "heading_JQVxeJ",
+        "text_tFc8rV"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_fullwidth": true,
+        "background_icon": "none",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "icon_color": "#e7e7e7",
+        "top_inner_space_desktop": 25,
+        "bottom_inner_space_desktop": 25,
+        "top_inner_space_mobile": 25,
+        "bottom_inner_space_mobile": 5,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_BHKcgN": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_a9YmrF": {
+          "type": "heading",
+          "settings": {
+            "heading": "About NewJaisa",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_a9YmrF"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "medium",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "split_banner_EBcEw4": {
+      "type": "split-banner",
+      "blocks": {
+        "media_gUXP69": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/vdo1.mp4"
+          }
+        },
+        "content_yd7Xy4": {
+          "type": "content",
+          "settings": {
+            "enable_border": false,
+            "heading": "",
+            "highlight_style": "underline",
+            "highlight_bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "font_family": "heading",
+            "description": "NewJaisa is thrilled to be a driving force in the growth of the refurbished electronics market in India. . Our mission is to prove that technology and sustainability can coexist, and our journey is only just beginning. We believe in the democratization of technology, making it accessible and affordable for all.\n\nWe firmly believe there’s no need to pay a premium for quality or for a sustainable choice. Our process creates true circularity when we offer customers to buy refurbished and extend their life cycle by refurbishing and reintroducing them back to the market with a warranty. By keeping existing laptops longer in use we reduce e-waste and give people an opportunity to create a positive environmental impact by purchasing refurbished instead of new.\n\nNewJaisa drove consumer awareness and trust in the sector by standardizing quality, championing the role of sustainability, and making buying refurbished electronics as common as buying a used car.” By empowering corporate, individuals and institutions to make conscious choices, we're not only keeping them connected, but also building a greener tomorrow, one device at a time.\"",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_size": "large",
+            "button_as_link": false,
+            "desktop_alignment": "center",
+            "desktop_position": "center"
+          }
+        }
+      },
+      "block_order": [
+        "media_gUXP69",
+        "content_yd7Xy4"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "desktop_height": "550px",
+        "mobile_height": "450px",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 55,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "rich_text_WkmpWB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Ffy8QY": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Our Story</strong>",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ffy8QY"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 0
+      }
+    },
+    "split_banner_CEY4q7": {
+      "type": "split-banner",
+      "blocks": {
+        "content_rraxPH": {
+          "type": "content",
+          "settings": {
+            "enable_border": false,
+            "heading": "",
+            "highlight_style": "underline",
+            "highlight_bg__color": "gradient",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "font_family": "heading",
+            "description": "Not so long ago in 2020, the thought of purchasing a used laptop was a foreign concept to many in India. But at NewJaisa, we saw an opportunity to change that. Our goal was to establish a reputable and reliable online destination where individuals could find high-quality, refurbished laptops/desktop and results are for everyone to see. Refurbished laptops and desktops today are among the best sellers in laptop/desktop categories and NewJaisa is the largest seller of refurbished laptops/desktops in India and have sold more than 50000+ devices.\n\nNewJaisa drove consumer awareness and trust in the sector by standardizing quality, championing the role of sustainability, and making buying refurbished electronics as common as buying a used car.” NewJaisa is thrilled to be a driving force in the growth of the refurbished electronics market in India.. Our mission is to prove that technology and sustainability can coexist, and our journey is only just beginning. We believe in the democratization of technology, making it accessible and affordable for all. By empowering corporate, individuals and institutions to make conscious choices, we're not only keeping them connected, but also building a greener tomorrow, one device at a time.\"",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_size": "large",
+            "button_as_link": false,
+            "desktop_alignment": "center",
+            "desktop_position": "center"
+          }
+        },
+        "media_Rkmkb6": {
+          "type": "media",
+          "settings": {
+            "image": "shopify://shop_images/1701779312468_f82ca0ce-41fe-4de4-b565-2d36c9ace8af.jpg"
+          }
+        }
+      },
+      "block_order": [
+        "content_rraxPH",
+        "media_Rkmkb6"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_border_top": false,
+        "enable_border_bottom": false,
+        "desktop_height": "550px",
+        "mobile_height": "450px",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 55,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_gHQaLd": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h2>About NewJaisa</h2>",
+        "text_alignment": "center",
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 15,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 0
+      }
+    },
+    "video_banner_zwbEiQ": {
+      "type": "video-banner",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "video_full_width": false,
+        "autoplay": true,
+        "hide_content": false,
+        "video_height": "550px",
+        "mobile_video_height": "350px",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video": "shopify://files/videos/vdo1.mp4",
+        "heading": "",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "play_btn_text": "",
+        "content_width": "small",
+        "content_position": "center",
+        "content_alignment": "center_center",
+        "heading_marquee": false,
+        "direction": "rtl",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 20,
+        "desktop_heading_size": 20,
+        "mobile_heading_size": 20,
+        "color_scheme": "primary",
+        "text": "#ffffff",
+        "button": "#000000",
+        "btn_shadow_color": "#ececec",
+        "button_text": "#ffffff",
+        "button_hover": "#000000",
+        "button_hover_text": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 40,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_tCtnnV": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h2>Our Story</h2>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 15,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 0
+      }
+    },
+    "video_banner_FJpEyc": {
+      "type": "video-banner",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "video_full_width": false,
+        "autoplay": true,
+        "hide_content": false,
+        "video_height": "550px",
+        "mobile_video_height": "350px",
+        "video_url": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+        "video": "shopify://files/videos/WhatsApp Video 2024-02-05 at 1.04.17 PM.mp4",
+        "heading": "",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "play_btn_text": "Play now",
+        "content_width": "small",
+        "content_position": "center",
+        "content_alignment": "center_center",
+        "heading_marquee": false,
+        "direction": "rtl",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 20,
+        "desktop_heading_size": 20,
+        "mobile_heading_size": 20,
+        "color_scheme": "",
+        "text": "#ffffff",
+        "button": "#000000",
+        "btn_shadow_color": "#ececec",
+        "button_text": "#ffffff",
+        "button_hover": "#000000",
+        "button_hover_text": "#ffffff",
+        "overlay_color": "#000000",
+        "overlay_opacity": 40,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "accordion_boxes_xwnJmp": {
+      "type": "accordion-boxes",
+      "blocks": {
+        "text_3KQCf3": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/handa.jpg",
+            "block_heading": "Vishesh Handa",
+            "block_sub_heading": "Founder, CEO",
+            "text_alignment": "text-left",
+            "block_description": "<p>Vishesh bootstrapped and founded NewJaisa in 2020 to provide high quality computing devices at affordable prices and leapfrogging India's computing penetration while keeping things greener. He is brains’ behind NewJaisa. Today, NewJaisa has changed the landscape of the Indian personal computing industry where good nos of laptops/desktops sold are refurbished laptops. NewJaisa is one of the fastest growing companies in the Consumer electronics business in India focused on refurbished laptops and desktop. He is second time entrepreneur, IIT/IIM alumnus and has worked with Google, HSBC, Amex. Proud father of two daughters. Design is his passion and designed his own house in Hyderabad</p><p><a href=\"https://www.linkedin.com/in/handavishesh?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\" target=\"_blank\" title=\"https://www.linkedin.com/in/handavishesh?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\">Connect on LinkedIn</a></p><p></p>",
+            "image_position": "top"
+          }
+        },
+        "text_x3LdWb": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/Mukunda_4a69f99a-d339-455d-8397-e9b5d802c00b.jpg",
+            "block_heading": "R. Mukunda",
+            "block_sub_heading": "COO",
+            "text_alignment": "text-left",
+            "block_description": "<p>Mukunda is the backbone of NewJaisa taking care of operations and ensuring that laptops/desktops going out of NewJaisa factory are of highest quality. He has over a two decades of experience in electronics and refurbishment Industry.</p><p></p><p><a href=\"https://www.linkedin.com/in/r-mukunda-b4140b1b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\" title=\"https://www.linkedin.com/in/r-mukunda-b4140b1b?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\">Connect on LinkedIn</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_8QcEht": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/Sharad.webp",
+            "block_heading": "Sharad Somani",
+            "block_sub_heading": "CMO/CSO",
+            "text_alignment": "text-left",
+            "block_description": "<p>Sharad has handled roles in technology, payments, telecom, and financial services space covering digital business management, brand/product marketing, digital marketing, corporate communications, partnerships & alliances, product management/development, sales, and business development - in both B2B and B2C setting over last 20+ years. Worked for largest Indian company, two iconic global brands and ‘thrived’ in start-up as well, in the process-built brand from scratch, worked to re position/drive reappraisal for iconic brand to remain relevant in digital world.<br/>He is MBA from IIM Calcutta and B.E from MNIT, Jaipur and has worked with Tata Consultancy Services, MasterCard and Western Union. Passionate about making a difference in the lives of customers, driven by core values. He has lived in three and worked in four continents.</p><p></p><p><a href=\"https://www.linkedin.com/in/sharad-somani?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\" target=\"_blank\" title=\"https://www.linkedin.com/in/sharad-somani?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\">Connect on LinkedIn</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_DeyBKq": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/Ashish_nirmal_1.webp",
+            "block_heading": "Ashish Nirmal",
+            "block_sub_heading": "CFO",
+            "text_alignment": "text-left",
+            "block_description": "<p>Ashish is a seasoned professional with over 8 years of extensive experience across diverse industries, including CA firms, Edtech, Construction, and Passenger Mobility. Throughout his career, he has successfully navigated various critical functions, displaying prowess in financial planning and analysis, accounting, financial reporting, risk management, and treasury management.<br/><br/>As a Chartered Accountant by profession, Ashish exemplifies his dedication and proficiency in the financial realm. Beyond his professional pursuits, he enriches his life with a passion for gaming and reading during his leisure time, showcasing his multifaceted interests and intellectual curiosity.<br/><br/>Furthermore, Ashish takes delight in collecting single malts from around the globe, reflecting his appreciation for the finer things in life and his love for global culture and tastes.<br/><br/>Moreover, Ashish's dedication extends to the realm of martial arts, where he is a fervent karate enthusiast. His participation in the State level karate championship for Delhi exemplifies his commitment to physical discipline and self-improvement.</p><p></p><p><a href=\"https://www.linkedin.com/in/ashish-nirmal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\" target=\"_blank\" title=\"https://www.linkedin.com/in/ashish-nirmal?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app\">Connect on LinkedIn</a></p>",
+            "image_position": "top"
+          }
+        }
+      },
+      "block_order": [
+        "text_3KQCf3",
+        "text_x3LdWb",
+        "text_8QcEht",
+        "text_DeyBKq"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_card_border": false,
+        "enable_card_shadow": false,
+        "heading": "Meet the Team",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "text_alignment": "text-left",
+        "grid_image_size": "square",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "logo_list_i6YRxB": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_LxpGq8": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/hp_business_partnr.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_gU8nLB": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/ibm.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_76Y3xp": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/cytel.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_UW9Fwt": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/dell_partner_6ef760d7-9f06-4dbb-91da-0de6e06f5a9f.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_TGWny3": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/lenovo_df88abe1-01f2-45b4-8c45-14c243b6f25c.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_TFwxnG": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/asus_logo.jpg",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_LxpGq8",
+        "logo_gU8nLB",
+        "logo_76Y3xp",
+        "logo_UW9Fwt",
+        "logo_TGWny3",
+        "logo_TFwxnG"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "column_spacing": 10,
+        "grid_alignment": "center",
+        "swipe_mobile": true,
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "rtl",
+        "heading": "Our Partners",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_nGzyYb": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".map-container2 {display: flex; justify-content: space-between; align-items: flex-start; width: 100%; background-color: #f1f2f6; padding: 4% 2%;}",
+        ".map-container-2-2 {display: flex; gap: 10px; background-color: white; padding: 2% 3%; border-radius: 4px;}",
+        "@media (max-width: 768px) {.map-container2 {flex-direction: column; gap: 15px; } .map-container-2-2 {flex-direction: column; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div style=\"\" class=\"map-container2\">\n  <div style=\"text-align:left;\">\n    <h4>Experience IN-STORE</h4>\n    <h6>Walk into NewJaisa Technologies</h6>\n    <p style=\"margin-top:5%;\"><strong>For Support & Sales Enquiry</strong></p>\n    <a\n      style=\"display:inline-flex;align-items:center;justify-content:space-between;background-color:white;padding:2px 4px;border-radius:3px;color:#0D77B6;border:1px solid #0D77B6;font-weight:bold;margin-top:2%;\"\n      href=\"https://newjaisa.com/pages/contact-us-1\"\n      >Contact Us</a\n    >\n    \n  </div>\n\n  <div style=\"\" class=\"map-container-2-2\">\n    <div style=\"display:flex;flex-direction:column;text-align:left;gap:10px;\">\n      <h5>Store Location</h5>\n      <span style=\"text-align:left;\">\n        NewJaisa Technologies Ltd,<br>\n        38/39, 2nd Main Rd,<br>\n        next to Esteem Enclave, Esteem Enclave, <br>\n        Sarvobhogam Nagar, Arekere,<br>\n        Bengaluru, Karnataka 560076, India\n      </span>\n      <h5 style=\"margin-top:8px;\">Manufacturing Unit</h5>\n      <span style=\"text-align:left;\">\n        NewJaisa Technologies Ltd,<br>\n        Plot No. DP-127, 2nd Main Road,<br>\n        Dr.Ambedkar Industrial Area, 1st Stage, <br>\n        Jigani, Anekal Taluk,<br>\n        Bengaluru, Karnataka 560105, India\n      </span>\n    </div>\n\n    <div>\n      <iframe\n        src=\"https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15556.80204839119!2d77.5618048!3d12.8948246!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae3fbf6f0085bb%3A0xcde6f666b27b2935!2sNewJaisa%20Technologies%20PVT%20LTD!5e0!3m2!1sen!2sca!4v1687265390164!5m2!1sen!2sca\"\n        width=\"100%\"\n        height=\"100%\"\n        style=\"border:0;\"\n        allowfullscreen=\"\"\n        loading=\"lazy\"\n        referrerpolicy=\"no-referrer-when-downgrade\"\n      ></iframe>\n      <!--\n        <div class=\"uk-background-cover uk-card mapDiv\" style=\"background-image: url('//newjaisa.com/cdn/shop/t/77/assets/mapSS.png?v=127119842755486073621716896956');\"></div>\n      -->\n    </div>\n  </div>\n</div>\n<script>\n  function openImageModal(event, imageUrl) {\n    event.preventDefault();\n    const modal = document.getElementById('imageModal');\n    const modalImage = document.getElementById('modalImage');\n    modalImage.src = imageUrl;\n    modal.style.display = 'flex';\n  }\n\n  function closeImageModal() {\n    const modal = document.getElementById('imageModal');\n    modal.style.display = 'none';\n  }\n</script>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "featured_content_qdJxbb": {
+      "type": "featured-content",
+      "blocks": {
+        "media_HjHVU6": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Store Location",
+            "heading_size": "h4",
+            "seo_heading": "h4",
+            "block_tags": "",
+            "description": "<p>38/39, 2nd Main Rd, next to Esteem Enclave, Esteem Enclave, Sarvobhogam Nagar, Arekere, Bengaluru, Karnataka 560076, India</p><p></p><p><a href=\"https://www.google.com/maps/place/NewJaisa+Technologies+Limited/@12.887383,77.598483,15z/data=!4m6!3m5!1s0x3bae3fbf6f0085bb:0xcde6f666b27b2935!8m2!3d12.887383!4d77.5984833!16s%2Fg%2F11rwnzfcqy?hl=en&entry=ttu\" target=\"_blank\" title=\"https://www.google.com/maps/place/NewJaisa+Technologies+Limited/@12.887383,77.598483,15z/data=!4m6!3m5!1s0x3bae3fbf6f0085bb:0xcde6f666b27b2935!8m2!3d12.887383!4d77.5984833!16s%2Fg%2F11rwnzfcqy?hl=en&entry=ttu\">View on Map</a></p>",
+            "image": "shopify://shop_images/1701779312468_f82ca0ce-41fe-4de4-b565-2d36c9ace8af.jpg",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        }
+      },
+      "block_order": [
+        "media_HjHVU6"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "text": "Not an online person?",
+        "heading": "Experience IN-STORE",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "<p></p><p>Walk into <strong>NewJaisa</strong> <strong>store</strong></p>",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_size": "medium",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 25
+      }
+    },
+    "newsletter_VbVWAj": {
+      "type": "newsletter",
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Have a question, comment, or request? We’d love to hear from you.",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "placeholder_text": "Enter email",
+        "description": "<p><strong>Call at : </strong> +91 9026265699</p>",
+        "content_postion": "center",
+        "enable_icon": true,
+        "color_scheme": "primary",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_cXMgcV",
+    "blinking_icons_gUYW3x",
+    "rich_text_BHKcgN",
+    "split_banner_EBcEw4",
+    "rich_text_WkmpWB",
+    "split_banner_CEY4q7",
+    "custom_liquid_gHQaLd",
+    "video_banner_zwbEiQ",
+    "custom_liquid_tCtnnV",
+    "video_banner_FJpEyc",
+    "accordion_boxes_xwnJmp",
+    "logo_list_i6YRxB",
+    "custom_liquid_nGzyYb",
+    "featured_content_qdJxbb",
+    "newsletter_VbVWAj"
+  ]
+}

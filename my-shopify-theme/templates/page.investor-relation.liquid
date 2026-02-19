@@ -1,0 +1,2766 @@
+{{ 'investor-relation.css' | asset_url | stylesheet_tag }}
+
+<div class=" investor-outer-section" style="background-color:#fff;">
+  <!--
+    <img
+      alt="investor-banner"
+      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/investor.png?v=1723890291' }}"
+    >
+  -->
+  <h1 class="h2" style="text-align:center !important;margin-top:40px;margin-bottom:30px;">Investor Relations at NewJaisa</h1>
+  <div class="investor-nav">
+    <span onclick="showSection('overview',this)" class="active-investor-nav">OVERVIEW</span>
+    <!-- <span onclick="showSection('announcement',this)" data-nav-id="announcement">ANNOUNCEMENT</span> -->
+    <span onclick="showSection('press-release',this)" data-nav-id="press-release">PRESS RELEASE</span>
+    <span onclick="showSection('financial',this)" data-nav-id="financial">FINANCIALS</span>
+    <span onclick="showSection('presentation',this)" data-nav-id="presentation">INVESTOR MEET</span>
+    <span onclick="showSection('corporate-governance',this)">CORPORATE GOVERNANCE</span>
+    <span onclick="showSection('contact',this)">CONTACT</span>
+    <!--
+      <span onclick="showSection('contract',this)">MATERIAL CONTRACT & DOCUMENT</span>
+      <span onclick="showSection('ipo',this)">IPO</span>
+    -->
+  </div>
+  <div class="investor-select-dropdown" style="">
+    <div class="investor-select-container">
+      <select id="fiscal-year-select" class="investor-select">
+        <option value="FY 2025-26">FY 2025-26</option>
+        <option value="FY 2024-25">FY 2024-25</option>
+        <option value="FY 2023-24">FY 2023-24</option>
+      </select>
+    </div>
+  </div>
+  <div class="investor-content-section">
+    <div id="overview" style="padding-top:3%;">
+      <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;margin-bottom:3%;">
+        <h3 style="font-weight:700;margin-bottom:2%;">FY-2023-24</h3>
+        <div class="overview-data-div-web">
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">Revenue</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 62 Cr.</span>
+          </div>
+          <div style="width:2px;background-color:white;height:100px;"></div>
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">PBT</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 7.75 Cr.</span>
+          </div>
+          <div style="width:2px;background-color:white;height:100px;"></div>
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">PAT</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 6.3 Cr.</span>
+          </div>
+        </div>
+        <div class="overview-data-div-mob">
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">Revenue</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 62 Cr.</span>
+          </div>
+          <div style="width:80%;background-color:white;height:2px;"></div>
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">EBITDA</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 7.75 Cr.</span>
+          </div>
+          <div style="width:80%;background-color:white;height:2px;"></div>
+          <div style="width:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;">
+            <span style="font-size:16px;color:white;font-weight:600;text-transform:uppercase;">PAT</span>
+            <span style="font-size:20px;color:white;font-weight:700;">₹ 6.3 Cr.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="overview-card-section" style="margin-bottom:1%;">
+        <div
+          class="overview-card"
+          onclick="showSection('press-release',document.querySelector('[data-nav-id=press-release]'))"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/press.png?v=1723787793' }}/"
+          >
+          <p class="overview-card-text">PRESS RELEASE</p>
+        </div>
+        <div
+          class="overview-card"
+          onclick="showSection('financial',document.querySelector('[data-nav-id=financial]'))"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/financial-statement.png?v=1723787793' }}/"
+          >
+          <p class="overview-card-text">FINANCIAL STATEMENT</p>
+        </div>
+        <div
+          class="overview-card"
+          onclick="showSection('presentation',document.querySelector('[data-nav-id=presentation]'))"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/presentation.png?v=1723787791' }}/"
+          >
+          <p class="overview-card-text">INVESTOR MEET</p>
+        </div>
+        <div
+          class="overview-card"
+          onclick="showSection('contact',document.querySelector('[data-nav-id=contact]'))"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/contacts.png?v=1723893908' }}/"
+          >
+          <p class="overview-card-text">INVESTORS CONTACT</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="presentation" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;">INVESTOR MEET</h3>
+
+      <div class="presentation-content-div">
+        <div class="investor-meet-tab">
+          <div class="subtab" onclick="toggleSubSection('event-announcement')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Event Announcement</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="event-announcement" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Announcement_InvestorMeet.pdf?v=1702015526')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Investors Meet</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Announcement_InvestorMeet_Nomura.pdf?v=1702015526')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Investor Meet Nomura</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Announcement_InvestorMeet_1.pdf?v=1710567297')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Investor Meet Pegasus</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subtab" onclick="toggleSubSection('investor-meet-presentation')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Investor Meet Presentation</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="investor-meet-presentation" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Investor_Presentation-_Analyst_or_Investor_Meet_November_02_2023.pdf?v=1699085882')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Investor Presentation</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Announcement_InvestorMeet_Nomura.pdf?v=1702015526')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+                    >
+                    <p class="tab-content-card-text">NJ Nuvama Presentation</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_FY_25-26_Investor_Presentation.pdf?v=1751712444')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Investor Presentation FY25</p>
+                  </div>
+                </div>
+                {% comment %} For FY 25-26 {% endcomment %}
+
+                 <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Newjaisa_H1-FY26_Presentation_-_Google_Slides.pdf?v=1763119126')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                      loading="lazy"
+                    >
+                    <p class="tab-content-card-text">Investor Presentation FY26</p>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('investor-meet-call-rec')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Call Recording</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="investor-meet-call-rec" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://drive.google.com/file/d/19ZrvKGEaE4N_6Ey9kN9-7rEA3ECsTmt_/view?usp=sharing')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Audio Recording- Earnings Call 05072025</p>
+                  </div>
+                </div>
+
+                 {% comment %} FY 25-26 {% endcomment %}
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://drive.google.com/file/d/1D5cxbY19qowRhzdgvbZ7p6PiHy3Nu1T3/view?usp=sharing')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                      loading="lazy"
+                    >
+                    <p class="tab-content-card-text">Audio Recording- Earnings Call 14112025</p>
+                  </div>
+                </div>
+              {% comment %} End here {% endcomment %}
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('investor-meet-video-rec')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Video Recording</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="investor-meet-video-rec" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://drive.google.com/file/d/1vr5CK-6WR3Lkg_tJC1cgCo7ogAoI-Vqv/view?usp=sharing')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Video Recording- Earnings Call 05072025</p>
+                  </div>
+                </div>
+                 {% comment %} FY 25-26 {% endcomment %}
+                 <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://drive.google.com/file/d/1ZrFHmLLBaHQ8z5Zt6V1G95WEG9yp6ZBF/view?usp=sharing')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                      loading="lazy"
+                    >
+                    <p class="tab-content-card-text">Video Recording- Earnings Call 14112025</p>
+                  </div>
+                </div>
+                {% comment %} end {% endcomment %}
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('investor-meet-call-trans')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Call Transcript</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="investor-meet-call-trans" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Transcript.pdf?v=1752144682')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Call Transcript- Earnings Call 05072025</p>
+                  </div>
+                </div>
+
+                {% comment %} FY 25-26 {% endcomment %}
+               <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Transcript_Earning_call_14112025.pdf?v=1763209819')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/" loading="lazy"
+                    >
+                    <p class="tab-content-card-text">Call Transcript- Earnings Call 15112025</p>
+                  </div>
+                </div>
+             {% comment %} FY 25-26 {% endcomment %}
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="financial" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;">FINANCIALS</h3>
+      <div class="presentation-content-div">
+        <div class="investor-meet-tab">
+          <div class="subtab" onclick="toggleSubSection('notice-finance')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Announcement</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="notice-finance" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_Board_Meeting-_November_01_2023.pdf?v=1699085880')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of Board Meeting H1-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Schedule_of_Analyst_or_Investor_Meet_on_November_02_2023.pdf?v=1699085880')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Schedule of Analyst</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange.pdf?v=1704970602')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of Board Meeting H2-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Diwali_Sales_press_release.pdf?v=1704970586')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Diwali Sales Pre Release</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/AnnouncementAcaciaPartners.pdf?v=1704970603')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Announcement Accacia Partners</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/OutcomeBM10012024.pdf?v=1704970602')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">OutcomeBM10012024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimation_of_Trading_window_closure.pdf?v=1711689709')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation of Trading window closure</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Announcement_Earnings_Call_NJ.pdf?v=1700823542')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Earning call</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_ESOP_scheme_2023_1.pdf?v=1706694983')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">NewJaisa ESOP Scheme 2023</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/01._NOTICE_OF_EGM.pdf?v=1705640670')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of EGM (ESOP)</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Employee_Details_1.pdf?v=1725885847')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Employee Details</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimation_for_resignation_of_ID-_Gaurav_Signed.pdf?v=1750666502')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation for resignation of independent director</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationforappointmentofID_Signed.pdf?v=1750666498')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation for appointment of Independent Director</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/DisclosureReconstitutionofcommittees_Signed.pdf?v=1750666472')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Disclosure for reconstitution of Committees</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ComplianceofRegulation74subsection5_f6a72177-3faa-40f8-9ba4-b272149b2cc7.pdf?v=1713266070')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Compliance Under Regulation 74(5)</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Regulation_76_ROSCAR_31032024.pdf?v=1713425348')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Regulation 76 ROSCAR 31032024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Shareholding_Pattern_31032024.pdf?v=1713789988')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                   >
+                    <p class="tab-content-card-text">Shareholding Pattern 31032024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Disclosure_of_Related_Party_Transaction_as_on_31.03.2024.pdf?v=1717230541')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Disclosure of Related Party Transaction as on 31.03.2024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange_BoardMeeting_notice.pdf?v=1716204585')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice Board Meeting Intimation SE</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Closure_of_Trading_Window.pdf?v=1720001405')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Closure of Trading Window</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Outcome_of_Board_Meeting.pdf?v=1720001613')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome of Board Meeting</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/News_paper_Publication.pdf?v=1720001695')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">News paper Publication</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ESOP.pdf?v=1720083773')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">ESOP</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Valuation_Report.pdf?v=1720083764')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Valuation Report</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Annexure_IV_final_1.pdf?v=1720087784')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Annexure IV Final</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoSE05072024.pdf?v=1720181860')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to SE05072024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/00_Outcome_of_the_Board_Meeting.pdf?v=1725623201')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome of Board Meeting</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NSE_NEWSPAPER_EVOTING.pdf?v=1725623187')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">NSE Newspaper Evoting</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NEWSPAPER_ADV_NOTICE_AGM.pdf?v=1725886753')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Newspaper Adv. Notice AGM</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationToSE.pdf?v=1727529051')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to SE</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/FINAL_OUTCOME_BM_FS.pdf?v=1731661456')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Final Outcome of BM</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/FINAL_UTILIZATION_DEVIATION.pdf?v=1731661437')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Final Utilization Deviation</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/FINAL_RPT_30092024.pdf?v=1731661437')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Final RPT</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange_19ffb307-7249-4479-a894-aece0e928f7a.pdf?v=1731661434')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to Exchange</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationofPostponement.pdf?v=1731661434')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation of Postponement</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/AnnouncementEarningsConcall.pdf?v=1732000704')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation – Earning conference call</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimation_Adjournment.pdf?v=1751958087')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation Adjournment</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange_BM_Signed.pdf?v=1751958114')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to Exchange BM - Signed</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/OUTCOME_FINANCIALS31032025.pdf?v=1751958116')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome Financials</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/OUTCOME_ALL.pdf?v=1751958117')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome All</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/RPT_FINAL-31.03.2025.pdf?v=1751958099')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">RPT Final</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Statement_of_Utilization_Revised_Final.pdf?v=1751958118')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Statement of Utilization Revised Final</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ESOP_disclosure.pdf?v=1757399109')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">ESOP disclosure</p>
+                  </div>
+                </div>
+                {% comment %}  {% endcomment %}
+                  <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Newspaper_Publication_-_Notice_of_AGM.pdf?v=1757338282')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                   >
+                    <p class="tab-content-card-text">Newspaper Publication</p>
+                  </div>
+
+                   <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Proceedings_of_the_EGM.pdf?v=1758344802')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Proceedings of the EGM</p>
+                  </div>
+                   <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/General_Update_Appointment.pdf?v=1758344802')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">General Update Appointment</p>
+                  </div>
+                   <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Outcome_of_Board_Meeting22082025.pdf?v=1758344801')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome of Board Meeting</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Voting_Results_EGM_Scrutinizer_Report.pdf?v=1758345460')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Voting Results EGM Scrutinizer Report</p>
+                  </div>
+
+                    <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/INTIMATION_RETIREMENT.pdf?v=1769858687')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">INTIMATION RETIREMENT</p>
+                  </div>
+
+
+                </div>
+
+                 {% comment %}  {% endcomment %}
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('egm-notice')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>EGM Notice</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="egm-notice" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoSENoticeofEGM.pdf?v=1705468200')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to Stock Exchange</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoSENoticeofEGM15012024.pdf?v=1705468204')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation of Publication of Newspaper AD</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Initimation_to_Stock_Exchange_ProceedingsofEGM.pdf?v=1707225214')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Proceedings of EGM</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimtion_ScrutinizerReportandVotingResultsEGM06022024.pdf?v=1707377357')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Voting Results & Combined Scrutinizer’s Report</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_EGM_final.pdf?v=1720090669')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of EGM</p>
+                  </div>
+                </div>
+                <!-- FY 2025-26 Documents -->
+            <div class="tab-content tab-content-style" data-fiscal-year="FY 2025-26">
+            <div
+            class="tab-content-card"
+           onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_EGM.pdf?v=1756115150')"
+         >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825"
+          >
+          <p class="tab-content-card-text">Notice of EGM</p>
+        </div>
+      </div>
+ 
+              </div>
+            </div>
+          </div>
+
+
+
+          {% comment %} 
+           <div class="subtab" onclick="toggleSubSection('agm-notice')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>AGM Notice</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="agm-notice" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_4th_Annual_General_Meeting_of_Newjaisa_Technologies_Limited.pdf?v=1725618646')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of 4th AGM</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div> 
+          {% endcomment %}
+           
+        {% comment %}  {% endcomment %}
+
+<div class="subtab" onclick="toggleSubSection('agm-notice')">             
+  <div class="subtab-content">               
+    <div class="subtab-title">                 
+      <span>AGM Notice</span>                 
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="size-6"
+        style="width:16px;height:16px;"
+      >                   
+        <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />                 
+      </svg>               
+    </div>                
+    
+    <div id="agm-notice" class="subsection" style="display:none">
+      <!-- FY 2023-24 AGM Notice -->                 
+      <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">                   
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_4th_Annual_General_Meeting_of_Newjaisa_Technologies_Limited.pdf?v=1725618646')"
+        >                     
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+          >                     
+          <p class="tab-content-card-text">Notice of 4th AGM (FY 2023-24)</p>                   
+        </div>                 
+      </div>
+      
+      <!-- FY 2024-25 AGM Notice -->               
+      <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">                   
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_AGM.pdf?v=1757338274')"
+        >                     
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+          >                     
+          <p class="tab-content-card-text">Notice of 5th AGM (FY 2024-25)</p>                   
+        </div> 
+        
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimation_of_Notice_of_AGM.pdf?v=1757338274')"
+        >                     
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+          >                     
+          <p class="tab-content-card-text">Intimation of Notice of AGM (FY 2024-25)</p>                   
+        </div>           
+        
+
+      </div>               
+    </div>
+                           
+  </div>           
+</div>
+
+{% comment %}  {% endcomment %}
+
+          <div class="subtab" onclick="toggleSubSection('HY-result')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Half Yearly Financial Results</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="HY-result" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Half_Yearly_Statements-30.09.2023_1.pdf?v=1700823531')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Outcome_of_the_Board_Meeting_30.05.2024.pdf?v=1717241964')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H2-FY-2023-24</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Limited_Review_Report_and_financials.pdf?v=1731661456')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2024-25</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Audit_Report_and_Financial_Statements-31.03.2025.pdf?v=1751957095')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H2-FY-2024-25</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          {% comment %}  
+          <div class="subtab" onclick="toggleSubSection('annual-result')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Annual Report</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="annual-result" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Annual_Report_2023_24_NewJaisa_Technologies_Limited.pdf?v=1725942551')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">FY-2023-24</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          {% endcomment %}
+{% comment %}  {% endcomment %}
+ <div class="subtab" onclick="toggleSubSection('annual-result')">             
+  <div class="subtab-content">               
+    <div class="subtab-title">                 
+      <span>Annual Report</span>                 
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" style="width:16px;height:16px;">                   
+        <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />                 
+      </svg>               
+    </div>                
+    <div id="annual-result" class="subsection" style="display:none">                 
+      <!-- FY 2023-24 Card -->
+      <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">                   
+        <div class="tab-content-card" onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Annual_Report_2023_24_NewJaisa_Technologies_Limited.pdf?v=1725942551')">                     
+          <img alt="pdf" height="64px" width="64px" style="width:64px !important;height:64px!important;" src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/" >                     
+          <p class="tab-content-card-text">FY-2023-24</p>                   
+        </div>                 
+      </div>               
+      
+      <!-- FY 2024-25 Card -->
+      <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">                   
+        <div class="tab-content-card" onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Annual_Report-_FY_2024-25.pdf?v=1757337594')">                     
+          <img alt="pdf" height="64px" width="64px" style="width:64px !important;height:64px!important;" src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/" >                     
+          <p class="tab-content-card-text">FY-2024-25</p>                   
+        </div>                 
+      </div>               
+    </div>                             
+  </div>           
+</div>
+
+
+
+{% comment %}  {% endcomment %}
+
+
+          <div class="subtab" onclick="toggleSubSection('call-audio')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Call Audio</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="call-audio" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_Technologies_Limited_H1_FY24_Earnings_Call_Audio_Recording.mp3?v=1700823760')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/volume.png?v=1723896072' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2023-24</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://www.youtube.com/watch?v=8jWiiM58Qws')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/volume.png?v=1723896072' }}/"
+                    >
+                    <p class="tab-content-card-text">H2-FY-2023-24</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/New_Jaisa_Technologies_Ltd_-_H1FY25_Post_Earnings_Conference_Call_1_1.mp3?v=1732106238')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/volume.png?v=1723896072' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2024-25</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="subtab" onclick="toggleSubSection('call-transcript')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Call Transcript</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="call-transcript" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_Earnings_Call_Transcript_-H1_FY24_1.pdf?v=1701244462')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/TranscriptConcallFY31032024.pdf?v=1717757450')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H2-FY-2023-24</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_Technologies_Ltd_-_H1FY25_Post_Earnings_Conference_Call_Transcript.docx.pdf?v=1732619103')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H1-FY-2024-25</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('half-year-presentation')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Presentation</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="half-year-presentation" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/New_Jaisa_Technology_IP_H2_FY24_Draft5.pdf?v=1717565632')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H2 - FY 2023-24</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NewJaisa_Technologies_Ltd_-_Investor_Presentation_-_H1_FY25_1.pdf?v=1732105689')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">H1 - FY 2024-25</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('evoting')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>E-Voting</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+
+              <div id="evoting" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/PublicNoticeofEvotingKannada.pdf?v=1705468203')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Public Notice of Evoting - Kannada</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div id="announcement" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;">ANNOUNCEMENT</h3>
+      <div class="presentation-content-div">
+        <div class="investor-meet-tab">
+          <div class="subtab" onclick="toggleSubSection('notice-finance')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Notice</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="notice-finance" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2023-24">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Notice_of_Board_Meeting-_November_01_2023.pdf?v=1699085880')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of Board Meeting H1-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Schedule_of_Analyst_or_Investor_Meet_on_November_02_2023.pdf?v=1699085880')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Schedule of Analyst</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange.pdf?v=1704970602')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice of Board Meeting H2-FY-2023-24</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Diwali_Sales_press_release.pdf?v=1704970586')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Diwali Sales Pre Release</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/AnnouncementAcaciaPartners.pdf?v=1704970603')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Annoncement Accacia Partners</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/OutcomeBM10012024.pdf?v=1704970602')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">OutcomeBM10012024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Intimation_of_Trading_window_closure.pdf?v=1711689709')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation of Trading window closure</p>
+                  </div>
+                </div>
+                <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ComplianceofRegulation74subsection5_f6a72177-3faa-40f8-9ba4-b272149b2cc7.pdf?v=1713266070')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Compliance Under Regulation 74(5)</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Regulation_76_ROSCAR_31032024.pdf?v=1713425348')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Regulation 76 ROSCAR 31032024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Shareholding_Pattern_31032024.pdf?v=1713789988')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Shareholding Pattern 31032024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Disclosure_of_Related_Party_Transaction_as_on_31.03.2024.pdf?v=1717230541')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Disclosure of Related Party Transaction as on 31.03.2024</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoExchange_BoardMeeting_notice.pdf?v=1716204585')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Notice Board Meeting Intimation SE</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Closure_of_Trading_Window.pdf?v=1720001405')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Closure of Trading Window</p>
+                  </div>
+
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Outcome_of_Board_Meeting.pdf?v=1720001613')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Outcome of Board Meeting</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/News_paper_Publication.pdf?v=1720001695')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">News paper Publication</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ESOP.pdf?v=1720083773')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">ESOP</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Valuation_Report.pdf?v=1720083764')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Valuation Report</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Annexure_IV_final_1.pdf?v=1720087784')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Annexure IV Final</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/IntimationtoSE05072024.pdf?v=1720181860')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Intimation to SE05072024</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div
+      id="corporate-governance"
+
+      style="display:none;padding-top:3%;"
+    >
+      <h3 style="text-align:center;color:#333;">Corporate Governance</h3>
+
+      <div class="presentation-content-div">
+        <div class="investor-meet-tab">
+          <div class="subtab" onclick="toggleSubSection('board-of-directors')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Board of Directors</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="board-of-directors" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Board_of_Directors.pdf?v=1746603259')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Board of Directors</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('committee')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Committees</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="committee" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Composition-of-Committees.pdf?v=1746603259')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Committees of Board Meeting</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('independent')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Independent Directors</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="independent" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/11._Terms_Conditions_of_ID.pdf?v=1689920308')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Terms and Conditions of Appointment of Independent Directors</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/9._Familarization_program_of_ID.pdf?v=1689920308')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Familiarisation Programme for Independent Directors</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('policy')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Policies</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="policy" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/17._CSR_Policy.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Corporate Social Responsibility Policy</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/8._Whistleblower_Policy.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Whistle Blower Policy</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/2._NRC_Policy_and_Board_Diversity_Policy.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Nomination and Remuneration Policy</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/7.Policy_on_Materiality_of_Events.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Policy on Materiality of Events and Information</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/1._Archival_Policy.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Archival Policy</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/20._POLICY_ON_MATERIAL_SUBSIDIARIES_99fb76de-309a-403f-ab87-dffa2f54e4e5.pdf?v=1689934116')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Policy on Material Subsidiary(s)</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/4._Policy_on_Sexual_Harassment_1.pdf?v=1690281293')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Policy on Sexual Harassment</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/5._Fair_Disclousers_of_UPSI_Code_1.pdf?v=1690281345')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Fair Disclousers of UPSI Code</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/6._Policies_procedure_for_enquiry-Leak_of_UPSI_1.pdf?v=1690281344')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Policies & procedure for enquiry-Leak of UPSI</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/13._Code_of_Conduct.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Code of conduct for board members</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/10._Insider_Trading_Code.pdf?v=1689918744')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Insider trading code</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/19._Policy_for_identifying_material_group_companies_litigations_and_creditors_a0b7d785-28fd-4470-87b1-11f359e69b5a.pdf?v=1690281242')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">
+                      Policy for identifying material group companies, litigations and creditors
+                    </p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/POLICY_ON_RELATED_PARTY_TRANSACTIONS.pdf?v=1746603453')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Policy on related party transaction</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+        </div>
+      </div>
+    </div>
+    <div id="press-release" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;">PRESS RELEASE</h3>
+
+      <div class="tab-content tab-content-style" data-fiscal-year="FY 2024-25">
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Press_Release_NewJaisa_and_Quickheal_Partnership_Deepti_3.7.24_revised_002_.docx.pdf?v=1720073065')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">NewJaisa and Quick Heal Partnership</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Newjaisa_Press_Release-_revised.pdf?v=1733490495')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">Landmark Milestone with Largest B2B Order</p>
+        </div>
+      </div>
+    </div>
+    <div id="contact" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;margin-bottom:3%;">INVESTORS CONTACT</h3>
+      <div class="invetsor-contact-div" style="margin-bottom:3%;">
+        <div class="contact-card">
+          <p style="font-size:18px;font-weight:600;margin:1% 0%;color:#0D77B6;">Registrar And Transfer Agent</p>
+          <p style="font-size:14px;font-weight:500;margin:1% 0%;color:grey;">
+            Bigshare Services Private Limited Pinnacle Business Park, Office No S6-2, 6th, Mahakali Caves Rd, next to
+            Ahura Centre, Andheri East, Mumbai400093, Maharashtra.Contact Person: Mr. Manjeev Mahimkar
+          </p>
+          <p><strong>E-mail:</strong> ipo@bigshareonline.com</p>
+          <p><strong>Phone No.:</strong>+91 – 22 – 6263 8200</p>
+        </div>
+        <div class="contact-card">
+          <p style="font-size:18px;font-weight:600;margin:1% 0%;color:#0D77B6;">Secretarial Department</p>
+          <p style="font-size:14px;font-weight:500;margin:1% 0%;color:grey;">
+            Registered office Address: Sy No. 38/1B, 39/1, 39/2 and 39/3, Arekere Village, Begur Hobli, Bannerghatta
+            Road, Bengaluru, Bengaluru South-560076, Karnataka, India.
+          </p>
+          <p><strong>Email: </strong>cs@newjaisa.com</p>
+          <p><strong>Phone No.:</strong>+91 7093836664</p>
+        </div>
+        <div class="contact-card">
+          <p style="font-size:18px;font-weight:600;margin:1% 0%;color:#0D77B6;">Compliance Officer</p>
+          <p style="font-size:14px;font-weight:500;margin:1% 0%;color:grey;">
+            Mrs. Gurprit Kaur, Address: Sy No. 38/1B, 39/1, 39/2 and 39/3, Arekere Village, Begur Hobli, Bannerghatta
+            Road, Bengaluru, Bengaluru South-560076, Karnataka, India
+          </p>
+          <p><strong>Email:</strong> cs@newjaisa.com</p>
+          <p><strong>Phone No.:</strong>+91 7093836664</p>
+        </div>
+      </div>
+    </div>
+    <div id="ipo" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;margin-bottom:3%;">IPO</h3>
+      <div class="tab-content tab-content-style" data-fiscal-year="">
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/DRHP_NewJaisa.pdf?v=1691040740')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">DRHP</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/RHP_Master_File_V3_SA17092023_9.30_PM.pdf?v=1695020425')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">RHP</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ADDENDUM_to_DRHP_SA12092023-final.pdf?v=1694582347')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">ADDENDUM TO DRHP</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ADDENDUM_to_RHP_SA2592023.pdf?v=1695626387')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">ADDENDUM TO RHP</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Prospectus_29092023_11.24_pm_1.pdf?v=1696071271')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">Prospectus</p>
+        </div>
+        <div
+          class="tab-content-card"
+          onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Complaint_corresponsdence_1.pdf?v=1695712973')"
+        >
+          <img
+            alt="pdf"
+            height="64px"
+            width="64px"
+            style="width:64px !important;height:64px!important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}"
+          >
+          <p class="tab-content-card-text">Complaint Correspondence</p>
+        </div>
+      </div>
+    </div>
+    <div id="contract" style="display:none;padding-top:3%;">
+      <h3 style="text-align:center;color:#333;">MATERIAL CONTRACT AND DOCUMENT</h3>
+      <div class="presentation-content-div">
+        <div class="investor-meet-tab">
+          <div class="subtab" onclick="toggleSubSection('material-doc')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Material Document</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="material-doc" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Issue_Agreement.pdf?v=1692600091')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Issue Agreement</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/RTA_Agreement.pdf?v=1692600119')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">RTA Agreement</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/NSDL-Tripartite_Agreement.pdf?v=1692600055')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">NSDL Tripartite Agreement</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/CDSL-Tripartite_Agreement.PDF?v=1692600052')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">CDSL Tripartite Agreement</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Banker_to_the_Issue_Agreement.pdf?v=1695196764')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Banker to the Issue Agreement</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('certificate')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Copy of Certifcate</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="certificate" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/MOA.pdf?v=1692597633')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">MOA</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/AOA.pdf?v=1692597653')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">AOA</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/COI.pdf?v=1692597633')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">COI</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('resolution')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>IPO Resolutions</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="resolution" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BR-_IPO.pdf?v=1692598279')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">BR IPO</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/SR-_IPO.pdf?v=1692598276')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">SR IPO</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('consents')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Consents</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="consents" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Consents.pdf?v=1692599403')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">Consents</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="subtab" onclick="toggleSubSection('statements')">
+            <div class="subtab-content">
+              <div class="subtab-title">
+                <span>Financial Statements and Reports</span>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="1.5"
+                  stroke="currentColor"
+                  class="size-6"
+                  style="width:16px;height:16px;"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                </svg>
+              </div>
+              <div id="statements" class="subsection" style="display:none">
+                <div class="tab-content tab-content-style" data-fiscal-year="">
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Financial_Statements_and_reports-2020-21.pdf?v=1692598702')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">2020-21</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Financial_Statements_and_reports-2021-22.pdf?v=1692598699')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">2021-22</p>
+                  </div>
+                  <div
+                    class="tab-content-card"
+                    onclick="window.open('https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Financial_Statements_and_reports-2022-23.pdf?v=1692598696')"
+                  >
+                    <img
+                      alt="pdf"
+                      height="64px"
+                      width="64px"
+                      style="width:64px !important;height:64px!important;"
+                      src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logotype_1.png?v=1723801825' }}/"
+                    >
+                    <p class="tab-content-card-text">2022-23</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

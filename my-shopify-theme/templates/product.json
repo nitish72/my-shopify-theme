@@ -1,0 +1,558 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "breadcrumb",
+      "settings": {
+        "section_visibility": "always",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 20,
+        "top_space_mobile": 15,
+        "bottom_space_mobile": 15
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "25ec0933-a7f7-4e2b-abcc-db44a4b06822": {
+          "type": "title",
+          "settings": {}
+        },
+        "7f9723ab-91be-4176-8dfd-073b7d3b08cd": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": true,
+            "sticky_form": true
+          }
+        },
+        "loox_reviews_loox_rating_BQmhFP": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "contentSize": 16,
+            "pattern": "",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "",
+            "starColor": "",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
+        "text_jma4MY": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "text": "2.5% less than Amazon",
+            "sticky_form": true
+          }
+        },
+        "cd105ae7-f62b-4c97-a912-cba83a6f524c": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "e04c9034-40f4-488a-9771-6b79d314c85b": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "inventory_status_RhKHMQ": {
+          "type": "inventory-status",
+          "settings": {
+            "sticky_form": false,
+            "inventory-status": true
+          }
+        },
+        "description_RTyD6n": {
+          "type": "description",
+          "settings": {
+            "description_visibility": "always"
+          }
+        },
+        "payu_widget_YQA94k": {
+          "type": "payu_widget",
+          "settings": {}
+        },
+        "icon_with_text_g6kPnY": {
+          "type": "Icon-with-text",
+          "settings": {
+            "svg_icon1": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewbox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"size-6\">\n  <path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 12.75 11.25 15 15 9.75M21 12a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z\"></path>\n</svg>",
+            "text1": "72 Qality Check",
+            "svg_icon2": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewbox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"size-6\">\n  <path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 15 3 9m0 0 6-6M3 9h12a6 6 0 0 1 0 12h-3\"></path>\n</svg>",
+            "text2": "14 Days Replacement",
+            "svg_icon3": "<svg xmlns=\"http://www.w3.org/2000/svg\" fill=\"none\" viewbox=\"0 0 24 24\" stroke-width=\"1.5\" stroke=\"currentColor\" class=\"size-6\">\n  <path stroke-linecap=\"round\" stroke-linejoin=\"round\" d=\"M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z\"></path>\n</svg>",
+            "text3": "1 Year Warranty"
+          }
+        },
+        "96e9aa97-0de3-428d-a50b-3bcda9c980d1": {
+          "type": "buttons",
+          "settings": {
+            "sticky_form": true,
+            "show_dynamic_checkout": true,
+            "show_recipient_form": false,
+            "add_multipliers": ""
+          }
+        },
+        "shiprocket_promise_promise_widget_aeianc": {
+          "type": "shopify://apps/shiprocket-promise/blocks/promise_widget/c8f3f033-bec6-4084-8d6a-4d05e2a5ba32",
+          "settings": {}
+        },
+        "query_form_38gJYM": {
+          "type": "query_form",
+          "disabled": true,
+          "settings": {
+            "sticky_form": true,
+            "title": "Ask a question",
+            "is_query_form_with_share": false,
+            "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44"
+          }
+        },
+        "3a53301d-17f6-4335-90d8-d082efd67f89": {
+          "type": "shareicons",
+          "settings": {
+            "sticky_form": true,
+            "facebook": true,
+            "twitter": true,
+            "linkedin": true,
+            "pininterest": false
+          }
+        },
+        "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b": {
+          "type": "complementary_products",
+          "settings": {
+            "sticky_form": true,
+            "heading": "You might also Need...",
+            "products_count": 8
+          }
+        },
+        "countdown_8fFh3M": {
+          "type": "countdown",
+          "disabled": true,
+          "settings": {
+            "heading_text": "countdown",
+            "end_date": "01/01/2025"
+          }
+        },
+        "loox_reviews_loox_snippets_widget_TbKNYR": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-snippets-widget/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "alignment": "center",
+            "max-width": "",
+            "color-scheme": "default",
+            "shadow": "",
+            "show-rating": true,
+            "show-image": true,
+            "hide-arrows-mobile": false,
+            "font-size": 14,
+            "show-border": false,
+            "border-radius": 16,
+            "background-color": "#ffffff",
+            "text-color": "",
+            "name-color": "",
+            "rating-icon-color": "",
+            "border-color": "",
+            "shadow-color": "",
+            "reviews-limit": 10
+          }
+        }
+      },
+      "block_order": [
+        "25ec0933-a7f7-4e2b-abcc-db44a4b06822",
+        "7f9723ab-91be-4176-8dfd-073b7d3b08cd",
+        "loox_reviews_loox_rating_BQmhFP",
+        "text_jma4MY",
+        "cd105ae7-f62b-4c97-a912-cba83a6f524c",
+        "e04c9034-40f4-488a-9771-6b79d314c85b",
+        "inventory_status_RhKHMQ",
+        "description_RTyD6n",
+        "payu_widget_YQA94k",
+        "icon_with_text_g6kPnY",
+        "96e9aa97-0de3-428d-a50b-3bcda9c980d1",
+        "shiprocket_promise_promise_widget_aeianc",
+        "query_form_38gJYM",
+        "3a53301d-17f6-4335-90d8-d082efd67f89",
+        "1e2eab4b-e2e0-4867-9b0e-73dc4cd0fd2b",
+        "countdown_8fFh3M",
+        "loox_reviews_loox_snippets_widget_TbKNYR"
+      ],
+      "settings": {
+        "full_width_content": true,
+        "enable_sticky_product": false,
+        "sticky_type": "stickyform",
+        "product_image_size": "auto",
+        "enable_bundle_products": false,
+        "bundle_heading": "Bundle products",
+        "bundle_description": "",
+        "bundle_products": [],
+        "bundle_grid_image_size": "square",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "service_locator_UT8Bd6": {
+      "type": "service-locator",
+      "disabled": true,
+      "custom_css": [],
+      "name": "Service Locator",
+      "settings": {}
+    },
+    "custom_liquid_jPLjrd": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<!-- Elfsight Google Reviews | PDP v2 -->\n<script src=\"https://elfsightcdn.com/platform.js\" async></script>\n<div class=\"elfsight-app-8394312b-4433-4a52-b0ba-b896879c1fac\" data-elfsight-app-lazy></div>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_T7RMzR": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_fm8cPG": {
+          "type": "heading",
+          "settings": {
+            "heading": "[HexaTrust] - The Gold Standard in Refurbished IT Asset",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_fm8cPG"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 45,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_HMVL7p": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div style=\"cursor:pointer;\" onclick=\"window.location.href='https://newjaisa.com/pages/newjaisa-trust'\">\n    <img style=\"border-radius:10px;object-fit:contain;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Hexa_trust_2-01-1.jpg?v=1744087915\"/>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 5
+      }
+    },
+    "featured_content_Xxaa6y": {
+      "type": "featured-content",
+      "blocks": {
+        "media_xJNQtC": {
+          "type": "media",
+          "settings": {
+            "subheading": "With every laptop",
+            "heading": "Free Quick Heal Total Security",
+            "heading_size": "h3",
+            "seo_heading": "h2",
+            "block_tags": "[SIA: Security Intelligent Assistant][metaProtect][Dark Web Monitoring 2.0][Parental control][Safe banking][Phishing protection][Spy Alert][Scam link protection][Data breach protection][Advanced Anti-Ransomware][Data Backup][Security Score Insights]",
+            "description": "<p>Best All-round Protection<br/><strong>Features</strong></p><p></p><p></p><p></p>",
+            "image": "shopify://shop_images/total_security.webp",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        },
+        "collection_BNTJXP": {
+          "type": "collection",
+          "disabled": true,
+          "settings": {
+            "featured_collection": "",
+            "coll_image": "shopify://shop_images/interner-security.webp",
+            "collection_custom_title": "Internet Security",
+            "coll_block_tags": "[All core protection][Email protection][Parental control][Safe banking][Phishing protection][Ransomeware protection]",
+            "coll_heading_text": "Counter text",
+            "coll_end_date": "",
+            "coll_btn_text": "Shop now",
+            "coll_button_as_link": false
+          }
+        },
+        "media_ChgQ8V": {
+          "type": "media",
+          "disabled": true,
+          "settings": {
+            "subheading": "",
+            "heading": "AntiVirus Pro",
+            "heading_size": "h3",
+            "seo_heading": "h3",
+            "block_tags": "[All core protection][Email protection][Ransomeware protection]",
+            "description": "<p>₹ 737</p><p><strong>Features</strong></p>",
+            "image": "shopify://shop_images/antivirus-pro.webp",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        }
+      },
+      "block_order": [
+        "media_xJNQtC",
+        "collection_BNTJXP",
+        "media_ChgQ8V"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "text": "",
+        "heading": "Your Security, Our Priority",
+        "highlight_style": "underline",
+        "bg__color": "solid",
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "description": "<h5><strong>Free 1 Year of Quick Heal Total Security Free with Every Laptop</strong></h5>",
+        "btn_text": "",
+        "btn_link": "https://www.quickheal.co.in/antivirus-for-windows?utm_source=google-search&utm_medium=cpc&utm_campaign=LS_Core_Brand_Desk_June23&utm_adgroup=Core_Brand_Exact&utm_term=quick%20heal&gad_source=1&gclid=CjwKCAjwuJ2xBhA3EiwAMVjkVIT9HXtTv1qTGBg235oUztaw10Mogp1JONPtH-EfRCoSfX6zDceNvxoCRBkQAvD_BwE",
+        "button_size": "small",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 25
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "section_visibility": "always",
+        "heading": "You may also like",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 10,
+        "card_size": "small",
+        "grid_image_size": "landscape",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 25,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 40
+      }
+    },
+    "1742209988a0539ff0": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_dynamic_section_JrYf46": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": false
+          }
+        },
+        "loox_reviews_loox_card_carousel_section_zUiN9k": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-card-carousel-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "disabled": true,
+          "settings": {
+            "maxWidth": 1100,
+            "borderRadius": 8,
+            "itemsPerView": 4,
+            "mobileItemsPerView": 1,
+            "maxNumberOfCharacters": 100,
+            "imageRatio": "0.72",
+            "reviewerNameColor": "#000000",
+            "textColor": "#000000",
+            "itemBackgroundColor": "#ffffff",
+            "starsColor": "",
+            "starsBackgroundColor": "#ffffff",
+            "arrows_backgroundColor": "#ffffff",
+            "arrows_iconColor": "#9a9a9a",
+            "shadow": "offset-dark",
+            "border_active": false,
+            "border_width": 2,
+            "border_color": "#000000",
+            "productIds": ""
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_dynamic_section_JrYf46",
+        "loox_reviews_loox_card_carousel_section_zUiN9k"
+      ],
+      "disabled": true,
+      "settings": {}
+    },
+    "17359855600d98cf17": {
+      "type": "apps",
+      "disabled": true,
+      "settings": {}
+    },
+    "collapsible_content_znUnHw": {
+      "type": "Collapsible-content",
+      "blocks": {
+        "text_DDpyMD": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">Why Choose Refurbished Laptops?</a>",
+            "page_content": "",
+            "description": "<ol><li><strong>Affordability:</strong>Refurbished laptops are often sold at a fraction of the cost of a new laptop. This means that you can get a high-quality laptop that fits your budget.</li><li><strong>Environmentally friendly:</strong>When you buy a refurbished laptop, you're helping to reduce electronic waste. Electronic waste is a significant problem worldwide, and by recycling electronic devices like laptops, we can help reduce the amount of waste that ends up in landfills.</li><li><strong>Quality:</strong>Refurbished laptops are tested and repaired by professionals to ensure that they're in good condition. This means that you can get a high-quality laptop that's just like new.</li></ol>"
+          }
+        },
+        "text_LWz697": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">How do we know about the support and warranty services at Newjaisa?</a>",
+            "page_content": "",
+            "description": "<p>At Newjaisa we provide a 1 year warranty to all customers for our every product. and Customer Support for our users. Any customer can contact 80884 03455 (Mon-Sat between 10AM to 7PM) or drop the mail at -<a href=\"mailto:support@newjaisa.com\">support@newjaisa.com</a></p>"
+          }
+        },
+        "text_3C4nPh": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/?_ab=0&_fd=0&_sc=1#\">How do I Return or Cancel an Order?</a>",
+            "page_content": "",
+            "description": "<ul><li>If, for any reason, You are not completely satisfied with a purchase We invite You to review our policy on refunds and returns. The following terms are applicable for any products that You purchased with Us. You are entitled to return your order within 14 days of receiving it.To start a return, you can contact us at support@newjaisa.com. If your return is accepted, we’ll send you instructions on how and where to send your package. Items sent back to us without first requesting a return will not be accepted. For Return/Replacement Queries you can reach out to us on :</li><li>Email ID :<a href=\"mailto:support@newjaisa.com\">support@newjaisa.com</a></li><li>Contact no. : 808840 03455 (Mon-Sat between 10AM to 7PM)</li></ul>"
+          }
+        },
+        "text_ejBgtB": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"/policies/refund-policy\" title=\"Refund Policy\">What is the refund process?</a>",
+            "page_content": "",
+            "description": "<p>Once we receive and inspect the returned goods:</p><ul><li>Refunds are processed within 14 days.</li><li>Refunds will be issued using the same method of payment as the original order.</li><li>No additional fees will be incurred for the refund.</li></ul><p>Note:</p><ul><li>Original Shipping Costs are not refunded, except if the return is due to an error on NewJaisa’s part.</li><li>A restocking fee of 10% of the purchase cost may apply in certain cases, depending on the condition of the returned item.</li></ul>"
+          }
+        },
+        "text_gQVJhg": {
+          "type": "text",
+          "settings": {
+            "heading": "<a href=\"https://newjaisa.com/pages/buy-back-policy\" title=\"https://newjaisa.com/pages/buy-back-policy\">How do I initiate a buyback?</a>",
+            "page_content": "",
+            "description": "<p>To initiate a buyback:</p><ul><li>Contact NewJaisa Customer Support:<br/><strong>Email:</strong> support@newjaisa.com <strong>Phone:</strong> 80884 03455</li><li><strong>Receive Instructions:</strong> Customer support will provide detailed instructions on packaging and shipping the product for return.</li><li><strong>Inspection and Refund:</strong> Upon receipt and inspection, the buyback value will be processed as a refund to the original payment method or as store credit, based on your preference.</li><li><a href=\"https://newjaisa.com/pages/buy-back-policy\">Refer to Buyback Policy</a></li></ul><p>Note:</p><ul><li>Deductions may apply if any damages or functional defects are found during inspection.</li><li>The value of the product will be credited only after all verification processes are complete.</li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "text_DDpyMD",
+        "text_LWz697",
+        "text_3C4nPh",
+        "text_ejBgtB",
+        "text_gQVJhg"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "style": "vertical",
+        "heading": "Frequently Asked Questions",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "enable_blur_overlay": true,
+        "default_open": "none",
+        "heading_color": "#000000",
+        "description_color": "#000000",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 60
+      }
+    },
+    "1742556331b6859f9e": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_dynamic_section_mcyQNf": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-dynamic-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "only_photos": false,
+            "aggregated": false,
+            "limit": 20,
+            "hide_thumbnails": false,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_dynamic_section_mcyQNf"
+      ],
+      "settings": {}
+    },
+    "17627797657722a753": {
+      "type": "apps",
+      "blocks": {
+        "shoppable_video_instagram_reel_video_pops_block_RfwQc4": {
+          "type": "shopify://apps/shoppable-video-instagram-reel/blocks/video-pops-block/f19e5d4b-198e-478b-9f10-15eb1964910e",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "shoppable_video_instagram_reel_video_pops_block_RfwQc4"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "service_locator_UT8Bd6",
+    "custom_liquid_jPLjrd",
+    "rich_text_T7RMzR",
+    "custom_liquid_HMVL7p",
+    "featured_content_Xxaa6y",
+    "related-products",
+    "1742209988a0539ff0",
+    "17359855600d98cf17",
+    "collapsible_content_znUnHw",
+    "1742556331b6859f9e",
+    "17627797657722a753"
+  ]
+}

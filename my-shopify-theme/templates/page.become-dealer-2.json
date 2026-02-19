@@ -1,0 +1,95 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_nGaJgY": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gaRQN6": {
+          "type": "heading",
+          "settings": {
+            "heading": "Reach out to us",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        },
+        "text_Wa7QBC": {
+          "type": "text",
+          "settings": {
+            "text": "<p>For any inquiries or questions regarding any purchase or requirement, please leave your contact information below and we will get back to you as soon as possible.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gaRQN6",
+        "text_Wa7QBC"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_iCaWWt": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-sm\">\n    {% if section.settings.heading != blank or section.settings.description != blank %}\n      <div class=\"section-title {{ section.settings.content_alignment}}\">\n        {% if section.settings.heading != blank %}\n          {%- capture highlightPrefix -%}\n            <span class=\"line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}\">\n          {%- endcapture -%}\n          {%- capture highlightSuffix -%}\n            {% if section.settings.highlight_style != 'background' %}\n              {% render 'marker', marker: section.settings.highlight_style %}\n            {% endif %}\n          </span>\n          {%- endcapture -%}\n          <{{ section.settings.seo_heading }} class=\"{{ section.settings.heading_size }} section-heading\">\n            {{ section.settings.heading | replace:\"[\", highlightPrefix | replace:\"]\",highlightSuffix }}\n          </{{ section.settings.seo_heading }}>\n        {% endif %}\n        {% if section.settings.description != blank %}\n          <p class=\"section-description rte\">\n            {{ section.settings.description }}\n          </p>\n        {% endif %}\n      </div>\n    {% endif %}\n\n    <form id=\"ContactFormB2B\" class=\"get-in-touch-form\" method=\"POST\">\n      <div class=\"row\">\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactName\">{{ 'templates.contact.form.name' | t }}</label>\n            <input type=\"text\" name=\"organizationName\" id=\"ContactName\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.name' | t }}\" required>\n          </div>\n          \n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactEmail\">{{ 'templates.contact.form.email' | t }}</label>\n            <input type=\"email\" name=\"email\" id=\"ContactEmail\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.email' | t }}\" required>\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactPhone\">{{ 'templates.contact.form.phone' | t }}</label>\n            <input type=\"number\" name=\"phone\" id=\"ContactPhone\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.phone' | t }}\" required>\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"organizationType\">{{ 'templates.contact.form.name' | t }}</label>\n            <input type=\"text\" name=\"organizationType\" id=\"organizationType\" class=\"form-control\" placeholder=\"Organization Type e.g SME,NGO etc\" required>\n          </div>\n        </div>\n        <div class=\"col-12 col-sm-6 col-md-6\">\n          \n           <div class=\"form-group\">\n            <label class=\"hidden\" for=\"location\">{{ 'Location' | t }}</label>\n            <input type=\"text\" name=\"location\" id=\"location\" class=\"form-control\" placeholder=\"{{ 'Location' }}\" required>\n          </div>\n          <div class=\"form-group\">\n            <label class=\"hidden\" for=\"ContactMessage\">{{ 'templates.contact.form.comment' | t }}</label>\n            <textarea name=\"message\" id=\"ContactMessage\" class=\"form-control\" placeholder=\"{{ 'templates.contact.form.comment' | t }}\" required></textarea>\n          </div>\n          <button type=\"submit\" class=\"button btn-block medium-btn post-btn\">{{ 'templates.contact.form.send' | t }}</button>\n        </div>\n      </div>\n    </form>\n\n    <div id=\"formMessageB2B\"></div>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 30
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "rich_text_nGaJgY",
+    "custom_liquid_iCaWWt"
+  ]
+}

@@ -1,0 +1,464 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_YJAnCc": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_Bxt3QE": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/laptop-from-above.jpg",
+            "subheading": "",
+            "heading": "For Each Business Need, NewJaisa Gives The Lead !",
+            "heading_size": "h2",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "Explore",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "medium",
+            "desktop_content_position": "d-center-left",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 25,
+            "subtext_color": "#ffffff",
+            "text_color": "#ffffff",
+            "description_color": "#ffffff",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_Bxt3QE"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 3,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "400px",
+        "mobile_height": "450px",
+        "color_scheme": "scheme-d0070b5e-8f91-40a2-951b-38db01eb287d",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_FV7Dbk": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".why-out-container {display: grid; grid-template-columns: repeat(6, 1fr); justify-content: center; align-items: start; gap: 2%;}",
+        "h2 {color: black !important;}",
+        ".why-title {font-size: 14px; font-weight: bold;}",
+        "@media (max-width: 500px) {.why-out-container {grid-template-columns: repeat(3, 1fr); gap: 2%; }}",
+        "@media (max-width: 400px) {.why-out-container {grid-template-columns: repeat(2, 1fr); gap: 3%; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"uk-section s-2\" >\n  <div class=\"uk-container\">\n    <h2 style=\"margin-bottom:4%;\" class=\"uk-text-light \">Why <span class=\"uk-text-bold textBlue uk-position-relative\"><strong>NewJaisa</strong></span> ?</h2>\n    <div class=\" why-out-container\">\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/saving.png?v=1722054392'   }}/></div>\n      <span class=\"why-title\">Cost Saving</span>\n      <span class=\"why-subtitle\">Up to 70% off </span>\n    </div>\n    <div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/handshake.png?v=1722054848'   }}/></div>\n      <span class=\"why-title\">Reliability</span>\n      <span class=\"why-subtitle\">Rigorously Tested </span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/shield_1.png?v=1722054621'  }}/></div>\n      <span class=\"why-title\">Warranty</span>\n      <span class=\"why-subtitle\">1-year Warranty</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/press-button.png?v=1722054930'  }}/></div>\n      <span class=\"why-title\">Wide Selection</span>\n      <span class=\"why-subtitle\">For Every Need</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/tax.png?v=1722055582'  }}/></div>\n      <span class=\"why-title\">Easy Finance </span>\n      <span class=\"why-subtitle\">Budget-Friendly</span>\n    </div>\n<div class=\"uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large\"  style=\"display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #0000000a;border-radius:10px;\" >\n        <div style=\"height:40px;width:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;\"><img alt=\"why-newjaisa\" style=\"width:30px !important;height:30px !important;\" src={{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/sustainability.png?v=1722055681' }}/></div>\n      <span class=\"why-title\">Sustainability </span>\n      <span class=\"why-subtitle\">Save the Earth</span>\n    </div>\n  </div>\n</div>\n</section>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "accordion_boxes_RDXhYn": {
+      "type": "accordion-boxes",
+      "blocks": {
+        "text_aiyAbb": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/company_1.png",
+            "block_heading": "Startup",
+            "block_sub_heading": "Boost productivity efficiently with our cost-effective solutions, designed to streamline workflows and automate tasks.",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Empower your entrepreneurial journey with our budget-friendly refurbished laptops and desktops.</p><p><a href=\"https://newjaisa.com/pages/business-requirement-form\" target=\"_blank\" title=\"https://newjaisa.com/pages/business-requirement-form\">Enquire Now</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_tze6Nq": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/building_1.png",
+            "block_heading": "SME",
+            "block_sub_heading": "Affordable solutions to streamline your operations and drive growth.",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Equip your small business with reliable refurbished laptops and desktops</p><p><a href=\"https://newjaisa.com/pages/sme\" target=\"_blank\" title=\"https://newjaisa.com/pages/sme\">Equire Now</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_atXA8p": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/online-test.png",
+            "block_heading": "Exam Centre",
+            "block_sub_heading": "Secure and reliable technology for conducting examinations smoothly.",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Ensure exam integrity and efficiency with our refurbished laptops and desktops</p><p><a href=\"https://newjaisa.com/pages/business-requirement-form\" target=\"_blank\" title=\"https://newjaisa.com/pages/business-requirement-form\">Equire Now</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_jywHNe": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/building_2.png",
+            "block_heading": "NGO",
+            "block_sub_heading": "Cost-efficient tools to empower your team in making a difference",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Support your noble cause with refurbished laptops and desktops</p><p><a href=\"https://newjaisa.com/pages/business-requirement-form\" target=\"_blank\" title=\"https://newjaisa.com/pages/business-requirement-form\">Enquire Now</a></p>",
+            "image_position": "top"
+          }
+        },
+        "text_79XrPf": {
+          "type": "text",
+          "settings": {
+            "image_id": "shopify://shop_images/healthcare.png",
+            "block_heading": "Health Care",
+            "block_sub_heading": "Reliable technology solutions for healthcare providers, ensuring efficiency and patient satisfaction",
+            "button_link": "",
+            "text_alignment": "text-left",
+            "block_description": "<p>Enhance patient care with our dependable refurbished laptops and desktops</p><p><a href=\"https://newjaisa.com/pages/business-requirement-form\" title=\"https://newjaisa.com/pages/business-requirement-form\">Enquire Now</a></p>",
+            "image_position": "top"
+          }
+        }
+      },
+      "block_order": [
+        "text_aiyAbb",
+        "text_tze6Nq",
+        "text_atXA8p",
+        "text_jywHNe",
+        "text_79XrPf"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "enable_card_border": false,
+        "enable_card_shadow": false,
+        "heading": "<strong>NewJaisa</strong> For",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "",
+        "text_alignment": "text-center",
+        "grid_image_size": "auto",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 20
+      }
+    },
+    "custom_liquid_hjzzEq": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        ".modal-head {display: none; /* Hidden by default */ position: fixed; z-index: 1; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0, 0, 0, 0.5); /* Black with transparency */}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<section class=\"uk-section s-2\" style=\"background: white;padding:2% 0% !important;\">\n  <div class=\"uk-container\" style=\"display:flex;justify-content:center;align-items:center; gap:10px;\">\n    <span style=\"font-size:22px; color:#2E4270; font-weight:800;\">Want to know more?</span>\n    <!-- Button to open modal -->\n    <button uk-toggle=\"target: #busiModal\" id=\"openModalBtn\" class=\"down-btn-busi\" id=\"contact-open\">\n      Download Brochure\n    </button>\n    <!-- Hidden link for download -->\n\n    <a\n      id=\"downloadLink\"\n      href=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Style_Guide.pdf?v=1721048130\"\n      download=\"Style_Guide.pdf\"\n      style=\"display: none;\"\n    ></a>\n  </div>\n</section>\n<div\n  id=\"busiModal\"\n  class=\"modal-head\"\n  uk-modal\n  style=\"padding:10% 0% !important;\"\n>\n  <div\n    class=\"uk-modal-dialog uk-modal-body busi-modal \"\n    style=\"\"\n  >\n {%- form 'contact', id: 'ContactForm', class: 'get-in-touch-form' -%}\n        <div class=\"row\">\n          <div class=\"col-12 col-sm-6 col-md-6\">\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"ContactName\">{{ 'templates.contact.form.name' | t }}</label>\n                <input\n                type=\"text\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"contact[name]\"\n                id=\"ContactName\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.name' | t }}\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"ContactEmail\">{{ 'templates.contact.form.email' | t }}</label>\n                <input\n                type=\"email\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"contact[email]\"\n                id=\"ContactEmail\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n                value=\"{% if form.email %}{{ form.email }}{% elsif customer %}{{ customer.email }}{% endif %}\"\n                aria-required=\"true\"\n                spellcheck=\"false\"\n                {% if form.errors contains 'email' %}\n                    aria-invalid=\"true\"\n                    aria-describedby=\"ContactForm-email-error\"\n                {% endif %}\n                placeholder=\"{{ 'templates.contact.form.email' | t }}\"\n                pattern=\"^([a-zA-Z0-9_\\\\-\\\\.]+)@((\\\\[[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.)|(([a-zA-Z0-9\\\\-]+\\\\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\\\\]?)$\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"ContactNumber\">{{ 'templates.contact.form.phone' | t }}</label>\n                <input\n                type=\"number\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"contact[number]\"\n                id=\"ContactNumber\"\n                autocomplete=\"phone\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.phone' | t }}\"\n                required\n                >\n            </div>\n            </div>\n            <div class=\"col-12 col-sm-6 col-md-6\">\n                <div class=\"form-group\">\n                    <label class=\"hidden\" for=\"ContactForm-body\">{{ 'templates.contact.form.comment' | t }}</label>\n                    <textarea\n                        id=\"ContactForm-body\"\n                        name=\"contact[Message]\"\n                        placeholder=\"{{ 'templates.contact.form.comment' | t }}\"\n                        class=\"form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                        required\n                        ></textarea>\n                </div>\n                <button type=\"submit\" class=\"button btn-block medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}\">\n                    {{ 'templates.contact.form.send' | t  }}\n                </button>\n            </div>\n        </div>\n      {%- if form.errors -%}\n        <div\n          class=\"form-message error \" autofocus>\n          <div class=\"form-message-title\" tabindex=\"-1\">\n            {{ form.errors.translated_fields.email | capitalize }}\n            {{ form.errors.messages.email }}\n          </div>\n        </div>\n      {%- endif -%}\n      {%- if form.posted_successfully? -%}\n        <div class=\"form-message success\" role=\"status\" tabindex=\"-1\" autofocus>\n          <p class=\"form-message-title\" tabindex=\"-1\">\n            {{- 'templates.contact.form.post_success' | t -}}\n          </p>\n        </div>\n      {%- endif -%}\n    {%- endform -%}\n</div>\n</div>\n<script>\n  document.addEventListener('DOMContentLoaded', function() {\n    // Find the form element\n    var form = document.getElementById('ContactForm');\n\n    // Attach event listener to form submission\n    form.addEventListener('submit', function(event) {\n      event.preventDefault(); // Prevent the form from submitting normally\n\n      // Optionally, perform client-side form validation if needed\n\n      // Trigger the file download\n      var downloadLink = document.getElementById('downloadLink');\n      if (downloadLink) {\n        downloadLink.click(); // Simulate a click on the hidden download link\n      }\n    });\n  });",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "contact_form_W7y7LY": {
+      "type": "contact-form",
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Heading here",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "description": "Description here",
+        "content_alignment": "text-left",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "logo_list_pN3XqW": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_yffMYz": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/vmart.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_xhMdUn": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/nasher_miles.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_jrakVB": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/object_one.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_DkaP8w": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/warpdirvw.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_zjJdnq": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/core.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_N9Ncjg": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/british_bio.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_mb64KM": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/tech_mahindra.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_YdGxMx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/mediatek.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_PMVqD8": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/shiksha.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_HhXRmc": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/lTERACY.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_yffMYz",
+        "logo_xhMdUn",
+        "logo_jrakVB",
+        "logo_DkaP8w",
+        "logo_zjJdnq",
+        "logo_N9Ncjg",
+        "logo_mb64KM",
+        "logo_YdGxMx",
+        "logo_PMVqD8",
+        "logo_HhXRmc"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "column_spacing": 10,
+        "grid_alignment": "left",
+        "swipe_mobile": true,
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "rtl",
+        "heading": "Our Business <strong>Partners</strong>",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_k8tBwE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_VRY3xh": {
+          "type": "heading",
+          "settings": {
+            "heading": "Ready to Get Started ?",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_ctmyWU": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get in touch with us today to discover how NewJaisa can assist your business in cutting costs and minimizing its environmental footprint. Explore our range of refurbished electronics to identify the ideal devices for your requirements.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_VRY3xh",
+        "text_ctmyWU"
+      ],
+      "custom_css": [
+        "h2 {color: black !important;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_PzMVia": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-xs\">\n    {% if section.settings.heading != blank or section.settings.description != blank %}\n      <div class=\"section-title {{ section.settings.content_alignment}}\">\n        {% if section.settings.heading != blank %}\n            {%- capture highlightPrefix -%}\n            <span class=\"line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}\">\n               {%- endcapture -%}\n               {%- capture highlightSuffix -%}\n               {% if section.settings.highlight_style != 'background' %}\n                {% render 'marker', marker: section.settings.highlight_style %}\n             {% endif %}\n            </span>\n            {%- endcapture -%}\n          <h2 class=\"{{ section.settings.heading_size }} section-heading\">\n           Get in Touch\n          </h2>\n        {% endif %}\n        {% if section.settings.description != blank %}\n          <p class=\"section-description rte\">\n            {{ section.settings.description }}\n          </p>\n        {% endif %}\n      </div>\n    {% endif %}\n    <form id=\"ContactFormBusiness\" class=\"get-in-touch-form\" method=\"POST\">\n        <div class=\"row\">\n          <div class=\"col-12 col-sm-6 col-md-6\">\n\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"organizationName\">{{ 'templates.contact.form.name' | t }}</label>\n                <input\n                type=\"text\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"organizationName\"\n                id=\"organizationName\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.name' | t }}\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"email\">{{ 'templates.contact.form.email' | t }}</label>\n                <input\n                type=\"email\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"email\"\n                id=\"email\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n               \n                aria-required=\"true\"\n                spellcheck=\"false\"\n              \n                placeholder=\"{{ 'templates.contact.form.email' | t }}\"\n                pattern=\"^([a-zA-Z0-9_\\\\-\\\\.]+)@((\\\\[[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.)|(([a-zA-Z0-9\\\\-]+\\\\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\\\\]?)$\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"contactNumber\">{{ 'templates.contact.form.phone' | t }}</label>\n                <input\n                type=\"number\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"contactNumber\"\n                id=\"contactNumber\"\n                autocomplete=\"phone\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.phone' | t }}\"\n                required\n                >\n            </div>\n            </div>\n            <div class=\"col-12 col-sm-6 col-md-6\">\n                <div class=\"form-group\">\n                <label class=\"hidden\" for=\"businessType\">{{ 'templates.contact.form.phone' | t }}</label>\n                  <select  id=\"businessType\" name=\"businessType\" placeholder=\"Select Oragnization Type\" class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"  required>\n                    <option value=\"\" disabled selected >Select Organization Type</option>\n                    <option value=\"Startup\">Startup</option>\n                    <option value=\"Exam Centre\">Exam Centre</option>\n                    <option value=\"NGO\">NGO</option>\n                    <option value=\"Health Care\">Health Care</option>\n                   \n                   \n                  </select>\n                  \n               \n            </div>\n                <div class=\"form-group\">\n                    <label class=\"hidden\" for=\"message\">{{ 'templates.contact.form.comment' | t }}</label>\n                    <textarea\n                        id=\"message\"\n                        name=\"message\"\n                        placeholder=\"{{ 'templates.contact.form.comment' | t }}\"\n                        class=\"form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                        required\n                        ></textarea>\n                </div>\n                <button type=\"submit\" class=\"button btn-block medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}\">\n                    {{ 'templates.contact.form.send' | t  }}\n                </button>\n            </div>\n        </div>\n      <div id=\"formMessageBusi\"></div>\n    </form>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_YJAnCc",
+    "custom_liquid_FV7Dbk",
+    "accordion_boxes_RDXhYn",
+    "custom_liquid_hjzzEq",
+    "contact_form_W7y7LY",
+    "logo_list_pN3XqW",
+    "rich_text_k8tBwE",
+    "custom_liquid_PzMVia"
+  ]
+}

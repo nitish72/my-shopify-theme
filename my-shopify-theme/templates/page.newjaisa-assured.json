@@ -1,0 +1,217 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_EiymfC": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_mKTUWa": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/hexatrust_banner-04_1.jpg",
+            "image_mobile": "shopify://shop_images/hexatrust_banner-02_1_4061c9e0-5b6b-4b17-9555-b56270e9be3c.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h2",
+            "seo_heading": "h3",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_mKTUWa"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "only-arrow",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_niMPEh": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"container-xs\">\n  <h2 style=\"color:#2E4270;text-align:center;margin:2% 0%;\">\n    Bringing You High Quality Refurbished Laptops and Desktops for an Exceptional Experience\n  </h2>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">Buyback & Return Assurance</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Hassle-free returns and upgrade-friendly policy</h6>\n\n      <p style=\"color:#353332;font-size:14px;\">\n        Not satisfied with your purchase? Return it within 14 days, no questions asked. We also offer a buyback option\n        when you're ready to upgrade.\n      </p>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BUYBACK_AND_RETURN.svg?v=1745995999\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/4e31678800d4439f82e08f27fd288205.mov\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n  </div>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/performance_guarantee.svg?v=1745996965\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/7ccafe038a6a4d1794110d3ccac5e25b.mov\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 class=\"nj-text-h3\" style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">Performance Guarantee</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Tested and tuned for reliable performance</h6>\n      <p style=\"color:#353332;font-size:14px;\">\n        Every device is tested for optimal performance under real-world conditions. We ensure smooth multitasking and\n        reliable speed, just like a new machine. Buy with confidence, knowing performance is never compromised.\n      </p>\n    </div>\n  </div>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 class=\"nj-text-h3\" style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">Price Value Guarantee</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Best-in-class quality at unbeatable prices</h6>\n      <p style=\"color:#353332;font-size:14px;\">\n        Get the best value for your money—premium devices at unmatched prices. We compare market rates to ensure you're\n        always getting a great deal. Affordability meets quality in every purchase.\n      </p>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design.svg?v=1745996688\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/5c638900b48c4dbab5a08d9d89b3105d.mov\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n  </div>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/warrnty.svg?v=1745997178\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/1066069d93c8412b9063b2c3c21050dc.mov\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 class=\"nj-text-h3\" style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">One-Year Warranty</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Extended protection for peace of mind</h6>\n      <p style=\"color:#353332;font-size:14px;\">\n        Enjoy peace of mind with our 1-year warranty on all devices. Covers hardware malfunctions and manufacturing\n        defects. We're here to support you long after the purchase.\n      </p>\n    </div>\n  </div>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 class=\"nj-text-h3\" style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">Like New Assured</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Refurbished to look and feel brand new</h6>\n      <p style=\"color:#353332;font-size:14px;\">\n        Our refurbished products go through strict quality checks to look and feel like new. Expect clean exteriors,\n        top-notch screens, and smooth functionality. You get premium quality without the premium price tag.\n      </p>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/like_new.svg?v=1745997800\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/696492ab50884e80972420d6022c0580.mov\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n  </div>\n  <div class=\"row-nj\" style=\"display:flex;justify-content:space-between;align-items:center;\">\n    <div style=\"width:46%;\" class=\"nj-img\">\n      <video\n        width=\"100%\"\n        height=\"255\"\n        controls\n        poster=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_1.svg?v=1745998243\"\n        style=\"object-fit:cover !important;border-radius:10px;\"\n      >\n        <source src=\"https://cdn.shopify.com/videos/c/o/v/aa365bbc591f48d6a03f5c976938f342.mp4\" type=\"video/mp4\">\n        <!-- <source src=\"movie.ogg\" type=\"video/ogg\"> -->\n        Your browser does not support the video tag.\n      </video>\n    </div>\n    <div style=\"width:46%;\" class=\"nj-text\">\n      <h3 class=\"nj-text-h3\" style=\"margin-bottom:2%;color:#2E4270;text-transform:uppercase;\">Data Security</h3>\n      <h6 style=\"font-size:14px;color:#0D77B6;margin-bottom:2%;\">Your digital safety is a priority</h6>\n      <p style=\"color:#353332;font-size:14px;\">\n        All our laptops come pre-installed with Quick Heal Total Security, providing comprehensive protection against\n        threats. With NewJaisa, you can use your device with complete peace of mind — no extra effort, no worries.\n      </p>\n    </div>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_rbrTUC": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_D9jTJy": {
+          "type": "heading",
+          "settings": {
+            "heading": "Real Reviews, Real Experiences",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_D9jTJy"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "1745989315d4579c92": {
+      "type": "apps",
+      "blocks": {
+        "loox_reviews_loox_agg_section_mWxR6E": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-agg-section/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "only_photos": false,
+            "hide_thumbnails": false,
+            "product_handle": "",
+            "aggregated": true,
+            "data-limit": 20,
+            "maxwidth": 1080,
+            "is_sample": true
+          }
+        }
+      },
+      "block_order": [
+        "loox_reviews_loox_agg_section_mWxR6E"
+      ],
+      "settings": {}
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_EiymfC",
+    "images_banner_DLzdFe",
+    "custom_liquid_niMPEh",
+    "rich_text_rbrTUC",
+    "1745989315d4579c92"
+  ]
+}

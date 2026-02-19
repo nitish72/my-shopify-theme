@@ -1,0 +1,228 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_egcRt4": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div {background-color: #0d77b6;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<a href=\"https://newjaisa.com/pages/campus-ambassador-program\">\n<div class=\"ambassador\">\n<img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/campus-new.png?v=1732014789\"></div>\n\n\n</a>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-e441be92-8339-4984-bbcc-d1a9670ec0e7",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_8GFnyG": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "p {font-size: 28px; line-height: 1.2; font-weight: 600; color: #2e4270;}",
+        "@media (max-width: 600px) {p {font-size: 20px; }}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<p>Join our Campus Ambassador Program to elevate your career and make an impact on your campus!</p>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 10
+      }
+    },
+    "featured_content_C9Kchg": {
+      "type": "featured-content",
+      "blocks": {
+        "media_L7JAHq": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Skill Development",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Leadership Skills][Networking][Marketing & Communication][Problem Solving]",
+            "description": "",
+            "image": "shopify://shop_images/Screenshot_2024-11-19_152848.png",
+            "heading_text": "",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        },
+        "collection_LU9aDM": {
+          "type": "collection",
+          "settings": {
+            "featured_collection": "",
+            "coll_image": "shopify://shop_images/Screenshot_2024-11-19_153059.png",
+            "collection_custom_title": "Exposure to the Tech Industry",
+            "coll_block_tags": "[Get Insights of Industry Trends][Access to Webinars][Access to Events]",
+            "coll_heading_text": "",
+            "coll_end_date": "",
+            "coll_btn_text": "",
+            "coll_button_as_link": false
+          }
+        },
+        "media_yRQEFm": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Boost Your Resume",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Real World Marketing][Leadership][Teamwork]",
+            "description": "",
+            "image": "shopify://shop_images/Screenshot_2024-11-19_153432.png",
+            "heading_text": "Counter text",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        },
+        "media_R7QxQg": {
+          "type": "media",
+          "settings": {
+            "subheading": "",
+            "heading": "Rewards & Incentives",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "block_tags": "[Certificate][Discount Offers][Internships][Entrepreneurial Experience]",
+            "description": "",
+            "image": "shopify://shop_images/Screenshot_2024-11-19_154449.png",
+            "heading_text": "",
+            "end_date": "",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "button_as_link": false
+          }
+        }
+      },
+      "block_order": [
+        "media_L7JAHq",
+        "collection_LU9aDM",
+        "media_yRQEFm",
+        "media_R7QxQg"
+      ],
+      "custom_css": [
+        ".featured-content-contain-desc {display: none;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "text": "",
+        "heading": "Perks of Being a Campus Ambassador",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_size": "h2",
+        "seo_heading": "h1",
+        "description": "",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_size": "small",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 10
+      }
+    },
+    "rich_text_F7JVtG": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_hiH96L": {
+          "type": "heading",
+          "settings": {
+            "heading": "Register Now",
+            "highlight_style": "underline",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_3GfLdb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Become a Campus Ambassador today and take the first step toward a brighter future in the tech world!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_hiH96L",
+        "text_3GfLdb"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "custom_liquid_WBjGCD": {
+      "type": "custom-liquid",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding\">\n  <div class=\"container-xs\">\n    {% if section.settings.heading != blank or section.settings.description != blank %}\n      <div class=\"section-title {{ section.settings.content_alignment}}\">\n        {% if section.settings.heading != blank %}\n            {%- capture highlightPrefix -%}\n            <span class=\"line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}\">\n               {%- endcapture -%}\n               {%- capture highlightSuffix -%}\n               {% if section.settings.highlight_style != 'background' %}\n                {% render 'marker', marker: section.settings.highlight_style %}\n             {% endif %}\n            </span>\n            {%- endcapture -%}\n          <h2 class=\"{{ section.settings.heading_size }} section-heading\">\n           Get in Touch\n          </h2>\n        {% endif %}\n        {% if section.settings.description != blank %}\n          <p class=\"section-description rte\">\n            {{ section.settings.description }}\n          </p>\n        {% endif %}\n      </div>\n    {% endif %}\n    <form id=\"ContactFormAmbassador\" class=\"get-in-touch-form\" method=\"POST\">\n        <div class=\"row\">\n          <div class=\"col-12 col-sm-6 col-md-6\">\n\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"name\">{{ 'templates.contact.form.name' | t }}</label>\n                <input\n                type=\"text\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"name\"\n                id=\"name\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.name' | t }}\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"instituteName\">{{ 'templates.contact.form.name' | t }}</label>\n                <input\n                type=\"text\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"instituteName\"\n                id=\"instituteName\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'Institute Name' }}\"\n                required\n                >\n            </div>\n            <div class=\"form-group\">\n                <label class=\"hidden\" for=\"email\">{{ 'templates.contact.form.email' | t }}</label>\n                <input\n                type=\"email\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"email\"\n                id=\"email\"\n                autocomplete=\"email\"\n                autocapitalize=\"off\"\n               \n                aria-required=\"true\"\n                spellcheck=\"false\"\n              \n                placeholder=\"{{ 'templates.contact.form.email' | t }}\"\n                pattern=\"^([a-zA-Z0-9_\\\\-\\\\.]+)@((\\\\[[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.[0-9]{1,3}\\\\.)|(([a-zA-Z0-9\\\\-]+\\\\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\\\\]?)$\"\n                required\n                >\n            </div>\n            \n            </div>\n            <div class=\"col-12 col-sm-6 col-md-6\">\n           <div class=\"form-group\">\n                <label class=\"hidden\" for=\"contactNumber\">{{ 'templates.contact.form.phone' | t }}</label>\n                <input\n                type=\"number\"\n                class=\"form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                name=\"contactNumber\"\n                id=\"contactNumber\"\n                autocomplete=\"phone\"\n                autocapitalize=\"off\"\n                placeholder=\"{{ 'templates.contact.form.phone' | t }}\"\n                required\n                >\n            </div>\n                <div class=\"form-group\">\n                    <label class=\"hidden\" for=\"message\">{{ 'templates.contact.form.comment' | t }}</label>\n                    <textarea\n                        id=\"message\"\n                        name=\"message\"\n                        placeholder=\"{{ 'templates.contact.form.comment' | t }}\"\n                        class=\"form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}\"\n                        required\n                        ></textarea>\n                </div>\n                <button type=\"submit\" class=\"button btn-block medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}\">\n                    {{ 'templates.contact.form.send' | t  }}\n                </button>\n            </div>\n        </div>\n      <div id=\"formMessageBusi\"></div>\n    </form>\n  </div>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "custom_liquid_egcRt4",
+    "custom_liquid_8GFnyG",
+    "featured_content_C9Kchg",
+    "rich_text_F7JVtG",
+    "custom_liquid_WBjGCD"
+  ]
+}

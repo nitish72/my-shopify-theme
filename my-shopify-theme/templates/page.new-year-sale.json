@@ -1,0 +1,946 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_HgQt8g": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_FJDU3D": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Live_v3.png",
+            "image_mobile": "shopify://shop_images/Mobile_Live_cef4c81f-dcd3-4864-b02a-f9ee1cc7f2a6.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_jPxUDf": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/IMG_3336.png",
+            "image_mobile": "shopify://shop_images/IMG_3335.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_FJDU3D",
+        "slide_jPxUDf"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "dots",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_ABNx3n": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"sale-strip\" onclick=\"window.location.href=''\">\n  <!-- LEFT: COUNTDOWN + CODE -->\n  <div class=\"strip-left\">\n    <div class=\"strip-left-inner\">\n      <div class=\"strip-countdown-block\">\n        <p class=\"strip-small-label\">Offer ends in</p>\n\n        <!-- IMPORTANT: this wrapper + classes match the JS -->\n       <div class=\"strip-countdown countdown-timer-2\"\n     data-launch-date=\"2026-01-15T23:59:59\">\n  <div>\n    <span class=\"days\">00</span>\n    <small>Days</small>\n  </div>\n  <div>\n    <span class=\"hours\">00</span>\n    <small>Hrs</small>\n  </div>\n  <div>\n    <span class=\"minutes\">00</span>\n    <small>Mins</small>\n  </div>\n  <div>\n    <span class=\"seconds\">00</span>\n    <small>Secs</small>\n  </div>\n</div>\n\n        <!-- END COUNTDOWN -->\n      </div>\n\n      <div class=\"strip-code-block\">\n        <p class=\"strip-small-label\">Use code</p>\n        <div class=\"strip-code\">NJ-2026</div>\n        <p class=\"strip-note\">Apply at checkout to unlock savings</p>\n      </div>\n    </div>\n  </div>\n\n <div class=\"strip-right\">\n  <p class=\"strip-why\">What’s included in this deal?</p>\n\n  <div class=\"strip-benefits\">\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">💸</span>\n      <div>\n        <p class=\"benefit-title\">Up to 70% Lower Prices</p>\n        <p class=\"benefit-sub\">Compared to new laptops & desktops</p>\n      </div>\n    </div>\n\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">🛡</span>\n      <div>\n        <p class=\"benefit-title\">Free 1+1 Year Warranty</p>\n        <p class=\"benefit-sub\">Extended protection for worry-free use</p>\n      </div>\n    </div>\n\n    <div class=\"strip-benefit-item\">\n      <span class=\"icon-circle\">🎁</span>\n      <div>\n        <p class=\"benefit-title\">Free Value Add-Ons</p>\n        <p class=\"benefit-sub\">Security software & surprise freebies*</p>\n      </div>\n    </div>\n  </div>\n</div>\n<div class=\"strip-tnc\">\n  <a href=\"https://newjaisa.com/pages/new-year-sale-policy\" >T&amp;C apply</a>\n</div>\n\n\n<style>\n\n  /* STRIP CONTAINER */\n  .sale-strip {\n    display: flex;\n    align-items: stretch;\n    width: 100%;\n    max-width: 1180px;\n    margin: 20px auto 4px;\n    background: #ffffff;\n    border-radius: 10px;\n    border: 1px solid #f2d5d8;\n    box-shadow: 0 2px 6px rgba(0,0,0,0.03);\n    overflow: hidden;\n    cursor: pointer;\n    box-sizing: border-box;\n  }\n\n  /* LEFT SIDE */\n  .strip-left {\n    flex: 0 0 40%;\n    border-right: 1px solid #f4d1d4;\n    background: linear-gradient(135deg, #fff1ea, #fff7f2);\n    display: flex;\n    align-items: center;\n    justify-content: center;\n    padding: 14px 18px;\n  }\n\n  .strip-left-inner {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 18px;\n    width: 100%;\n  }\n\n  .strip-countdown-block,\n  .strip-code-block {\n    display: flex;\n    flex-direction: column;\n    gap: 6px;\n  }\n\n  .strip-small-label {\n    font-size: 12px;\n    letter-spacing: 0.04em;\n    text-transform: uppercase;\n    color: #b25b54;\n    margin: 0;\n  }\n\n  .strip-countdown {\n  display: flex;\n  gap: 10px;\n  font-size: 20px;\n  font-weight: 800;\n  color: #ffffff;\n}\n\n.strip-countdown div {\n  text-align: center;\n  min-width: 42px;\n  padding: 6px 4px;\n  border-radius: 6px;\n  background: linear-gradient(180deg, #d14836, #b93a2a);\n  box-shadow: inset 0 -2px 0 rgba(0,0,0,0.15);\nanimation: pulse 1.8s infinite;\n}\n@keyframes pulse {\n  0%, 100% { transform: scale(1); }\n  50% { transform: scale(1.03); }\n}\n\n.strip-countdown span {\n  display: block;\n  line-height: 1;\n}\n\n.strip-countdown small {\n  display: block;\n  font-size: 10px;\n  color: #ffe6e2;\n  margin-top: 2px;\n  letter-spacing: 0.04em;\n}\n\n .strip-code {\n  font-size: 20px;\n  font-weight: 800;\n  color: #0D77B6;\n  padding: 6px 14px;\n  border-radius: 999px;\n  background: linear-gradient(180deg, #ffffff, #e3f3ff);\n  border: 1px dashed #0D77B6;\n  box-shadow: 0 2px 6px rgba(13,119,182,0.15);\n  letter-spacing: 0.06em;\n}\n\n  .strip-note {\n    font-size: 11px;\n    color: #666;\n    margin: 0;\n  }\n\n  /* RIGHT SIDE */\n  .strip-right {\n    flex: 1;\n    padding: 12px 22px;\n    display: flex;\n    flex-direction: column;\n    justify-content: center;\n    background: #fff;\n  }\n\n  .strip-why {\n     margin: 0 0 6px;\n  font-size: 16px;\n  font-weight: 800;\n  color: #7b4bc4;\n  letter-spacing: 0.02em;\n  }\n\n  .strip-benefits {\n    display: flex;\n    align-items: center;\n    justify-content: space-between;\n    gap: 14px;\n  }\n\n  .strip-benefit-item {\n     display: flex;\n  align-items: center;\n  gap: 10px;\n  min-width: 0;\n  padding: 6px 10px;\n  border-radius: 8px;\n  background: #faf7ff;\n  }\n\n  .icon-circle {\n    display: inline-flex;\n    align-items: center;\n    justify-content: center;\n    width: 34px;\n    height: 34px;\n    border-radius: 50%;\n    background: #f2e6ff;\n    color: #7b4bc4;\n    font-size: 18px;\n  }\n\n  .benefit-title {\n    margin: 0;\n    font-size: 14px;\n    font-weight: 600;\n    color: #333;\n    white-space: nowrap;\n  }\n\n  .benefit-sub {\n    margin: 0;\n    font-size: 12px;\n    color: #777;\n    white-space: nowrap;\n  }\n\n  /* T&C LINK BELOW STRIP */\n  .strip-tnc {\n    max-width: 1180px;\n    margin: 0 auto 12px;\n    text-align: right;\n  }\n\n  .strip-tnc a {\n    font-size: 11px;\n    color: #0D77B6;\n    text-decoration: underline;\n    font-weight: 600;\n  }\n\n  .strip-tnc a:hover {\n    text-decoration: none;\n  }\n/* ===== DESKTOP FIXES ONLY ===== */\n@media (min-width: 769px) {\n\n  /* Slightly increase strip width */\n  .sale-strip {\n    max-width: 1240px; /* was 1180px */\n  }\n\n  /* Give right side more breathing space */\n  .strip-right {\n    padding: 16px 28px;\n  }\n\n  /* Improve spacing between benefit items */\n  .strip-benefits {\n    gap: 22px;\n  }\n\n  /* Allow text to wrap naturally on desktop */\n  .benefit-title,\n  .benefit-sub {\n    white-space: normal;\n    line-height: 1.25;\n  }\n\n  /* Reduce icon dominance slightly */\n  .icon-circle {\n   width: 34px;\n  height: 34px;\n  border-radius: 50%;\n  background: linear-gradient(180deg, #f2e6ff, #e6d8ff);\n  color: #7b4bc4;\n  font-size: 18px;\n  }\n.strip-tnc {\n    margin-top: 100px;\n    padding-right: 6px;\n    position: relative;\n    z-index: 2;\n  }\n\n  .strip-tnc a {\n    display: inline-block;\n  }\n}\n\n\n /* MOBILE */\n@media (max-width: 768px) {\n  .sale-strip {\n    flex-direction: column;\n    border-radius: 8px;\n    align-items: stretch;\n  }\n\n  .strip-left {\n    flex: 0 0 auto;\n    border-right: none;\n    border-bottom: 1px solid #f4d1d4;\n    padding: 16px 12px;\n    display: flex;\n    justify-content: center;\n  }\n\n  .strip-left-inner {\n    flex-direction: column;\n    align-items: center;        /* center horizontally */\n    text-align: center;         /* center text */\n    width: 100%;\n    gap: 10px;\n  }\n\n  .strip-countdown-block,\n  .strip-code-block {\n    align-items: center;\n  }\n\n  .strip-countdown {\n    font-size: 18px;\n    justify-content: center;    /* center countdown digits */\n  }\n\n  .strip-code {\n    font-size: 16px;\n    padding: 4px 12px;\n  }\n\n  .strip-right {\n    padding: 14px 12px 16px;\n    text-align: center;         /* center right side text */\n  }\n\n  .strip-why {\n    text-align: center;\n  }\n\n  .strip-benefits {\n    flex-direction: column;\n    align-items: center;        \n    gap: 8px;\n  }\n\n  .strip-benefit-item {\n    justify-content: center;\n  }\n\n  .benefit-title,\n  .benefit-sub {\n    white-space: normal;\n    text-align: left;           \n  }\n}\n\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_EG4wYX": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h1 class=\"sec-head \">\n  <span style=\"color:#0D77B6\">New Year Mega Deals</span>\n  <span style=\"color:#0DD688\"> Across </span>\n  <span style=\"color:#0D77B6\">Top Categories</span>\n</h1>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 30,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 5
+      }
+    },
+    "collection_carousel_4z6UTf": {
+      "type": "collection-carousel",
+      "blocks": {
+        "collection_JTfHTj": {
+          "type": "collection",
+          "settings": {
+            "collection": "popular-laptop",
+            "image": "shopify://shop_images/collection1.png",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_kyzx9k": {
+          "type": "collection",
+          "settings": {
+            "collection": "popular-desktop",
+            "image": "shopify://shop_images/collection2.png",
+            "collection_heading": "",
+            "text_color": "#ffffff",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_x87FVq": {
+          "type": "collection",
+          "settings": {
+            "collection": "popular-mini-pcs",
+            "image": "shopify://shop_images/collection3.png",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_eUpEqg": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-chromebooks",
+            "image": "shopify://shop_images/collection5.png",
+            "collection_heading": "Chromebook",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_WzK8Rc": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-all-in-one-desktops-set",
+            "image": "shopify://shop_images/collection4.png",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        },
+        "collection_Ai4XtC": {
+          "type": "collection",
+          "settings": {
+            "collection": "accessories",
+            "image": "shopify://shop_images/collection6.png",
+            "collection_heading": "",
+            "text_color": "#000000",
+            "background_color": "#ffffff",
+            "background_gradient": ""
+          }
+        }
+      },
+      "block_order": [
+        "collection_JTfHTj",
+        "collection_kyzx9k",
+        "collection_x87FVq",
+        "collection_eUpEqg",
+        "collection_WzK8Rc",
+        "collection_Ai4XtC"
+      ],
+      "custom_css": [
+        "div {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "carousel_type": "grid",
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 15,
+        "direction": "ltr",
+        "heading": "",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "enable_border": true,
+        "shape": "rounded",
+        "customshapes": "shape1",
+        "image_fit": "contain",
+        "image_style": "adapt",
+        "title_on_hover": false,
+        "product_count": false,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 20
+      }
+    },
+    "custom_liquid_BaGECg": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 600px) {.budget-container {grid-template-columns: repeat(2, 1fr); gap: 12px; } .budget-box {min-height: 180px; display: flex; flex-direction: column; justify-content: center; padding: 18px 14px; } .budget-box .icon {margin-bottom: 10px; } .budget-box .price {font-size: 16px; line-height: 1.3; } .budget-box .tag {font-size: 12px; margin-top: 6px; }}",
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h2 class=\"sec-head budget-head\">\n  💰 Budget Buy <span>Deals</span>\n</h2>\n\n<div class=\"budget-container\">\n\n  <a href=\"https://newjaisa.com/collections/under-9-999\">\n    <div class=\"budget-box\">\n      <span class=\"icon\">🎁</span>\n      <div class=\"price\">Under ₹9,999</div>\n      <div class=\"tag\">Best Starter</div>\n    </div>\n  </a>\n\n  <a href=\"https://newjaisa.com/collections/under-14-999\">\n    <div class=\"budget-box\">\n      <span class=\"icon\">🔥</span>\n      <div class=\"price\">Under ₹14,999</div>\n      <div class=\"tag\">Most Popular</div>\n    </div>\n  </a>\n\n  <a href=\"https://newjaisa.com/collections/under-19-999\">\n    <div class=\"budget-box\">\n      <span class=\"icon\">⚡</span>\n      <div class=\"price\">Under ₹19,999</div>\n      <div class=\"tag\">Best Value</div>\n    </div>\n  </a>\n\n  <a href=\"https://newjaisa.com/collections/under-24-999\">\n    <div class=\"budget-box\">\n      <span class=\"icon\">🚀</span>\n      <div class=\"price\">Under ₹24,999</div>\n      <div class=\"tag\">Performance Picks</div>\n    </div>\n  </a>\n\n  <a href=\"https://newjaisa.com/collections/under-29-999\">\n    <div class=\"budget-box\">\n      <span class=\"icon\">💎</span>\n      <div class=\"price\">Under ₹29,999</div>\n      <div class=\"tag\">Premium Choice</div>\n    </div>\n  </a>\n\n  <a href=\"https://newjaisa.com/collections/more-than-30000\">\n    <div class=\"budget-box premium\">\n      <span class=\"icon\">👑</span>\n      <div class=\"price\">Above ₹30,000</div>\n      <div class=\"tag\">Top-Tier Devices</div>\n    </div>\n  </a>\n\n</div>\n<style>\n/* Heading */\n.budget-head {\n  text-align: center;\n  font-weight: 800;\n  margin-bottom: 24px;\n}\n.budget-head span {\n  color: #0DD688;\n}\n\n/* Container */\n.budget-container {\n  display: grid;\n  grid-template-columns: repeat(6, 1fr);\n  gap: 16px;\n  padding: 20px;\n}\n\n/* Links */\n.budget-container a {\n  text-decoration: none;\n}\n\n/* Card */\n.budget-box {\n  background: linear-gradient(135deg, #0D77B6, #03B4D7);\n  color: #fff;\n  padding: 22px 16px;\n  border-radius: 14px;\n  text-align: center;\n  box-shadow: 0 10px 25px rgba(13,119,182,0.25);\n  transition: transform 0.25s ease, box-shadow 0.25s ease;\n}\n\n/* Premium highlight */\n.budget-box.premium {\n  background: linear-gradient(135deg, #0D77B6, #03B4D7);\n}\n\n/* Hover */\n.budget-box:hover {\n  transform: translateY(-6px) scale(1.03);\n  box-shadow: 0 18px 40px rgba(0,0,0,0.25);\n}\n\n/* Icon */\n.budget-box .icon {\n  font-size: 22px;\n  display: block;\n  margin-bottom: 8px;\n}\n\n/* Price */\n.budget-box .price {\n  font-size: 18px;\n  font-weight: 800;\n  letter-spacing: 0.4px;\n}\n\n/* Tag */\n.budget-box .tag {\n  font-size: 13px;\n  opacity: 0.9;\n  margin-top: 6px;\n}\n@media (max-width: 1024px) {\n  .budget-container {\n    grid-template-columns: repeat(3, 1fr);\n  }\n}\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "collection_tab_Ldaikq": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_JFnbaP": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": "coding"
+          }
+        },
+        "collection_yJeQB9": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": "entertainment"
+          }
+        },
+        "collection_fzN6nB": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "",
+            "collection": "online-learning"
+          }
+        }
+      },
+      "block_order": [
+        "collection_JFnbaP",
+        "collection_yJeQB9",
+        "collection_fzN6nB"
+      ],
+      "name": "t:sections.collection-tab.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_fullwidth": true,
+        "enable_background": true,
+        "collection_layout": "style2",
+        "tabs_layout": "pills",
+        "heading": "Deals of the Days",
+        "highlight_style": "no_shape",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 6,
+        "card_size": "large",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "tab_alignment": "left",
+        "hide_tab_heading": false,
+        "slider_thumbnail": "only-arrow",
+        "tab_bg_image": "shopify://shop_images/360_F_1558879723_ytdeWfYastHYmb7bKskUgQVRyYKnpT3U.jpg",
+        "bg__color": "gradient",
+        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "solid_color": "#ffffff",
+        "text_color": "#0dd688",
+        "hover_text_color": "#f8f9fd",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "custom_liquid_6Et4UB": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<h2 class=\"sec-head\">Hurry Up! \n Unlock the <span style=\"color:#0DD688\">Deals</span> Now!</h2>",
+        "text_alignment": "center",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_j9EkfH": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "div {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div >\n<img style=\"border-radius:17px;\" alt=\"offer-image\" src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Snapmint_banner.png?v=1767201108'}} />\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_6WAFYg": {
+      "type": "custom-liquid",
+      "disabled": true,
+      "custom_css": [
+        "div {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1.png?v=1763997996\") no-repeat fixed center;}",
+        ".scheme-primary section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_13.png?v=1727429698\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div >\n<img style=\"border-radius:17px;\" alt=\"offer-image\" src={{'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/christmas-celebration.jpg?v=1766042083'}} />\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 5
+      }
+    },
+    "logo_list_R6azQY": {
+      "type": "logo-list",
+      "blocks": {
+        "logo_cRgNtF": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/hp_3c319d6b-b8c3-4387-9220-a71f713ae2e2.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_bXbweX": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/asus.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_hbpCwq": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/microsoft_1.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_a3RPn3": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/acer.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_PzV6nx": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/dell_80579c95-47e5-440b-a4f3-e1c0796a6466.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_bENMhz": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/apple_1.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        },
+        "logo_XGwYQd": {
+          "type": "logo",
+          "settings": {
+            "image": "shopify://shop_images/lenovo_13c05228-ab0e-4a3a-8332-294ec96bfd08.png",
+            "image_url": "",
+            "image_link": "",
+            "image_width": 100
+          }
+        }
+      },
+      "block_order": [
+        "logo_cRgNtF",
+        "logo_bXbweX",
+        "logo_hbpCwq",
+        "logo_a3RPn3",
+        "logo_PzV6nx",
+        "logo_bENMhz",
+        "logo_XGwYQd"
+      ],
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "images_height": true,
+        "show_borders": false,
+        "show_card_background": true,
+        "enable_card_shadow": false,
+        "carousel_type": "marquee",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "column_spacing": 10,
+        "grid_alignment": "left",
+        "swipe_mobile": true,
+        "scrolling_speed": 15,
+        "scrolling_speed_mobile": 5,
+        "direction": "ltr",
+        "heading": "Brands in [Focus]",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "card_color": "#ffffff",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 50,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_effcAq": {
+      "type": "featured-collection",
+      "disabled": true,
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_2.png?v=1736504491\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "dell-masterpiece",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 5,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "[Laptops]",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h1",
+        "btn_text": "View More",
+        "btn_link": "https://newjaisa.com/collections/dell-masterpiece",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_UNKQVQ": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "most-popular-products",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 5,
+        "card_size": "small",
+        "grid_image_size": "auto",
+        "grid_image_fit": "cover",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "Top [Refurbished] Picks",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_as_link": false,
+        "button_size": "medium",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_w7ADAJ": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "lenovo-masterpiece-laptops",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 25,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "[Lenovo Masterpiece] - Laptops",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "btn_text": "View More",
+        "btn_link": "shopify://collections/lenovo-masterpiece-laptops",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_eNWGdn": {
+      "type": "featured-collection",
+      "disabled": true,
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_2.png?v=1736504491\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "new-arrivals",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 5,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "cover",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "[Latest] Launches",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h1",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_as_link": false,
+        "button_size": "medium",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_product_wpJem6": {
+      "type": "featured-product",
+      "blocks": {
+        "title_qniDJ6": {
+          "type": "title",
+          "settings": {}
+        },
+        "price_KbXjQj": {
+          "type": "price",
+          "settings": {
+            "hide_shipping_content": false
+          }
+        },
+        "variant_picker_zVXQ7U": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "show_varaint_labels": true
+          }
+        },
+        "quantity_selector_QGz9NE": {
+          "type": "quantity_selector",
+          "settings": {
+            "show_quantity_label": true
+          }
+        },
+        "buttons_Di4jGy": {
+          "type": "buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "add_multipliers": ""
+          }
+        }
+      },
+      "block_order": [
+        "title_qniDJ6",
+        "price_KbXjQj",
+        "variant_picker_zVXQ7U",
+        "quantity_selector_QGz9NE",
+        "buttons_Di4jGy"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".scheme-scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44 {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_2.png?v=1736504491\") no-repeat fixed center;}",
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Untitled_design_2.png?v=1736504491\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "product": "hp-elitebook-laptop-745-g6-amd-ryzen-7-pro-14-hd-win-10-pro-refurbished",
+        "product_image_size": "auto",
+        "heading": "HP [Masterpiece]",
+        "highlight_style": "underline",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "crown_badge": true,
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_yTTb8b": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "dell-masterpiece",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 25,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "[Dell Masterpieces] - Laptops",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "btn_text": "View More",
+        "btn_link": "shopify://collections/dell-masterpiece",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_47gaGb": {
+      "type": "featured-collection",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "hp-chromebook",
+        "collection_style": "carousel",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 25,
+        "card_size": "small",
+        "grid_image_size": "square",
+        "grid_image_fit": "contain",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "[HP Masterpieces] - Laptops",
+        "highlight_style": "underline",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "btn_text": "View More",
+        "btn_link": "shopify://collections/hp-masterpiece-laptops",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "recently_viewed_products_XPN9mx": {
+      "type": "recently-viewed-products",
+      "custom_css": [
+        ".section-padding {background: url(\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/BG1_775bd638-c013-42bc-ba24-baefb1a8929f.png?v=1767198106\") no-repeat fixed center;}"
+      ],
+      "name": "t:sections.recently-viewed-products.name",
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Recently [viewed products]",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "collection_style": "carousel",
+        "products_to_show": 4,
+        "card_size": "small",
+        "grid_image_size": "auto",
+        "grid_image_fit": "cover",
+        "slider_thumbnail": "only-arrow",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "slideshow_HgQt8g",
+    "custom_liquid_ABNx3n",
+    "custom_liquid_EG4wYX",
+    "collection_carousel_4z6UTf",
+    "custom_liquid_BaGECg",
+    "collection_tab_Ldaikq",
+    "custom_liquid_6Et4UB",
+    "custom_liquid_j9EkfH",
+    "custom_liquid_6WAFYg",
+    "logo_list_R6azQY",
+    "featured_collection_effcAq",
+    "featured_collection_UNKQVQ",
+    "featured_collection_w7ADAJ",
+    "featured_collection_eNWGdn",
+    "featured_product_wpJem6",
+    "featured_collection_yTTb8b",
+    "featured_collection_47gaGb",
+    "recently_viewed_products_XPN9mx"
+  ]
+}

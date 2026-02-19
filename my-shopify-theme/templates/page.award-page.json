@@ -1,0 +1,206 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_JPMhfW": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8jLHxa": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our [Achievements], Your [Trust]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8jLHxa"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 10,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 10
+      }
+    },
+    "rich_text_GtQxRP": {
+      "type": "rich-text",
+      "blocks": {
+        "text_k6kkKf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At <strong>NewJaisa</strong>, we don’t just rebuild tech—we raise the bar. Our awards reflect our focus on innovation, sustainability, and putting customers first. Thank you for being part of our journey.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_k6kkKf"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-left",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_RnQLgE": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 767px) {.image-containers {display: flex; flex-direction: column; align-items: center; position: static !important; margin-bottom: 15px; } .image-containers .award-image, .image-containers .hover-image {position: static !important; opacity: 1 !important; max-width: 180px; height: auto; object-fit: contain; margin-bottom: 5px; } .nse-awardcard {position: relative; top: 30px; margin-top: 23px; } .nse-awarddesc {margin-top: 30px !important; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"awards-page-container\" style=\" max-width: 1200px; margin: auto; padding: 10px 20px;\">\n\n    <div class=\"awards-grid\" style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;\">\n\n      <!-- 1 AWARD TEMPLATE -->\n\n      <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logos_for_award-12.jpg?v=1742792592\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Artboard_1_2.jpg?v=1742791408\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title\" style=\" color: #0d77b6; font-weight: bold;\">Top Performing Listed Indian MSME</div>\n        <div class=\"award-desc\" style=\"color: #555;\">\n          Honored at the Economic Times, the Top Performing Listed Indian MSME award celebrates our excellence and outstanding contribution in MSME sector.\n        </div>\n      </div>\n      <!-- 2 AWARD TEMPLATE -->\n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logos_for_award-12.jpg?v=1742792592\" alt=\"ET Logo\" class=\"award-image\" />\n          <img  style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/Artboard_1_copy_2_3.png?v=1742791409\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title\" style=\" color: #0d77b6; font-weight: bold;\">Electrical & Electronics MSME of the Year</div>\n        <div class=\"award-desc\" style=\"color: #555;\">\n            Honored at the Economic Times, the Electrical & Electronics MSME of the Year award celebrates our excellence and outstanding contribution in MSME sector.\n        </div>\n      </div>\n      <!-- 3 AWARD TEMPLATE -->\n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/logo.jpg?v=1734152381\" alt=\"ET Logo\" class=\"award-image\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/award_1.jpg?v=1735188927\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">Digital Disrupter of the Year</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n          Honored at the Amazon Sambhav Summit, the Digital Disruptor of the Year award celebrates our pioneering role in revolutionizing industries through innovative digital transformation.\n        </div>\n      </div>\n      <!-- 4 AWARD TEMPLATE -->\n      <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/nse_logo.png?v=1732875358\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/WhatsApp_Image_2024-08-06_at_12.01.06_PM.jpg?v=1722925934\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">NSE Listed 2023</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n                  A historic milestone: On October 5, 2023, NewJaisa joined the ranks of NSE-listed companies, cementing our place as a trusted name in the refurbished tech industry\n\n        </div>\n      </div>\n\n      <!-- 5 AWARD TEMPLATE -->\n        <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/cnbc.png?v=1732964877\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/WhatsApp_Image_2024-08-06_at_12.01.05_PM.jpg?v=1722927637\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">Retail & E-commerce SME of the Year</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n                  Honored at the HSBC-CNBC TV18 SME Champions Awards 2024, this title celebrates our leadership in transforming retail and e-commerce for the refurbished tech industry.\n        </div>\n      </div>\n     <!-- 6 AWARD TEMPLATE -->\n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/recommerce.png?v=1732875357\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/RECOMMERCE.jpg?v=1725602996\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title\" style=\" color: #0d77b6; font-weight: bold;\">India’s Most Trusted PC Refurbisher</div>\n        <div class=\"award-desc\" style=\"color: #555; \">\n              Proudly recognized as India’s Most Trusted PC Refurbisher, we’ve set new standards in sustainability and the circular economy, earning the trust of millions while driving meaningful change.\n        </div>\n      </div>\n       <!-- 7 AWARD TEMPLATE -->\n        <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/alpha-ideas.png?v=1732875358\" alt=\"ET Logo\" class=\"award-image\"/>\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/WhatsApp_Image_2024-08-06_at_12.01.04_PM.jpg?v=1722925955\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">SME Stars 2023</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555; \">\n                 Shining bright among industry leaders, we’re proud winners of the Alpha Ideas SME Stars 2023, a testament to our impact and innovation in the SME ecosystem.\n        </div>\n      </div>\n      <!-- End AWARD TEMPLATE --> \n      </div>\n<style>\n.award-card:hover {\n  transform: translateY(-5px);\n}\n.image-containers {\n  height: 180px;\n}\n.hover-image {\n  opacity: 0;\n}\n.award-card:hover .hover-image {\n  opacity: 1;\n}\n.award-card:hover .award-image {\n  opacity: 0;\n}\n.award-title {\n  font-size: 16px;\n  margin-top: 10px;\ntext-align:center;\n}\n.award-desc {\n  font-size: 14px;\n  margin-top: 10px;\n}\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 30
+      }
+    },
+    "rich_text_GRiAKB": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_gcHkPn": {
+          "type": "heading",
+          "settings": {
+            "heading": "Our [Certification]",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        }
+      },
+      "block_order": [
+        "heading_gcHkPn"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_mhNzmn": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 767px) {.image-containers {display: flex; flex-direction: column; align-items: center; position: static !important; margin-bottom: 15px; } .image-containers .award-image, .image-containers .hover-image {position: static !important; opacity: 1 !important; max-width: 180px; height: auto; object-fit: contain; margin-bottom: 5px; } .nse-awardcard {position: relative; top: 30px; margin-top: 23px; } .nse-awarddesc {margin-top: 30px !important; } .r2Standard-image {margin: 10px !important; height: 35px !important; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"awards-page-container\" style=\" max-width: 1200px; margin: auto; padding: 10px 20px;\">\n\n    <div class=\"awards-grid\" style=\"display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px;\"> \n\n<!-- 8 AWARD TEMPLATE -->\n      <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/1901.png?v=1732965829\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/E-Copy-Newjaisa_Technologies_Limited-QMS-CA_page-0001.jpg?v=1732880806\" alt=\"Award Image\" class=\"hover-image\"/>\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold;\">ISO 9001:2015 Certification</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n                 Quality is our promise, and it’s official! Certified by Intercert, our ISO 9001:2015 accreditation reflects our unwavering commitment to world-class quality management standards.\n        </div>\n      </div>\n       <!-- 9 AWARD TEMPLATE -->\n      <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/14001.png?v=1732965829\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/E-Copy-Newjaisa_Technologies_Limited-EMS-CA_page-0001.jpg?v=1732619403\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold;\">ISO 14001:2015 Certification</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n                 Sustainability is at the heart of what we do. Certified by Intercert, NewJaisa proudly meets the ISO\n              14001:2015 standards, showcasing our commitment to responsible environmental practices in vendor management and IT asset testing\n        </div>\n      </div>\n       <!-- 10 AWARD TEMPLATE -->\n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img  style=\" width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/45001.png?v=1732965829\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/E-Copy-Newjaisa_Technologies_Limited-OHSMS-CA_page-0001.jpg?v=1732959868\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \">ISO 45001:2018 Certification</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">\n          Sustainability is at the heart of what we do. Certified by Intercert, NewJaisa proudly meets the ISO\n              45001:2018 standards, showcasing our commitment to responsible environmental practices in vendor\n              management and IT asset testing\n        </div>\n      </div>\n<!-- 11 AWARD TEMPLATE -->\n       <div class=\"award-card\" style=\"background: white; border-radius: 12px;padding: 20px;text-align: left; transition: transform 0.3s ease;\">\n        <div class=\"image-containers\" style=\"position: relative; margin-bottom: 15px;\">\n          <img class=\"r2Standard-image\" style=\" width: 100%; height: 40%;margin-top:70px; object-fit: contain; transition: opacity 0.4s ease;\" src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/amtivo-logo-new.png?v=1753361030\" alt=\"ET Logo\" class=\"award-image\" />\n          <img style=\"position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: contain; transition: opacity 0.4s ease;\"  src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/New_Jaisa_Technology_R2_Certificate_2025_1_1__page-0002.jpg?v=1753357164\" alt=\"Award Image\" class=\"hover-image\" />\n        </div>\n        <div class=\"award-title nse-awardcard\" style=\" color: #0d77b6; font-weight: bold; \"> R2 Standard v3 Certification</div>\n        <div class=\"award-desc nse-awarddesc\" style=\"color: #555;\">Certified by Amtivo, NewJaisa proudly meets the R2v3 (Responsible Recycling) Standard, showcasing our commitment to responsible electronics reuse, downstream vendor management, and IT asset testing and repair.\n        </div>\n      </div>\n      <!-- End AWARD TEMPLATE --> \n      </div>\n<style>\n.award-card:hover {\n  transform: translateY(-5px);\n}\n.image-containers {\n  height: 180px;\n}\n.hover-image {\n  opacity: 0;\n}\n.award-card:hover .hover-image {\n  opacity: 1;\n}\n.award-card:hover .award-image {\n  opacity: 0;\n}\n.award-title {\n  font-size: 16px;\n  margin-top: 10px;\ntext-align:center;\n}\n.award-desc {\n  font-size: 14px;\n  margin-top: 10px;\n}\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 20,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 20,
+        "bottom_space_mobile": 40
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "rich_text_JPMhfW",
+    "rich_text_GtQxRP",
+    "custom_liquid_RnQLgE",
+    "rich_text_GRiAKB",
+    "custom_liquid_mhNzmn"
+  ]
+}

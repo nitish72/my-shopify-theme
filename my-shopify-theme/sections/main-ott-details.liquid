@@ -1,0 +1,416 @@
+{% comment %} Section: ott-redemption-hero.liquid {% endcomment %}
+<div class="ott-page-wrapper">
+  
+  <section class="ott-hero-section">
+    <div class="ott-hero-container">
+      <div class="ott-text-content">
+        <span class="offer-badge">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 12V8H4v4M2 12h20M7 12V8M17 12V8M12 12V8M2 20h20V12H2v8z"/></svg>
+          Limited Time Offer
+        </span>
+        
+        <h1 class="hero-title">Unlock Premium <span>Entertainment</span></h1>
+        <p class="hero-subtitle">
+          Instant access to 29+ OTT platforms with the OTTplay Power Play Pack. 
+          Stream unlimited movies and 500+ Live Channels for 1 Year Free.
+        </p>
+
+        <div class="hero-actions">
+          <a href="https://www.ottplay.com/partner/systech-it-solution/ott_sustech_annualtest" class="btn-primary">Claim Your Code <span class="arrow">→</span></a>
+          {% comment %} <a href="/pages/ott-pack-details" class="btn-secondary">
+             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:8px;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+             Learn More
+          </a> {% endcomment %}
+        </div>
+
+        <div class="hero-features-ott">
+          <div class="feature-item"><span>✅</span> Instant Activation</div>
+          <div class="feature-item"><span>🛡️</span> Secure & Verified</div>
+          <div class="feature-item"><span>🔑</span> Genuine Codes</div>
+        </div>
+      </div>
+
+      <div class="ott-image-content">
+          {% if section.settings.banner_image != blank %}
+            <img src="{{ section.settings.banner_image | image_url: width: 800 }}" alt="OTTplay">
+          {% else %}
+            <div class="promo-card-wrapper">
+              <img src="https://cdn.shopify.com/s/files/1/0571/1996/5366/files/OTT4_1.jpg?v=1770622006" alt="Promo Card">
+            </div>
+          {% endif %}
+      </div>
+    </div>
+  </section>
+
+  <section class="claim-steps-section">
+    <div class="steps-container">
+      <div class="steps-header">
+        <h2 class="section-title">How to Claim Your Offer</h2>
+        <p>Follow these 4 simple steps to activate your 1-year subscription</p>
+      </div>
+      
+      <div class="steps-grid">
+        <div class="step-card">
+            <div class="step-number">1</div>
+    <h4>Buy Your Device</h4>
+    <p>Purchase any eligible device during the offer period and keep your <strong>Order Number</strong> safe.</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-number">2</div>
+    <h4>Wait 14 Days After Delivery</h4>
+    <p>Your free OTTplay benefit becomes available <strong>14 days after your device is successfully delivered</strong>.</p>
+  </div>
+
+  <div class="step-card">
+    <div class="step-number">3</div>
+    <h4>Contact Support & Get Your Code</h4>
+    <p>Once eligible, contact our <strong>Customer Support</strong> with your Order Number. We’ll verify your purchase and share your <strong>OTTplay coupon code</strong>.</p>
+  </div>
+
+  <div class="step-card active-step">
+    <div class="step-number">4</div>
+    <h4>Redeem & Start Watching</h4>
+    <p>Redeem the code on our website or directly on OTTplay to enjoy your <strong>1-year OTTplay subscription</strong>.</p>
+  </div>
+      </div>
+
+      <div class="support-footer">
+        <p>Having trouble? Contact <a href="mailto:support@newjaisa.com">support@newjaisa.com</a> with your Order ID.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<style>
+:root {
+  --primary-purple: #6b21a8;
+  --accent-blue: #0D77B6;
+  --bg-light: #fdfaff;
+  --text-dark: #1f2937;
+  --text-gray: #4b5563;
+}
+
+.ott-page-wrapper {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fff;
+}
+
+/* ===== HERO SECTION ===== */
+.ott-hero-section {
+  padding: 80px 5%;
+  {% comment %} background: radial-gradient(circle at top right, #f3e8ff, #ffffff); {% endcomment %}
+   background: #f8f9fd;
+}
+
+.ott-hero-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.ott-text-content { flex: 1.2; }
+
+.offer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--accent-blue);
+  color: #fff;
+  padding: 8px 20px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  box-shadow: 0 4px 12px rgba(13, 119, 182, 0.3);
+}
+
+.hero-title {
+  font-size: clamp(36px, 5vw, 56px);
+  line-height: 1.1;
+  color: var(--text-dark);
+  font-weight: 800;
+  margin-bottom: 24px;
+}
+
+.hero-title span { color: var(--primary-purple); }
+
+.hero-subtitle {
+  font-size: 19px;
+  line-height: 1.6;
+  color: var(--text-gray);
+  margin-bottom: 40px;
+}
+
+/* ACTIONS */
+.hero-actions { display: flex; gap: 16px; margin-bottom: 48px; }
+
+.btn-primary {
+  background: #0D77B6;
+  color: white;
+  padding: 16px 32px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.btn-secondary {
+  border: 2px solid var(--primary-purple);
+  color: var(--primary-purple);
+  padding: 16px 32px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+}
+
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 10px 20px rgba(107, 33, 168, 0.2); }
+
+/* FEATURES */
+.hero-features-ott {
+  display: flex;
+  gap: 30px;
+  padding-top: 5px;
+}
+
+.feature-item { font-size: 14px; font-weight: 600; color: var(--text-gray); display: flex; align-items: center; gap: 8px; }
+
+/* Update your existing .ott-image-content styles with these */
+
+.ott-image-content {
+  flex: 1;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.1); /* Subtle shadow initially */
+  position: relative;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  background: #fff; /* White base to prevent flash */
+}
+
+/* Hover par poore container ka elevation aur glow */
+.ott-image-content:hover {
+  transform: translateY(-10px); /* Halk sa lift hoga */
+  box-shadow: 0 30px 60px rgba(13, 119, 182, 0.2), 0 10px 20px rgba(107, 33, 168, 0.1); 
+}
+
+.ott-image-content img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Image zoom effect */
+.ott-image-content:hover img {
+  transform: scale(1.08);
+}
+
+/* Glassy Shine Overlay Effect */
+.ott-image-content::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0) 0%,
+    rgba(255, 255, 255, 0.3) 50%,
+    rgba(255, 255, 255, 0) 100%
+  );
+  transform: skewX(-25deg);
+  transition: 0s;
+}
+
+.ott-image-content:hover::after {
+  left: 150%;
+  transition: 0.7s ease-in-out;
+}
+
+/* ===== CLAIM STEPS SECTION ===== */
+.claim-steps-section {
+  padding: 10px 2%;
+  background: #f8f9fd;
+}
+
+.steps-container { max-width: 1100px; margin: 0 auto; }
+
+.steps-header { text-align: center; margin-bottom: 60px; }
+.section-title { font-size: 32px; font-weight: 800; color: var(--text-dark); margin-bottom: 10px; }
+.steps-header p { color: var(--text-gray); font-size: 18px; }
+
+.steps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+}
+
+.step-card {
+  background: #fff;
+  padding: 40px 30px;
+  border-radius: 20px;
+  border: 1px solid #e5e7eb;
+  position: relative;
+  transition: 0.3s;
+}
+
+.step-number {
+  width: 45px;
+  height: 45px;
+  background: #f3e8ff;
+  color: var(--primary-purple);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.step-card h4 { font-size: 18px; color: var(--text-dark); margin-bottom: 12px; font-weight: 700; }
+.step-card p { font-size: 14px; color: var(--text-gray); line-height: 1.5; margin: 0; }
+
+.step-card:hover { transform: translateY(-10px); border-color: var(--primary-purple); }
+
+.active-step { background: #0D77B6; border: none; }
+.active-step .step-number { background: rgba(255,255,255,0.2); color: #fff; }
+.active-step h4, .active-step p { color: #fff; }
+
+.support-footer {
+  text-align: center;
+  margin-top: 50px;
+  padding: 24px;
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #eee;
+}
+
+.support-footer a { color: #0D77B6; font-weight: 700; text-decoration: none; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 991px) {
+  .ott-hero-container { flex-direction: column; text-align: center; }
+  .hero-subtitle { margin: 0 auto 30px; }
+  .hero-actions { justify-content: center; }
+  .hero-features-ott { justify-content: center; }
+}
+
+@media (max-width: 640px) {
+  .hero-actions { flex-direction: column; }
+  .steps-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 767px) {
+ 
+  .ott-text-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* Centering Hero Actions (Buttons) */
+  .hero-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .btn-primary, .btn-secondary {
+    width: 100%;
+    max-width: 320px;
+    justify-content: center;
+    text-align: center;
+  }
+
+
+  .hero-features-ott {
+    flex-direction: row !important;
+    justify-content: center;
+    flex-wrap: nowrap; 
+    gap: 10px; 
+    padding-top: 5px;
+    width: 100%;
+  }
+
+  .feature-item {
+    font-size: 10px !important; 
+    white-space: nowrap;
+    gap: 4px;
+  }
+
+
+  .steps-header { text-align: center; }
+  .step-card {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+  }
+  .step-number { margin: 0 auto 20px auto; }
+  .support-footer { text-align: center; }
+}
+</style>
+
+
+{% comment %} Update this script in your redemption form section {% endcomment %}
+{% comment %} <script>
+document.getElementById('ott-redemption-form').addEventListener('submit', async function(e) {
+  e.preventDefault();
+  const btn = this.querySelector('button[type="submit"]');
+  
+  // Data Mapping per Documentation
+  const payload = {
+    name: document.getElementById('customer-name').value,
+    email: document.getElementById('customer-email').value,
+    phone: document.getElementById('customer-phone').value,
+    order_number: document.getElementById('shopify-order-number').value.replace('#',''),
+    campaign: "Jan-Campaign-2026"
+  };
+
+  btn.disabled = true;
+  btn.innerHTML = 'Verifying Eligibility...';
+
+  try {
+    const response = await fetch('YOUR_ERP_INTEGRATION_URL', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+
+    const result = await response.json();
+
+    // Handling Delivery Cooldown (14 days post delivery)
+    if (result.error_code === 'COOLDOWN_ACTIVE') {
+      showResponse(`Wait Period Active: You can redeem this after ${result.eligible_date}`, "#f59e0b");
+    } 
+    // Handling Unique Customer Check
+    else if (result.status === 'already_claimed') {
+      showResponse("Offer already claimed for this Order/Email.", "#ef4444");
+    }
+    // Success - Coupon Issued via ERPNext
+    else if (result.success) {
+      showResponse("Success! Your coupon code has been sent via email.", "#22c55e");
+    }
+
+  } catch (err) {
+    showResponse("System error. Please contact support.", "#333");
+  } finally {
+    btn.disabled = false;
+    btn.innerHTML = 'Verify & Activate Now';
+  }
+});
+
+function showResponse(msg, color) {
+  const target = document.querySelector('.form-footer');
+  target.innerHTML = `<div style="color:white; background:${color}; padding:10px; border-radius:5px; margin-top:10px;">${msg}</div>`;
+}
+</script> {% endcomment %}

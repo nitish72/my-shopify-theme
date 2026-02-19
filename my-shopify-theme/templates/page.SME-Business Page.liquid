@@ -1,0 +1,919 @@
+{{ 'sme.css' | asset_url | stylesheet_tag }}
+{{ 'featured-content.css' | asset_url | stylesheet_tag }}
+{{ 'accordion-box.css' | asset_url | stylesheet_tag }}
+{{ 'logo-list.css' | asset_url | stylesheet_tag }}
+<div>
+  <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/sme-banner-2.webp?v=1735386848' }}/" >
+</div>
+<div class="section-padding">
+  <div class="container">
+    <div class="featured-content-wrapper">
+      <div class="featured-content-text-block featured-content-text-block-dummy">
+        <div class="featured-content-tag-text" style="background-color:#03B4D7;color:white;">
+          <h1 class="h2">Empowering SMEs with Strategic IT Solutions</h1>
+        </div>
+
+        <h2 class=" section-heading" style="color:#0D77B6 !important;">
+          <span
+            class="line-marker {% if section.settings.highlight_style == 'background' %}highlight-background {% if section.settings.bg__color == 'gradient' %}highlight-background-gradient{% else %}highlight-background-solid{% endif %}{% endif %}"
+          >
+          </span>
+
+          Are you sure your technology choices are optimizing efficiency, growth, and sustainability?
+        </h2>
+
+        <!-- <div class="section-description">desc 1</div> -->
+      </div>
+
+      <div class="featured-content-contain-block">
+        {% comment %}{% for i in (1..6) %}{% endcomment %}
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">1</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">
+              Balancing Quality with a Tight Budget?
+            </h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;">
+              You don’t have to choose between quality and cost. Our top-tier refurbished devices deliver exceptional
+              performance at a fraction of the price.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Premium Quality</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Budget Friendly</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Reliable </strong>
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-image" style="background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/budget_and_quality.webp?v=1735387462' }}" >
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-image" style="order:1 !important;background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/scale-2.webp?v=1735387462'  }}" >
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">2</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">
+              Evolving IT with Your Business Growth?
+            </h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;"
+              >We offer flexible purchasing options, including bulk discounts and lease-to-own plans, so your IT
+              infrastructure evolves alongside your business.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Flexible Options</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Cost Effective</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Seamless Growth</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-image" style="order:2 !important;background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/reliability-3.webp?v=1735387462'  }}" >
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">3</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">
+              Worried About Equipment Reliability and Downtime?
+            </h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;"
+              >Our rigorously tested devices come with comprehensive warranties and responsive support, keeping your
+              operations smooth and efficient.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Thorough Testing</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Comprehensive Warranties</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Responsive Support</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-image" style="order:1 !important;background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/earth.webp?v=1735387636'  }}" >
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">4</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">
+              Striving for Sustainability and Corporate Responsibility?
+            </h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;"
+              >Choosing refurbished electronics supports a circular economy, cuts down on e-waste, and boosts your
+              sustainability profile.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Eco-Friendly</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Enhanced Reputation</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Cost-Effective</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-image" style="order:2 !important;background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/support_and_maintenance.webp?v=1735387462' }}" >
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">5</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">
+              Struggling with IT Support and Services?
+            </h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;"
+              >We provide tailored support, including remote diagnostics and onsite repairs, to keep your systems
+              running smoothly without overwhelming your resources.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Remote Diagnostics</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Onsite Repairs</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!--  -->
+        <div class="featured-content-contain-item">
+          <div class="featured-content-contain-item-image" style="order:1 !important;background-color:#f1f2f6;">
+            <div class="featured-content-contain-item-image-inner">
+              <div class="media" style="--imageRatio:100%;">
+                <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/delivery_and_installation.webp?v=1735387462'  }}" >
+              </div>
+            </div>
+          </div>
+          <div class="featured-content-contain-item-text" style="background-color:#f1f2f6;">
+            <div class="featured-content-tag-text" style="color:#0D77B6;">6</div>
+
+            <h3 class=" featured-content-contain-heading" style="color:#0D77B6;">Facing Delays in Deployment?</h3>
+            <span class="featured-content-tag-box-text" style="font-size:14px !important;"
+              >We guarantee fast delivery reducing downtime and ensuring a swift transition.
+            </span>
+            <!-- <div class="featured-content-contain-desc">desc 2</div> -->
+            <div style="display:flex;gap:5px;flex-wrap:wrap;">
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Quick Delivery</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Seamless Integration</strong>
+                </span>
+              </div>
+              <div class="featured-content-tag-box">
+                <span class="featured-content-tag-box-icon">
+                  <svg
+                    width="32"
+                    height="34"
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 20 20"
+                    fill="green"
+                    class="size-5"
+                  >
+                    <path fill-rule="evenodd" d="M16.704 4.153a.75.75 0 0 1 .143 1.052l-8 10.5a.75.75 0 0 1-1.127.075l-4.5-4.5a.75.75 0 0 1 1.06-1.06l3.894 3.893 7.48-9.817a.75.75 0 0 1 1.05-.143Z" clip-rule="evenodd" />
+                  </svg>
+                </span>
+
+                <span class="featured-content-tag-box-text" style="font-size:14px !important;color:#03B4D7;"
+                  ><strong>Minimized Downtime</strong>
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+        {% comment %}   {% endfor %}{% endcomment %}
+      </div>
+    </div>
+  </div>
+</div>
+<section class="" style="margin:8% 0%;">
+  <div class="container">
+    <h2 style="margin-bottom:1.5%;text-align:center;color:#0D77B6 !important;">
+      Why NewJaisa is the Right Choice for Your SME ?
+    </h2>
+    <div class=" why-out-container">
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/saving.png?v=1722054392'   }}/"
+          >
+        </div>
+        <span class="why-title">Cost Saving</span>
+        <span class="why-subtitle">Up to 70% off </span>
+      </div>
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/technical-support.webp?v=1735387360'}}/"
+          >
+        </div>
+        <span class="why-title">Dedicated Support</span>
+        <span class="why-subtitle">Expert Tech Support</span>
+      </div>
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/shield_1.png?v=1722054621'  }}/"
+          >
+        </div>
+        <span class="why-title">Quality Assurance</span>
+        <span class="why-subtitle">Rigorously Tested </span>
+      </div>
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/press-button.png?v=1722054930'  }}/"
+          >
+        </div>
+        <span class="why-title">Tailored Solutions</span>
+        <span class="why-subtitle">Meet Your Needs</span>
+      </div>
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start; padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:45px;width:45px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/tax.png?v=1722055582'  }}/"
+          >
+        </div>
+        <span class="why-title">Value for Money</span>
+        <span class="why-subtitle">Budget-Friendly</span>
+      </div>
+      <div
+        class="uk-border-rounded-small uk-box-shadow-medium uk-box-shadow-hover-large"
+        style="display:flex;flex-direction:column;align-items:center;justify-content:start;padding:8px 5px 5px 5px;height:100px;background-color:white;box-shadow: 0 1px 4px #03B4D7;border-radius:10px;"
+      >
+        <div style="height:40px;width:40px;border-radius:50%;display:flex;justify-content:center;align-items:center;border:1px solid #E7E7E7;">
+          <img
+            style="width:30px !important;height:30px !important;"
+            src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/sustainability.png?v=1722055681' }}/"
+          >
+        </div>
+        <span class="why-title">Sustainability </span>
+        <span class="why-subtitle">Save the Earth</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-padding container-sm">
+  <div style="margin:8% 0% 0% 0%;">
+    <div
+      class="section-title "
+      style="text-align:center;"
+    >
+      <h2 class="section-heading" style="color:#0D77B6;">Flexible Payment Options</h2>
+    </div>
+
+    <div class="accordion-box-wrapper accordion-box-wrapper-2 " data-accordion-details>
+      <div
+        class="accordion-box-item  img-zoom"
+        style="background-color:#f1f2f6;display:flex;flex-direction:column;justify-content:center;align-items:center;"
+      >
+        <div class="accordion-box-img" style="width:85%;">
+          <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/upfront_payment.webp?v=1725452365'  }}" >
+        </div>
+
+        <div class="accordion-box-content ">
+          <h6 class="accordion-box-title" style="text-align:center;">Upfront Payment</h6>
+
+          <p class="accordion-box-desc" style="-webkit-line-clamp:unset !important;text-align:center;">
+            Save instantly and gain immediate ownership with full payment, ensuring peace of mind
+          </p>
+        </div>
+      </div>
+      <div
+        class="accordion-box-item "
+        style="background-color:#f1f2f6;display:flex;flex-direction:column;justify-content:center;align-items:center;"
+      >
+        <div class="accordion-box-img img-zoom" style="width:85%;">
+          <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/lease.webp?v=1725452460'  }}" >
+        </div>
+
+        <div class="accordion-box-content ">
+          <h6 class="accordion-box-title" style="text-align:center;">Rent / Lease / EMI</h6>
+
+          <p class="accordion-box-desc" style="-webkit-line-clamp:unset !important;text-align:center;">
+            Spread payments over time for flexible & pocket friendly budget management and ease
+          </p>
+        </div>
+      </div>
+      <div
+        class="accordion-box-item "
+        style="background-color:#f1f2f6;display:flex;flex-direction:column;justify-content:center;align-items:center;"
+      >
+        <div class="accordion-box-img img-zoom" style="width:85%;">
+          <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/bulk_discount.webp?v=1725452494'  }}" >
+        </div>
+
+        <div class="accordion-box-content ">
+          <h6 class="accordion-box-title" style="text-align:center;">Bulk Purchase Discount</h6>
+
+          <p class="accordion-box-desc" style="-webkit-line-clamp:unset !important;text-align:center;">
+            Simplify budgeting with convenient monthly installments tailored to your financial plan
+          </p>
+        </div>
+      </div>
+
+      <!--
+        <div
+          class="accordion-box-item "
+          style="background-color:#f1f2f6;display:flex;flex-direction:column;justify-content:center;align-items:center;"
+        >
+          <div class="accordion-box-img img-zoom" style="width:85%;">
+            <img src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/emi.webp?v=1725452494'  }}" >
+          </div>
+
+          <div class="accordion-box-content ">
+            <h6 class="accordion-box-title" style="text-align:center;">EMI</h6>
+
+            <p class="accordion-box-desc" style="-webkit-line-clamp:unset !important;text-align:center;">
+              Simplify budgeting with convenient monthly installments tailored to your financial plan
+            </p>
+          </div>
+        </div>
+      -->
+    </div>
+  </div>
+</div>
+<div style="display:flex;flex-direction:column;justify-content:center;width:90%;margin:5% auto;">
+  <div class="sme-slider-container">
+    <button class="sme-prev-button">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="size-6"
+        style="width:20px;height:20px;color:white;"
+      >
+        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5 8.25 12l7.5-7.5" />
+      </svg>
+    </button>
+    <div class="sme-slider-wrapper">
+      <div class="sme-text-div">
+        <h2 style="color:#0D77B6;text-align:center;">Our Happy Partners</h2>
+      </div>
+      <div class="sme-slider">
+        <div class="sme-card">
+          <!--
+            <img style="width:64px; height:64px;" src={{ 'quote.png' | asset_url }} >
+            <div class="sme-quote-div">
+              <p style="">Sold off my phone very easily and got the payment on the spot. Best experience so far</p>
+            </div>
+          -->
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/nasher_miles_logo.jpg?v=1735388525'  }}"
+             >
+            </div>
+            <!-- <span style="font-weight:600;text-transform:uppercase;font-size:18px;">Nasher Miles</span> -->
+          </div>
+        </div>
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/appGlide.webp?v=1735387895' }}"
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/core.webp?v=1735387894' }}"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/saga.webp?v=1735388741'  }}"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/peas.webp?v=1735387894'  }}"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/vmart.webp?v=1735387894' }}"
+              >
+            </div>
+          </div>
+        </div>
+        <div class="sme-card">
+          <div class="sme-quote-author-div">
+            <div class="quote-logo-div">
+              <img
+                style="object-fit:contain;"
+                src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/primus.webp?v=1735387895' }}"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="sme-next-button">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        fill="none"
+        viewBox="0 0 24 24"
+        stroke-width="1.5"
+        stroke="currentColor"
+        class="size-6"
+        style="width:20px;height:20px;color:white;"
+      >
+        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+      </svg>
+    </button>
+  </div>
+</div>
+<div class="container" style="margin:0% auto 8% auto;">
+  <div style="" class="sme-contact-div">
+    <div style="" class="sme-contact-form-div">
+      <div class="scheme-{{ Colorscheme }}{% if section.settings.enable_gradient %} gradiant{% endif %} section-padding">
+        <div class="container-xs">
+          <div class="sme-text-div">
+            <h3>
+              Take the Next Step Towards Smarter IT Investments <br>
+              We're just a message away!
+            </h3>
+          </div>
+          <form id="ContactFormSME" class="get-in-touch-form" method="POST">
+            <div class="row" style="margin-top:3%;">
+              <div class="col-12 col-sm-6 col-md-6">
+                <!--
+                  <div class="form-group" style="display:none">
+                    <label class="hidden" for="ContactFormType"></label>
+                    <input
+                      type="text"
+                      class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
+                      name="contact[formType]"
+                      id="Form Type"
+                      value="SME-Get in Touch"
+                      autocomplete="email"
+                      autocapitalize="off"
+                      placeholder="{{ 'templates.contact.form.name' | t }}"
+                      required
+                    >
+                  </div>
+                -->
+                <div class="form-group">
+                  <label class="hidden" for="organizationName">{{ 'templates.contact.form.name' | t }}</label>
+                  <input
+                    type="text"
+                    class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
+                    name="organizationName"
+                    id="organizationName"
+                    autocomplete="email"
+                    autocapitalize="off"
+                    placeholder="{{ 'templates.contact.form.name' | t }}"
+                    required
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="hidden" for="email">{{ 'templates.contact.form.email' | t }}</label>
+                  <input
+                    type="email"
+                    class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
+                    name="email"
+                    id="email"
+                    autocomplete="email"
+                    autocapitalize="off"
+
+                    aria-required="true"
+                    spellcheck="false"
+
+                    placeholder="{{ 'templates.contact.form.email' | t }}"
+                    pattern="^([a-zA-Z0-9_\\-\\.]+)@((\\[[0-9]{1,3}\\.[0-9]{1,3}\\.[0-9]{1,3}\\.)|(([a-zA-Z0-9\\-]+\\.)+))([a-zA-Z]{2,4}|[0-9]{1,3})(\\]?)$"
+                    required
+                  >
+                </div>
+                <div class="form-group">
+                  <label class="hidden" for="contactNumber">{{ 'templates.contact.form.phone' | t }}</label>
+                  <input
+                    type="number"
+                    class="form-control{% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
+                    name="contactNumber"
+                    id="contactNumber"
+                    autocomplete="phone"
+                    autocapitalize="off"
+                    placeholder="{{ 'templates.contact.form.phone' | t }}"
+                    required
+                  >
+                </div>
+              </div>
+              <div class="col-12 col-sm-6 col-md-6">
+                <div class="form-group">
+                  <label class="hidden" for="message">{{ 'templates.contact.form.comment' | t }}</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="{{ 'templates.contact.form.comment' | t }}"
+                    class="form-control {% if settings.enable_input_shadow %} small-shadow-enabled{% endif %}"
+                    required
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="button btn-block medium-btn post-btn{% if settings.enable_button_shadow %} button-shadow{% endif %}"
+                >
+                  {{ 'templates.contact.form.send' | t }}
+                </button>
+              </div>
+            </div>
+            <div id="formMessageSME"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="sme-contact-form-img-div">
+      <img
+        height="50%"
+        width="50%"
+        style="width:70%;"
+        src="{{ 'https://cdn.shopify.com/s/files/1/0571/1996/5366/files/smartphone.png?v=1725455080' }}"
+      >
+    </div>
+  </div>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const slider = document.querySelector('.sme-slider');
+    const prevButton = document.querySelector('.sme-prev-button');
+    const nextButton = document.querySelector('.sme-next-button');
+    const card = document.querySelector('.sme-card');
+    let cardWidth = card.offsetWidth;
+    let cardMargin = parseInt(getComputedStyle(card).marginRight, 10);
+    const visibleCards = window.innerWidth <= 768 ? 1 : 3; // Adjust for different screen sizes
+    const sliderWidth = cardWidth * visibleCards + cardMargin * (visibleCards - 1);
+    let currentIndex = 0;
+
+    // Set the slider width
+    document.querySelector('.sme-slider-wrapper').style.width = `${sliderWidth}px`;
+
+    function updateSlider() {
+        slider.style.transform = `translateX(-${currentIndex * (cardWidth + cardMargin)}px)`;
+    }
+
+    nextButton.addEventListener('click', () => {
+        if (currentIndex < slider.children.length - visibleCards) {
+            currentIndex++;
+            updateSlider();
+        }
+    });
+
+    prevButton.addEventListener('click', () => {
+        if (currentIndex > 0) {
+            currentIndex--;
+            updateSlider();
+        }
+    });
+
+    // Update dimensions on window resize
+    window.addEventListener('resize', () => {
+        cardWidth = document.querySelector('.sme-card').offsetWidth;
+        cardMargin = parseInt(getComputedStyle(document.querySelector('.sme-card')).marginRight, 10);
+        const visibleCards = window.innerWidth <= 768 ? 1 : 3; // Adjust for different screen sizes
+        const sliderWidth = cardWidth * visibleCards + cardMargin * (visibleCards - 1);
+        document.querySelector('.sme-slider-wrapper').style.width = `${sliderWidth}px`;
+        updateSlider();
+    });
+
+    updateSlider(); // Initial call to set the starting position
+});
+</script>

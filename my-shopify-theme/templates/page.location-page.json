@@ -1,0 +1,506 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_pTELUQ": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_8kqD3f": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/Desktop_Live_2.png",
+            "image_mobile": "shopify://shop_images/Mobile_Live_3.png",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        },
+        "slide_PzNi8m": {
+          "type": "slide",
+          "disabled": true,
+          "settings": {
+            "subheading": "",
+            "heading": "Heading",
+            "heading_size": "h1",
+            "seo_heading": "h1",
+            "font_family": "heading",
+            "description": "Use this text to share information about your brand with your customers.",
+            "button_size": "large",
+            "btn_text": "Button text",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "Button text",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 20,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_8kqD3f",
+        "slide_PzNi8m"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_compactview",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "dots",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "collection_list_7riW89": {
+      "type": "collection-list",
+      "blocks": {
+        "collection_B8HT64": {
+          "type": "collection",
+          "settings": {
+            "collection": "lenovo-laptops"
+          }
+        },
+        "collection_nzJxzN": {
+          "type": "collection",
+          "settings": {
+            "collection": "dell-laptops"
+          }
+        },
+        "collection_L8Rtiq": {
+          "type": "collection",
+          "settings": {
+            "collection": "hp-laptop"
+          }
+        },
+        "collection_j9QtRf": {
+          "type": "collection",
+          "settings": {
+            "collection": "best-gaming-laptops"
+          }
+        },
+        "collection_CFLgpY": {
+          "type": "collection",
+          "settings": {
+            "collection": "refurbished-professional-laptops"
+          }
+        }
+      },
+      "block_order": [
+        "collection_B8HT64",
+        "collection_nzJxzN",
+        "collection_L8Rtiq",
+        "collection_j9QtRf",
+        "collection_CFLgpY"
+      ],
+      "name": "t:sections.collection-list.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "heading": "Top Trending Second Hand Laptops In [Bangalore]",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "list_style": "stacked",
+        "title_alignment": "left",
+        "title_position": "below-image",
+        "grid_image_size": "square",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 45,
+        "top_space_mobile": 30,
+        "bottom_space_mobile": 40
+      }
+    },
+    "featured_collection_RgEcLX": {
+      "type": "featured-collection",
+      "name": "t:sections.featured-collection.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "collection_grid": "premium-quality-laptops",
+        "collection_style": "grid",
+        "grid_style": "vertical",
+        "swipe_on_mobile": false,
+        "products_to_show": 25,
+        "card_size": "small",
+        "grid_image_size": "auto",
+        "grid_image_fit": "cover",
+        "slider_thumbnail": "only-arrow",
+        "show_sale": false,
+        "content": "Content here",
+        "year": 2024,
+        "month": "07",
+        "day": "08",
+        "hours": "08",
+        "minutes": "08",
+        "heading": "Premium A++ Quality Laptops 3 -Year Warranty",
+        "highlight_style": "no_shape",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h2",
+        "btn_text": "",
+        "btn_link": "shopify://collections/all",
+        "button_as_link": false,
+        "button_size": "small",
+        "button_position": "center",
+        "text__color": "",
+        "counter_text__color": "",
+        "background_style": "solid",
+        "bg__color": "",
+        "background_gradient": "linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(0, 0, 0, 1) 100%)",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "collection_tab_bQqJbj": {
+      "type": "collection-tab",
+      "blocks": {
+        "collection_jhMHTb": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "WFH Products",
+            "collection": "dell-masterpiece"
+          }
+        },
+        "collection_6PVRYf": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "Coding Products",
+            "collection": "coding"
+          }
+        },
+        "collection_kMkiEX": {
+          "type": "collection",
+          "settings": {
+            "tab-heading": "Educational Purpose",
+            "collection": "hp-laptop"
+          }
+        }
+      },
+      "block_order": [
+        "collection_jhMHTb",
+        "collection_6PVRYf",
+        "collection_kMkiEX"
+      ],
+      "name": "t:sections.collection-tab.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_fullwidth": false,
+        "enable_background": true,
+        "collection_layout": "style2",
+        "tabs_layout": "pills",
+        "heading": "Collection tab",
+        "highlight_style": "no_shape",
+        "highlight_bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-left",
+        "collection_style": "carousel",
+        "products_to_show": 6,
+        "card_size": "large",
+        "grid_image_size": "auto",
+        "grid_image_fit": "contain",
+        "tab_alignment": "left",
+        "hide_tab_heading": false,
+        "slider_thumbnail": "only-arrow",
+        "tab_bg_image": "shopify://shop_images/Product_Cards_1.jpg",
+        "bg__color": "gradient",
+        "gradient_color": "linear-gradient(320deg, rgba(56, 78, 197, 1) 16%, rgba(203, 68, 194, 1) 52%, rgba(255, 201, 104, 1) 87%)",
+        "solid_color": "#ffffff",
+        "text_color": "#ffffff",
+        "hover_text_color": "#eeeeee",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 50,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_grid_wE7dQr": {
+      "type": "images-grid",
+      "blocks": {
+        "image_QKnfKt": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/lenovo-laptops-16-gb-1-tb-ssd-free-1-year-lenovo-thinkpad-laptop-x270-i7-7th-gen-12-5-hd-win-11-refurbished-36126538006710.jpg",
+            "heading": "Lenovo ThinkPad X270",
+            "btn_text": "View More",
+            "btn_link": "shopify://products/lenovo-thinkpad-laptop-x270-intel-i7-7th-gen-12-5-hd-win-10-pro-refurbished",
+            "button_as_link": false,
+            "button_size": "large"
+          }
+        },
+        "image_jPcED4": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/3_bd580dce-a9cf-4446-a5bd-57bf51451026.png",
+            "heading": "Lenovo ThinkPad L15 Gen 1",
+            "btn_text": "View More",
+            "btn_link": "shopify://products/lenovo-thinkpad-laptop-l15-gen-1-intel-i3-10th-gen-15-6-hd-win-11-pro-refurbished",
+            "button_as_link": false,
+            "button_size": "large"
+          }
+        },
+        "image_CbY38G": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/dell-laptops-8-gb-256-gb-ssd-free-1-year-dell-latitude-laptop-5320-intel-i5-11th-gen-13-3-hd-touchscreen-win-11-refurbished-36488156151990.jpg",
+            "heading": "Dell Latitude Laptop 5320",
+            "btn_text": "View More",
+            "btn_link": "shopify://products/dell-latitude-laptop-5320-intel-i5-11th-gen-13-3-fhd-touchscreen-win-11-pro-refurbished",
+            "button_as_link": false,
+            "button_size": "large"
+          }
+        },
+        "image_pBx7mT": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Copy_of_Dell_Latitude_5420_i7_11th.png",
+            "heading": "Dell Latitude 5420 Laptop",
+            "btn_text": "View More",
+            "btn_link": "shopify://products/dell-latitude-laptop-5420-intel-i7-11th-gen-14-hd-touchscreen-win-11-pro-refurbished",
+            "button_as_link": false,
+            "button_size": "large"
+          }
+        },
+        "image_Epmi64": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/2_d28bad9e-7167-42eb-bf38-503c16192e0b.png",
+            "heading": "HP Laptop  C640",
+            "btn_text": "View More",
+            "btn_link": "shopify://products/hp-laptop-c640-intel-i5-10th-gen-8gb-ddr4-ram-14-hd-touchscreen-win-11-pro-refurbished",
+            "button_as_link": false,
+            "button_size": "large"
+          }
+        }
+      },
+      "block_order": [
+        "image_QKnfKt",
+        "image_jPcED4",
+        "image_CbY38G",
+        "image_pBx7mT",
+        "image_Epmi64"
+      ],
+      "name": "t:sections.images-grid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "card_grid": false,
+        "card_inner_space": false,
+        "item_per_row": 5,
+        "card_style": "vertical",
+        "grid_image_size": "medium",
+        "content_position": "left",
+        "vertical_grid_image_size": "auto",
+        "heading": "Top Trending Second Hand Laptops In Bangalore",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h3",
+        "seo_heading": "h1",
+        "heading_alignment": "text-center",
+        "card_bg": "",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 25,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 20
+      }
+    },
+    "custom_liquid_f8MWYq": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 768px) {.custom-feature-container {grid-template-columns: 1fr; gap: 20px; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"custom-feature-container\">\n  <div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/cash.png?v=1757745733\" alt=\"Buyback & Return Assurance\" width=\"75px\" height=\"75px\">\n    </div>\n    <h3>Buyback & Return Assurance</h3>\n     <ul>\n       <li><p>Our <b>Buyback</b> option is available only for products purchased directly through our website.</p></li>\n    <li><p><b>Buyback</b> value will depend on product checks such as hardware health, battery condition, and overall usage.</p></li>\n    <li><p>The final <b>buyback</b> value is <span><b><a href=\"https://newjaisa.com/pages/buy-back-policy\">calculated</a></b></span> as a percentage of the original purchase price, based on product condition and depreciation.</p></li>\n    </ul>\n  </div>\n\n  <div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/price.png?v=1757745733\" alt=\"Price Value Guarantee\" width=\"75px\" height=\"75px\">\n        \n    </div>\n    <h3>Price Value Guarantee</h3>\n    <ul>\n      <li><p>We provide the <b>best value laptops</b>, ensuring high performance at a price that fits your budget.</p></li>\n      <li><p>Get reliable refurbished laptops that work like new, without the heavy price tag of brand-new models.</p></li>\n      <li><p>Quality and affordability come together, making our laptops the <b>smartest choice for students, professionals, and businesses alike.</b></p>\n</li>\n    </ul>\n  </div>\n\n  <div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n     <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/encrypted.png?v=1757745733\" alt=\"Data Security\" width=\"75px\" height=\"75px\">\n       \n    </div>\n    <h3>Data Security</h3>\n     <ul>\n      <li><p>Every laptop comes with Quick Heal Total Security pre-installed, offering instant protection from the very first use.</p></li>\n      <li><p>Your privacy and data are safeguarded against malware, hidden files, and unauthorized access.</p></li>\n      <li><p>Stay worry-free with comprehensive security that keeps your refurbished laptop safe and reliable.</p></li>\n    </ul>\n  </div>\n\n  <div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/ribbon.png?v=1757745733\" alt=\"1 Year Warranty\" width=\"75px\" height=\"75px\">\n       \n    </div>\n    <h3>1 Year Warranty</h3>\n     <ul>\n      <li><p>All products include a standard 1 Year Warranty, with Apple devices covered for 6 Months.</p></li>\n       <li><p>Option to extend protection up to 2 years with our Extended Warranty plan.</p></li>\n       <li><p>Warranty covers major hardware components, ensuring reliability and peace of mind.</p></li>\n    </ul>\n  </div>\n\n<div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/quality.png?v=1757745733\" alt=\"Like New Assured\" width=\"75px\" height=\"75px\">\n       \n    </div>\n    <h3>Like New Assured</h3>\n     <ul>\n        <li><p>Every laptop passes  <span><b><a href=\"https://newjaisa.com/pages/fqc-criteria\">72 FQCs </a></b></span> checks to look and perform like brand-new.</p></li>\n  <li><p>Clean exteriors, flawless screens, and refreshed components deliver a premium experience.</p></li>\n  <li><p>Get reliable performance and premium quality at an affordable price.</p></li>\n    </ul>\n  </div>\n\n  <div class=\"custom-feature-box\">\n    <div class=\"icon-location\">\n      <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/performance.png?v=1757745733\" alt=\"Performance Guarantee\" width=\"75px\" height=\"75px\">\n        \n    </div>\n    <h3>Performance Guarantee</h3>\n    <ul>\n      <li><p>Every device undergoes rigorous testing to ensure smooth multitasking and reliable speed.</p></li>\n  <li><p>Tuned for real-world efficiency, laptops perform like new even under heavy workloads.</p></li>\n  <li><p>Enjoy worry-free usage with consistent speed, stability, and overall performance.</p></li>\n    </ul>\n</div>\n</div>\n<style>\n.custom-feature-container {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n  gap: 25px;\n  margin: 40px 0;\n  padding: 0 15px;\n}\n\n.custom-feature-box {\n  text-align: center;\n  padding: 30px 20px;\n  background: #fff;\n  border-radius: 12px;\n  box-shadow: 0 4px 12px rgba(0,0,0,0.08);\n  transition: transform 0.2s ease, box-shadow 0.2s ease;\n}\n\n.custom-feature-box:hover {\n  transform: translateY(-5px);\n  box-shadow: 0 6px 16px rgba(0,0,0,0.12);\n}\n\n.custom-feature-box .icon {\n  margin-bottom: 15px;\n  color: #f5a200;\n}\n\n.custom-feature-box h3 {\n  font-size: 20px;\n  font-weight: bold;\n  margin-bottom: 12px;\n  color: black;\n}\n\n.custom-feature-box ul {\n  list-style: disc; \n  padding-left: 20px; \n  margin: 0 auto;\n  text-align: left; \n  max-width: 90%;\n}\n\n.custom-feature-box li {\n  font-size: 14px;\n  color: #333;\n  line-height: 1.5;\n  text-align: left;\n  margin-bottom: 10px;\n}\n\n.icon-location img {\n  width: 50px;\n  height: 50px;\n  object-fit: contain;\n  display: block;\n  margin: 0 auto;\n}\n\n/* If your global img is causing override */\nimg {\n  max-width: 100%;\n  height: auto;\n}\n.icon-location img {\n  max-width: none;\n  height: auto;\n}\n\n</style>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    },
+    "custom_liquid_N6y4TC": {
+      "type": "custom-liquid",
+      "custom_css": [
+        ".bulks p {font-size: 20px;}",
+        ".contact-links {font-size: 18px;}",
+        ".btns {display: inline-block; background: #0d77b6; padding: 10px 40px; font-size: 14px; transition: background 0.3s ease, transform 0.2s ease;}",
+        ".btns:hover {background: #03b4d7; transform: translateY(-2px);}",
+        "@media (max-width: 600px) {.bulks h2 {font-size: 22px; } .bulks p, .contact-links {font-size: 14px; } .btns {padding: 12px 30px; font-size: 14px; } .contact-links {display: flex; flex-direction: column; gap: 10px; align-items: center; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div class=\"bulks\" style=\"text-align: center; padding: 20px 20px; border-radius: 10px; margin: 40px auto;  background: linear-gradient(to right, #03b4d7, #0d77b6);\">\n    <h2  class=\"h3\" style=\"margin-bottom: 12px; color: white;\">Refurbished tech that feels brand new—premium quality, budget-friendly prices !</h2>\n    <p style=\"color: #e6f7fa; margin-bottom: 15px; color: #e6f7fa;\">Connect with Our Experts</p>\n    \n    <div class=\"contact-links\" style=\"color: #fff; margin-bottom: 15px;\">\n      <a href=\"tel:+919026255699\" title=\"Call us\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n         <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/phone.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 22px; height: 22px;\" loading=\"lazy\"> 9026255699\n      </a>\n      <a href=\"mailto:connect@newjaisa.com\" title=\"Email us\" style=\"display: inline-flex; color: #ece6e6; text-decoration: none; margin: 0 5px; gap: 5px; align-items: center;\">  <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/gmail.png?v=1750067153\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\">\n        connect@newjaisa.com\n      </a>\n      <a href=\"https://wa.me/919035009234\" target=\"_blank\" title=\"Chat on WhatsApp\" style=\"display: inline-flex;  color: #ece6e6; text-decoration: none; margin: 0 10px; gap: 5px; align-items: center;\">\n        <img src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/social_51baa62f-a985-48d0-91ac-0532b461225b.png?v=1750067154\" alt=\"gmail.com\" style=\"width: 24px; height: 24px;\" loading=\"lazy\">WhatsApp Us\n      </a>\n    </div>\n\n    <a href=\"#getquote\" class=\"btns\" style=\"color: white; text-decoration: none;\n box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);\n      border-radius: 50px;\">Get Quote</a>\n  </div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 25,
+        "bottom_space_desktop": 30,
+        "top_space_mobile": 25,
+        "bottom_space_mobile": 25
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "slideshow_pTELUQ",
+    "collection_list_7riW89",
+    "featured_collection_RgEcLX",
+    "collection_tab_bQqJbj",
+    "images_grid_wE7dQr",
+    "custom_liquid_f8MWYq",
+    "custom_liquid_N6y4TC"
+  ]
+}

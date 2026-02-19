@@ -1,0 +1,334 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main-page": {
+      "type": "main-page",
+      "disabled": true,
+      "settings": {
+        "desktop_height": "300px",
+        "mobile_height": "200px",
+        "heading_size": "h1",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "page_content": true,
+        "color_scheme": "",
+        "enable_gradient": false,
+        "banner_background_color": "#b3b3b3",
+        "text_color": "",
+        "background_color": "#b3b3b3",
+        "background_opacity": 0.6,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "images_banner_DLzdFe": {
+      "type": "images-banner",
+      "blocks": {
+        "image_Y8yBT6": {
+          "type": "image",
+          "settings": {
+            "heading": "Revive tech with refurbished laptops",
+            "description": "join our journey, innovation adopts!",
+            "overlay_color": "#000000",
+            "overlay_opacity": 0.5
+          }
+        }
+      },
+      "block_order": [
+        "image_Y8yBT6"
+      ],
+      "disabled": true,
+      "settings": {
+        "section_visibility": "always",
+        "desktop_image_height": "600px",
+        "mobile_image_height": "400px",
+        "enable_shape": false,
+        "shape_pattern": "shape1",
+        "shape_color": "#ffffff",
+        "shape_opacity": 0,
+        "heading_color": "#000000",
+        "heading_hover_color": "#ffffff",
+        "color_scheme": "",
+        "enable_gradient": false,
+        "top_space_desktop": 70,
+        "bottom_space_desktop": 70,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 40
+      }
+    },
+    "slideshow_GVqTH3": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_7E6GbN": {
+          "type": "slide",
+          "settings": {
+            "image_desktop": "shopify://shop_images/live_store_video_for_mobile_2.jpg",
+            "image_mobile": "shopify://shop_images/live_store_video_for_mobile_1_1.jpg",
+            "subheading": "",
+            "heading": "",
+            "heading_size": "h2",
+            "seo_heading": "h2",
+            "font_family": "heading",
+            "description": "",
+            "button_size": "large",
+            "btn_text": "",
+            "btn_link": "shopify://collections/all",
+            "slide_as_link": false,
+            "button_as_link": false,
+            "btn_text2": "",
+            "btn_link2": "shopify://collections/all",
+            "button_as_link2": false,
+            "content_width": "large",
+            "desktop_content_position": "d-center",
+            "desktop_alignment": "d-text-left",
+            "mobile_content_position": "m-center",
+            "mobile_alignment": "m-text-left",
+            "content_overlay_color": "#ffffff",
+            "content_overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "overlay_opacity": 0,
+            "subtext_color": "#000000",
+            "text_color": "#000000",
+            "description_color": "#000000",
+            "btn_bg_color": "#0b0e0d",
+            "btn_shadow_color": "#ececec",
+            "btn_text_color": "#ffffff",
+            "btn_border_color": "#5c5b5b",
+            "btn_hover_color": "#0b0e0d",
+            "btn_hover_text_color": "#ffffff",
+            "btn_hover_border_color": "#5c5b5b",
+            "m_subtext_color": "#000000",
+            "m_text_color": "#b3b3b3",
+            "m_description_color": "#b3b3b3",
+            "m_btn_bg_color": "#0b0e0d",
+            "m_btn_shadow_color": "#000000",
+            "m_btn_text_color": "#ffffff",
+            "m_btn_border_color": "#b3b3b3"
+          }
+        }
+      },
+      "block_order": [
+        "slide_7E6GbN"
+      ],
+      "name": "t:sections.slideshow.name",
+      "settings": {
+        "section_visibility": "always",
+        "section_style": "section_fullwidth",
+        "auto_rotate": false,
+        "change_slides_speed": 5,
+        "slider_thumbnail": "dots",
+        "slider_transition": "slide",
+        "desktop_height": "adapt_image",
+        "mobile_height": "adapt_image",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 0,
+        "bottom_space_desktop": 0,
+        "top_space_mobile": 0,
+        "bottom_space_mobile": 0
+      }
+    },
+    "rich_text_UqKgY4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_8VFkWF": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong> NewJaisa [Live] Store</strong>",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h1"
+          }
+        },
+        "text_J3nCa4": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Shop Refurbished Tech from the place you’re most comfortable!</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_8VFkWF",
+        "text_J3nCa4"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 40,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 40,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_iCCKDL": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 600px) {.buttons {width: 90% !important; left: 0 !important; margin: 0 auto 20px auto !important; justify-content: center; font-size: 13px !important; }}",
+        "details[open] > div {display: none;}",
+        "details[open]:focus-within > div {display: block;}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<div style=\"margin:0 auto;padding:0px;text-align:left;\"> \n<p style=\"margin-bottom:10px; font-size:13px;\">1. Want to buy high-quality refurbished laptops, desktops, or all-in-one fullsets from NewJaisa, but don’t have the time to visit a store? Or maybe there isn’t a NewJaisa store in your city yet?</p>\n\n  <p style=\"margin-bottom:10px;font-size:13px;\">2. No worries! The NewJaisa Live Store brings the store to your screen — letting you explore, compare, and shop from the comfort of your home.</p>\n\n  <p style=\"margin-bottom:10px; font-size:13px;\">3. With our Live Store , you’ll get a real-time, personalized shopping experience. Just click the LIVE Store button to connect with a NewJaisa Tech Expert, who will guide you through our range of refurbished products, answer all your questions, and help you choose the best tech to suit your needs and budget.</p>\n\n  <p style=\"margin-bottom:25px; font-size:13px;\">4. Whether you're a student, a professional, or a business, we make it easy to shop smart and save more — all without stepping out.</p>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 15,
+        "bottom_space_desktop": 5,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 5
+      }
+    },
+    "custom_liquid_PRqdXH": {
+      "type": "custom-liquid",
+      "custom_css": [
+        "@media (max-width: 768px) {.button-row {flex-direction: row; justify-content: center; gap: 30px; } .live-pdp-btn, .video-button {width: 45%; padding: 10px 10px; font-size: 14px; } .live-pdp-btn img.zoom-icon, .video-button img.play-icon {width: 22px; height: 22px; } .live-pdp-btn img.live-icon {width: 40px; height: 18px; } .live-pdp-btn span.label {font-size: 14px; }}"
+      ],
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "custom_liquid": "<style>\n  .button-row {\n    display: flex;\n    justify-content: center;\n    gap: 20px;\n    flex-wrap: wrap;\n    margin: 20px auto;   \n    max-width: 100%;\n    gap:100px;\n  }\n\n  .live-pdp-btn,\n  .video-button {\n    cursor: pointer;\n    display: flex;\n    justify-content: center;\n    align-items: center;\n    background: #03B4D7;\n    border: 1px solid #0d77b6;\n    border-radius: 50px;\n    padding: 10px 30px;\n    min-height: 42px;\n    gap: 10px;\n    width: 240px;\n    text-decoration: none;\n    color: white;\n    font-weight: 800;\n    font-size: 16px;\n    transition: 0.3s ease;\n  }\n\n  .live-pdp-btn img.zoom-icon,\n  .video-button img.play-icon {\n    width: 26px;\n    height: 24px;\n  }\n\n  .live-pdp-btn img.live-icon {\n    width: 50px;\n    height: 20px;\n  }\n\n  .live-pdp-btn span.label {\n    font-size: 16px;\n    font-weight: 800;\n    color: white;\n  }\n\n  .video-button:hover,\n  .live-pdp-btn:hover {\n    opacity: 0.9;\n    transform: translateY(-1px);\n  }\n\n \n</style>\n\n<div class=\"button-row\">\n  <!-- Live Store Button -->\n  <div class=\"live-pdp-btn\" onclick=\"Popin('open')\">\n    <img\n      class=\"zoom-icon\"\n      src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/zoom.png?v=1747300866\"\n      alt=\"Zoom Icon\"\n    loading=\"lazy\"/>\n    <span>|</span>\n    <img\n      class=\"live-icon\"\n      src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/live_2.png?v=1747463063\"\n      alt=\"Live Icon\"\n    loading=\"lazy\"/>\n    <span class=\"label\">Store</span>\n  </div>\n\n  <!-- Play Video Button -->\n  <a\n    href=\"https://youtu.be/zPsoXryFse0?si=x7kydwrndft6Y37r\"\n    target=\"_blank\"\n    class=\"video-button\"\n  >\n    <img\n      class=\"play-icon\"\n      src=\"https://cdn.shopify.com/s/files/1/0571/1996/5366/files/play-button.png?v=1750164682\"\n      alt=\"Play Icon\"\n    loading=\"lazy\"/>\n    Play Video\n  </a>\n</div>",
+        "text_alignment": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 5,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 5,
+        "bottom_space_mobile": 40
+      }
+    },
+    "rich_text_VprriE": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_4rHhmp": {
+          "type": "heading",
+          "settings": {
+            "heading": "<strong>Terms [and] Conditions</strong>",
+            "highlight_style": "no_shape",
+            "bg__color": "gradient",
+            "heading_animation": false,
+            "heading_size": "h2",
+            "seo_heading": "h2"
+          }
+        },
+        "text_XnpnGg": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Note</strong> : Our agents may be occupied at times, and you may not be able to initiate a live call. If this occurs, you can conveniently schedule a call for a later time.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_4rHhmp",
+        "text_XnpnGg"
+      ],
+      "name": "t:sections.rich-text.name",
+      "settings": {
+        "section_visibility": "always",
+        "content_width": "large",
+        "content_alignment": "text-center",
+        "content_postion": "center",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 40,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 40
+      }
+    },
+    "collapsible_content_nWpEX4": {
+      "type": "Collapsible-content",
+      "blocks": {
+        "text_wYkgTA": {
+          "type": "text",
+          "settings": {
+            "heading": "<strong>1. </strong>How does the NewJaisa Live Store work?",
+            "page_content": "",
+            "description": "<p> Once you click the <strong>LIVE Store</strong> button, you’ll be connected with a NewJaisa Tech Expert through a live video call. They’ll guide you through product options, answer your questions, and showcase the devices virtually so you can shop confidently from home</p>"
+          }
+        },
+        "text_T8wwGz": {
+          "type": "text",
+          "settings": {
+            "heading": "2. Are the products shown during the live consultation the actual ones I will receive?",
+            "page_content": "",
+            "description": "<p>Yes, our consultants will showcase real units and explain the condition, specifications, and grades of the refurbished devices so you can make an informed choice.</p>"
+          }
+        },
+        "text_TRRaXw": {
+          "type": "text",
+          "settings": {
+            "heading": "3. Can I see the working condition of the device during the virtual session?",
+            "page_content": "",
+            "description": "<p>Absolutely! Our experts will power on the device, show you its screen, ports, and physical condition during the live session.</p>"
+          }
+        },
+        "text_AwyMfB": {
+          "type": "text",
+          "settings": {
+            "heading": "4. Is it safe to buy refurbished products from NewJaisa?",
+            "page_content": "",
+            "description": "<p>Yes, all our refurbished devices go through a <strong>thorough 72-point quality check</strong>, and are backed by a <strong>1-year free warranty</strong>, and come with a <strong>14-day easy return policy</strong> and <strong>lifetime buyback assurance</strong> — giving you complete peace of mind.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_wYkgTA",
+        "text_T8wwGz",
+        "text_TRRaXw",
+        "text_AwyMfB"
+      ],
+      "name": "t:sections.collapsible-content.presets.name",
+      "settings": {
+        "section_visibility": "always",
+        "style": "vertical",
+        "heading": "Frequently [Asked] Questions (FAQs)",
+        "highlight_style": "no_shape",
+        "bg__color": "gradient",
+        "heading_animation": false,
+        "heading_size": "h2",
+        "seo_heading": "h2",
+        "heading_alignment": "text-center",
+        "description": "",
+        "enable_blur_overlay": true,
+        "default_open": "none",
+        "heading_color": "#000000",
+        "description_color": "#000000",
+        "color_scheme": "scheme-f51d8e2c-a9ca-400f-a79f-58a9cdd68a44",
+        "enable_gradient": false,
+        "top_space_desktop": 10,
+        "bottom_space_desktop": 75,
+        "top_space_mobile": 10,
+        "bottom_space_mobile": 60
+      }
+    }
+  },
+  "order": [
+    "main-page",
+    "images_banner_DLzdFe",
+    "slideshow_GVqTH3",
+    "rich_text_UqKgY4",
+    "custom_liquid_iCCKDL",
+    "custom_liquid_PRqdXH",
+    "rich_text_VprriE",
+    "collapsible_content_nWpEX4"
+  ]
+}
